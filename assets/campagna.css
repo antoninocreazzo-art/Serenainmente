@@ -1,7 +1,7 @@
 /* serenainmente.it — la pagina dell'app (/scopri/, uguale a /gestionale/). Solo per questa pagina:
    build.py la mette dentro la pagina insieme a stile3.css, le altre pagine non la caricano.
    Prima il telefono (una colonna da leggere col pollice), poi il computer (due colonne). */
-.cp{display:flex;flex-direction:column;gap:56px;padding-bottom:24px}
+.cp{display:flex;flex-direction:column;gap:36px;padding-bottom:24px}
 .cp section{scroll-margin-top:16px}
 .cp h2{font-size:clamp(1.75rem,6vw,2.5rem);line-height:1.12}
 .cp .eyebrow{margin:0 0 8px}
@@ -69,6 +69,15 @@
 .cp-ig-barra .cp-ig-freccia{position:absolute;right:30px;bottom:30px;width:58px;height:58px;color:#F2C9A0;transform:rotate(90deg)}
 
 /* blocchi con il telefono accanto */
+@media(max-width:899px){
+ .cp-taglio{max-height:min(290px,74vw);overflow:hidden;padding-block:0;border-radius:0;
+  -webkit-mask-image:linear-gradient(transparent,#000 14%,#000 72%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 72%,transparent)}
+ .cp-taglio>img{margin-top:-40%}
+ .cp-due .cp-taglio>img{margin-top:-38%}
+ .cp-hero .cp-tel{width:min(230px,60vw)}
+ .cp-ins:not([data-tutti])[data-tel=iphone] .cp-i-android,.cp-ins:not([data-tutti])[data-tel=android] .cp-i-iphone,.cp-ins:not([data-tutti])[data-tel=iphone] .cp-i-pc,.cp-ins:not([data-tutti])[data-tel=android] .cp-i-pc{display:none}
+ .cp-due .cp-taglio{max-height:min(270px,58vw)}
+}
 .cp-blocco{display:grid;gap:26px;align-items:center}
 .cp-passi{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:18px;counter-reset:p}
 .cp-passi li{display:grid;grid-template-columns:40px 1fr;gap:4px 14px}
@@ -81,16 +90,19 @@
 .cp-nota{font-size:1rem;color:var(--muted);border-left:3px solid var(--linea2);padding-left:12px}
 
 /* per chi: bambini, genitori anziani, casa */
-.cp-per{display:flex;flex-direction:column;gap:44px}
-.cp-per .ticks{gap:12px}
-.cp-per h3{font:400 1.5rem/1.2 var(--parole)}
-.cp-per .cp-tel{width:min(250px,62vw)}
+.cp-per{display:flex;flex-direction:column;gap:20px}
+.cp-per-g{display:flex;flex-direction:column;gap:12px}
+.cp-per-c{background:var(--carta);border-bottom:3px solid var(--linea2);border-radius:8px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.cp-per-c .ticks{gap:6px;margin:0}
+.cp-per-c li{font-size:1rem;line-height:1.4}
+.cp-per h3{font:400 1.375rem/1.2 var(--parole)}
+.cp-com{color:var(--muted);max-width:60ch}
 
-/* com'è fatta: una fila che scorre col dito */
-.cp-fila{list-style:none;margin:0;padding:4px var(--gut) 14px;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
-.cp-fila li{flex:0 0 auto;width:min(200px,52vw);scroll-snap-align:center;display:flex;flex-direction:column;gap:10px}
-.cp-fila .cp-tel{width:100%;padding:5px;border-radius:28px}
-.cp-fila .cp-tel>img{border-radius:23px}
+/* le schermate e i video: una fila che scorre col dito, allineata al testo */
+.cp-fila,.cp-vid{list-style:none;margin:0;padding:4px max(var(--gut),calc((100% - 1120px)/2 + var(--gut))) 14px;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);scrollbar-width:thin}
+.cp-fila li{flex:0 0 auto;width:min(176px,39vw);scroll-snap-align:start;display:flex;flex-direction:column;gap:8px}
+.cp-fila .cp-tel{width:100%;padding:5px;border-radius:26px}
+.cp-fila .cp-tel>img{border-radius:21px}
 .cp-fila b{font:700 1rem/1.3 var(--titoli);display:block}
 .cp-fila small{font-size:.9375rem;color:var(--muted);line-height:1.4;display:block}
 
@@ -99,6 +111,7 @@
 .cp-no li{display:flex;gap:12px;align-items:flex-start;font-size:1.0625rem}
 .cp-no .ic-s{flex:none;margin-top:5px;color:var(--marca-t)}
 .cp-fid{display:grid;gap:16px}
+.cp-chiude{display:flex;flex-direction:column;gap:20px}
 .cp-ia{border-left:3px solid var(--linea2);padding-left:12px;max-width:52ch}
 .cp-carta{background:var(--carta);border-bottom:3px solid var(--linea2);border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:10px}
 .cp-carta h3{font:400 1.375rem/1.2 var(--parole)}
@@ -115,17 +128,19 @@
 .cp-tasti span{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:4px 12px;border-radius:10px;background:var(--tinta);color:var(--ink)}
 .cp-tasti i{font-style:normal;color:var(--muted)}
 .cp-tasti svg{width:18px;height:18px}
+@media(pointer:coarse) and (max-width:899px){.cp-i-pc{display:none}}
+@media(max-width:899px){.cp-tasti{display:none}}
+.cp-altri{align-self:flex-start;min-height:44px;padding:0;border:0;background:none;color:var(--marca-t);font:600 1rem var(--titoli);text-decoration:underline;cursor:pointer}
+@media(min-width:900px){.cp-altri{display:none}}
 .cp-qr{width:168px;height:168px;border-radius:10px;border:1px solid var(--linea);background:#fff;padding:6px}
 
 /* video */
-.cp-video{display:flex;flex-direction:column;gap:22px}
-.cp-vid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px 14px}
-.cp-vid li{display:flex;flex-direction:column;gap:8px}
+.cp-video{display:flex;flex-direction:column;gap:16px}
+.cp-vid li{flex:0 0 auto;width:min(188px,41vw);scroll-snap-align:start;display:flex;flex-direction:column;gap:6px}
 .cp-vid video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:16px;background:#2B2024;object-fit:cover}
+.cp-v-tipo{font:700 .75rem/1 var(--titoli);letter-spacing:.08em;text-transform:uppercase;color:var(--marca-t);margin-top:4px}
 .cp-vid b{font:700 1rem/1.3 var(--titoli)}
 .cp-vid small{font-size:.9375rem;color:var(--muted);line-height:1.4}
-.cp-vid .cp-v-grande{max-width:300px}
-.cp-video h3{font:400 1.375rem/1.2 var(--parole)}
 
 /* colonna più stretta per domande e chiusura, allineata a sinistra come il resto */
 .cp-stretta>*{max-width:760px}
@@ -138,21 +153,18 @@
  .cp-hero{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);grid-template-areas:"t v" "s v";gap:20px 56px;align-items:end;padding-top:56px}
  .cp-hero>.cp-testo{grid-area:t}.cp-hero>.cp-vista{grid-area:v;align-self:center}.cp-hero>.cp-sotto{grid-area:s;align-self:start;margin:0}
  .cp-hero .cp-tel{width:272px}
- .cp-per-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;align-items:start}
- .cp-per-g .cp-blocco{grid-template-columns:1fr;gap:24px}
- .cp-per-g .cp-blocco.giro>:first-child{order:0}
- .cp-per-g .cp-tel{width:min(240px,100%);margin-inline:0}
- .cp-per-g .cp-testo{min-height:15em}
+ .cp-per-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+ .cp-per-c{padding:22px}
  .cp-blocco>.cp-tel{width:300px}
  .cp-blocco{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}
  .cp-blocco.giro>:first-child{order:2}
  .cp-due .cp-tel{width:230px}
- .cp-fila{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));overflow:visible;padding-inline:var(--gut);max-width:1120px;margin-inline:auto;box-sizing:border-box;gap:20px}
- .cp-fila li{width:auto}
+ .cp-fila,.cp-vid{gap:20px}
+ .cp-fila li{width:180px}
+ .cp-vid li{width:200px}
  .cp-fid{grid-template-columns:1.2fr 1fr;gap:40px;align-items:start}
  .cp-ins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
  .cp-ins>.cp-dentro{grid-column:1/-1}
- .cp-vid{grid-template-columns:repeat(auto-fill,minmax(168px,1fr))}
  .cp-fine{padding:40px}
 }
 @media print{.cp-seq img:not(:first-child),.cp-cap,.cp-ferma,.cp-video,.cp-ig{display:none}}
