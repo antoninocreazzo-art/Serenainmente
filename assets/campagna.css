@@ -46,11 +46,27 @@
 @media(prefers-reduced-motion:reduce){.cp-ferma{display:none}}
 @keyframes cp-scena{0%{opacity:0}3%{opacity:1}20%{opacity:1}23%{opacity:0}100%{opacity:0}}
 
-/* avviso per chi è dentro Instagram o Facebook */
-.cp-dentro{border-radius:var(--r2);background:var(--ink);color:var(--bg);padding:16px 18px;display:flex;flex-direction:column;gap:10px;align-items:flex-start;max-width:44ch}
-.cp-dentro b{font-weight:700}
-.cp-dentro .btn{background:var(--bg);color:var(--ink)}
-.cp-dentro[hidden]{display:none}
+/* avviso per chi è dentro Instagram o Facebook: si vede solo lì dentro (data-dentro, acceso dallo script) */
+.cp-ig{position:fixed;z-index:60;top:0;left:0;right:0;padding:18px calc(var(--gut) + 78px) 18px var(--gut);background:var(--ink);color:var(--bg);
+ box-shadow:0 18px 40px -18px rgba(0,0,0,.55);display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.cp-ig[hidden],.cp-dentro[hidden]{display:none}
+.cp-ig .cp-ig-freccia{position:absolute;top:4px;right:6px;width:92px;height:92px;color:#F2C9A0}
+.cp-nw{white-space:nowrap}
+@media(prefers-reduced-motion:no-preference){.cp-ig .cp-ig-freccia{animation:cp-punta 1.6s ease-in-out 3}}
+@keyframes cp-punta{50%{transform:translate(5px,-5px)}}
+.cp-ig-t{font:700 1.375rem/1.25 var(--titoli);max-width:22ch}
+.cp-ig-pt{display:inline-grid;place-items:center;min-width:1.6em;padding:0 .3em;border-radius:8px;background:#F2C9A0;color:#2B2024;font-weight:700;letter-spacing:.04em}
+.cp-ig-s{font-size:.9375rem;line-height:1.45;opacity:.85;max-width:44ch}
+.cp-ig .btn,.cp-dentro .btn{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.cp-ig .btn-line{background:transparent;color:var(--bg);border-color:currentColor}
+.cp-dentro{border-radius:var(--r2);background:var(--ink);color:var(--bg);padding:16px 18px;display:flex;flex-direction:column;gap:12px;align-items:flex-start;max-width:44ch}
+.cp-dentro p{font-size:.9375rem;line-height:1.45}
+.cp-dentro .cp-ig-t{font-size:1.25rem}
+/* il disegno della barra del browser di Instagram, con la freccia su «⋯» */
+.cp-ig-barra{position:relative;align-self:stretch;display:flex;align-items:center;gap:12px;height:44px;margin-top:34px;padding:0 12px;border-radius:12px;background:var(--bg);color:var(--ink);font:600 1rem var(--titoli)}
+.cp-ig-barra .cp-ig-url{flex:1;text-align:center;font-weight:500;color:var(--muted);font-size:.9375rem}
+.cp-ig-barra .cp-ig-pt{height:30px;font-size:1.125rem}
+.cp-ig-barra .cp-ig-freccia{position:absolute;right:30px;bottom:30px;width:58px;height:58px;color:#F2C9A0;transform:rotate(90deg)}
 
 /* blocchi con il telefono accanto */
 .cp-blocco{display:grid;gap:26px;align-items:center}
@@ -83,6 +99,7 @@
 .cp-no li{display:flex;gap:12px;align-items:flex-start;font-size:1.0625rem}
 .cp-no .ic-s{flex:none;margin-top:5px;color:var(--marca-t)}
 .cp-fid{display:grid;gap:16px}
+.cp-ia{border-left:3px solid var(--linea2);padding-left:12px;max-width:52ch}
 .cp-carta{background:var(--carta);border-bottom:3px solid var(--linea2);border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:10px}
 .cp-carta h3{font:400 1.375rem/1.2 var(--parole)}
 .cp-carta p{color:var(--muted)}
@@ -104,10 +121,7 @@
 .cp-video{display:flex;flex-direction:column;gap:22px}
 .cp-vid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px 14px}
 .cp-vid li{display:flex;flex-direction:column;gap:8px}
-.cp-vid video,.cp-vposter{display:block;width:100%;aspect-ratio:9/16;border-radius:16px;background:#2B2024;object-fit:cover}
-.cp-vposter{position:relative;overflow:hidden}
-.cp-vposter img{width:100%;height:100%;object-fit:cover;object-position:top;opacity:.55}
-.cp-atteso{position:absolute;left:8px;right:8px;bottom:8px;padding:8px;border:2px dashed #fff;border-radius:10px;color:#fff;font:600 .8125rem/1.3 var(--titoli);word-break:break-all;background:rgba(43,32,36,.7)}
+.cp-vid video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:16px;background:#2B2024;object-fit:cover}
 .cp-vid b{font:700 1rem/1.3 var(--titoli)}
 .cp-vid small{font-size:.9375rem;color:var(--muted);line-height:1.4}
 .cp-vid .cp-v-grande{max-width:300px}
@@ -141,4 +155,4 @@
  .cp-vid{grid-template-columns:repeat(auto-fill,minmax(168px,1fr))}
  .cp-fine{padding:40px}
 }
-@media print{.cp-seq img:not(:first-child),.cp-cap,.cp-ferma,.cp-video{display:none}}
+@media print{.cp-seq img:not(:first-child),.cp-cap,.cp-ferma,.cp-video,.cp-ig{display:none}}
