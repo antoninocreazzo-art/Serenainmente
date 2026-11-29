@@ -774,7 +774,7 @@ CP_PER = [('Con i bambini', 'agenda', 'L\'agenda di oggi con il nuoto di Sofia e
          'La settimana di casa la mandi a chi ti aiuta, ai nonni o alla babysitter. Prima togli quello che non serve.']),
        ('Con i genitori anziani', 'rosa', 'La pagina Oggi con le sole cose di Rosa: «Serena ricorda, per Rosa: Visita cardiologica. C\'è da chiamare per prenotare»', ' giro',
         ['Tocca il suo nome e vedi solo le sue cose.',
-         'La pastiglia per la pressione delle 20 arriva in «Oggi» all\'ora giusta.',
+         'La pastiglia per la pressione delle 20 la trovi in «Oggi», con l\'ora e il nome.',
          'Le visite da prenotare, con le telefonate al CUP una dopo l\'altra.',
          'Le carte che scadono, come la tessera sanitaria o l\'esenzione ticket, in «Documenti e scadenze».']),
        ('Per la casa', 'spesa', 'La lista della spesa divisa per reparti: frutta e verdura, salumi e gastronomia, carne e pesce, latte uova e formaggi', '',
@@ -805,7 +805,7 @@ CP_NON_FA = ['Non ti chiede un account: niente email, niente numero, niente pass
 # video (/home/claude/prove/video-app/<nome>-sito.mp4): li copia gen/copia_video_app.py, che scrive anche le durate
 # (da DURATE.txt) in gen/video-app-durate.json. Un video senza il suo file non si vede, nemmeno nell'anteprima:
 # niente riquadri vuoti, e il nome del file non compare mai a schermo.
-VIDEO_TUTTA = ('serena-in-70-secondi', 'Serena in 70 secondi', 'La Home, un «+» scritto come si parla, una medicina per Rosa, la spesa per reparto, la copia dei dati.', 'home')
+VIDEO_TUTTA = ('serena-in-70-secondi', 'Serena in un minuto', 'La Home, un «+» scritto come si parla, una medicina per Rosa, la spesa per reparto, la copia dei dati.', 'home')
 VIDEO_IMPARA = [('tutorial-1-iphone', '1 · Metterla sull\'iPhone', 'Da Safari, con «Condividi» e «Aggiungi alla schermata Home».', 'home'),
                 ('tutorial-2-android', '2 · Metterla su Android', 'Da Chrome: i tre puntini, «Aggiungi a schermata Home», «Installa».', 'profilo'),
                 ('tutorial-3-primo-profilo', '3 · Il primo profilo', 'Il tuo nome e la prima persona di casa.', 'famiglia'),
@@ -813,7 +813,7 @@ VIDEO_IMPARA = [('tutorial-1-iphone', '1 · Metterla sull\'iPhone', 'Da Safari, 
                 ('tutorial-5-salva-una-copia', '5 · Salva una copia', 'I dati sono solo sul telefono: una copia con password la tieni tu.', 'dati'),
                 ('tutorial-6-pin', '6 · Il PIN', 'Serena si apre solo con le tue quattro cifre.', 'dati'),
                 ('tutorial-7-lente', '7 · Cerca con la lente', 'Basta un pezzo di parola, o una frase come «pressione della nonna».', 'cerca')]
-VIDEO_30 = [('30s-pastiglia-nonna', '…non dimenticare la pastiglia della nonna', 'Alle 8 e alle 20 arriva in «Oggi», all\'ora giusta. Nessuna dose suggerita: la scrivi tu.', 'rosa'),
+VIDEO_30 = [('30s-pastiglia-nonna', '…non dimenticare la pastiglia della nonna', 'Alle 8 e alle 20 la trovi in «Oggi», con l\'ora e il nome. Nessuna dose suggerita: la scrivi tu.', 'rosa'),
             ('30s-pediatra', '…segnare il pediatra', '«pediatra Leo giovedì 9:30»: giorno, ora e persona, in una frase.', 'agenda'),
             ('30s-carta-identita', '…la carta d\'identità che scade', 'La scadenza tra le Scadenze e, se vuoi, nel calendario del telefono.', 'home'),
             ('30s-spesa', '…la spesa per reparto', '«biscotti», «detersivo piatti»: ognuno va nel suo reparto.', 'spesa'),
@@ -878,7 +878,7 @@ CORPO_APP = f'''{CP_DENTRO_ALTO}<div class="cp">
 <div class="cp-testo"><h1>Una cosa in meno <em>da tenere a mente.</em></h1>
 <p class="lead">Impegni, visite da prenotare, medicine, scadenze, spesa e conti: Serena li tiene per tutta la casa, in un'app sola. La apri e ti dice cosa c'è adesso, e per chi.</p>
 <ul class="cp-garanzie">{''.join(f'<li>{ic("check","ic-s")}{t}</li>' for t in ['Gratis', 'Senza account', 'Senza pubblicità', 'Anche senza rete'])}</ul>
-<div class="row">{b_app('apertura')}{f'<a class="btn btn-line" href="#video" data-umami-event="app-guarda">Guarda Serena in 70 secondi</a>' if c_tutta else '<a class="btn btn-line" href="#installa" data-umami-event="app-come-si-mette">Come si mette sul telefono</a>'}</div></div>
+<div class="row">{b_app('apertura')}{f'<a class="btn btn-line" href="#video" data-umami-event="app-guarda">Guarda Serena in un minuto</a>' if c_tutta else '<a class="btn btn-line" href="#installa" data-umami-event="app-come-si-mette">Come si mette sul telefono</a>'}</div></div>
 <div class="cp-vista"><div class="cp-tel"><div class="cp-seq">{seq_img}</div></div>
 <p class="cp-cap" aria-hidden="true">{seq_cap}</p>
 <button class="cp-ferma" type="button" data-ferma hidden aria-pressed="false"><i aria-hidden="true"></i><span>Ferma le schermate</span></button></div>
