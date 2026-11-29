@@ -56,6 +56,9 @@
 @keyframes cp-punta{50%{transform:translate(5px,-5px)}}
 .cp-ig-t{font:700 1.375rem/1.25 var(--titoli);max-width:22ch}
 .cp-ig-pt{display:inline-grid;place-items:center;min-width:1.6em;padding:0 .3em;border-radius:8px;background:#F2C9A0;color:#2B2024;font-weight:700;letter-spacing:.04em}
+.cp-ig-v{min-width:1.3em;padding:0}
+.cp-ig-avviso{font-size:.9375rem;line-height:1.45;max-width:44ch;padding:10px 12px;border-radius:10px;background:rgba(242,201,160,.16);border-left:3px solid #F2C9A0}
+.cp-ig-avviso[hidden]{display:none}
 .cp-ig-s{font-size:.9375rem;line-height:1.45;opacity:.85;max-width:44ch}
 .cp-ig .btn,.cp-dentro .btn{background:var(--bg);color:var(--ink);border-color:var(--bg)}
 .cp-ig .btn-line{background:transparent;color:var(--bg);border-color:currentColor}
@@ -63,6 +66,7 @@
 .cp-dentro p{font-size:.9375rem;line-height:1.45}
 .cp-dentro .cp-ig-t{font-size:1.25rem}
 /* il disegno della barra del browser di Instagram, con la freccia su «⋯» */
+.cp-ig-barra[hidden]{display:none}
 .cp-ig-barra{position:relative;align-self:stretch;display:flex;align-items:center;gap:12px;height:44px;margin-top:34px;padding:0 12px;border-radius:12px;background:var(--bg);color:var(--ink);font:600 1rem var(--titoli)}
 .cp-ig-barra .cp-ig-url{flex:1;text-align:center;font-weight:500;color:var(--muted);font-size:.9375rem}
 .cp-ig-barra .cp-ig-pt{height:30px;font-size:1.125rem}

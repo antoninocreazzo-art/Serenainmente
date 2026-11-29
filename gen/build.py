@@ -730,22 +730,26 @@ domande_pagine()  # domande
 APP = 'https://app.serenainmente.it/'
 SCOPRI = '/scopri/'
 # Dentro il browser di Instagram/Facebook «Apri l'app» aprirebbe Serena lì dentro, dove non si installa e i dati
-# possono sparire: lo script (APP_JS) nasconde il link e mostra «Copia l'indirizzo» e, solo su Android, «Apri in
-# Chrome» (un intent: Chrome apre app.serenainmente.it; se Chrome manca, il telefono apre l'indirizzo col browser
-# predefinito). Senza script e fuori da quei browser resta il solo «Apri l'app».
+# possono sparire: lo script (APP_JS) nasconde il link e mostra «Copia l'indirizzo» e, solo su Android, prima e in
+# evidenza «Apri in Chrome» (un intent: Chrome apre app.serenainmente.it; se Chrome manca, il telefono apre l'indirizzo
+# col browser predefinito); lì «Copia l'indirizzo» passa in secondo piano. Senza script e fuori da quei browser resta
+# il solo «Apri l'app». Le istruzioni dell'avviso cambiano col sistema: su iPhone «⋯», su Android «⋮» (prova sul
+# vero Samsung S22, 30 nov: il menu del browser di Instagram su Android ha «⋮» e «Apri con Samsung Browser»).
 APP_CHROME = 'intent://app.serenainmente.it/#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fapp.serenainmente.it%2F;end'
 APP_COPIATO = 'Indirizzo copiato: incollalo in Safari o Chrome'
 def b_app(dove, c=''):
     return (f'<a class="btn {c}" href="{APP}" rel="noopener" data-app-fuori data-umami-event="app-apri" data-umami-event-dove="{dove}">Apri l\'app {ic("arrow","ic-s")}</a>'
-            f'<button class="btn {c}" type="button" hidden data-app-dentro data-copia-app data-umami-event="app-copia-indirizzo" data-umami-event-dove="{dove}">Copia l\'indirizzo</button>'
-            f'<a class="btn btn-line" href="{e(APP_CHROME)}" hidden data-app-chrome data-umami-event="app-apri-chrome" data-umami-event-dove="{dove}">Apri in Chrome</a>')
+            f'<a class="btn {c}" href="{e(APP_CHROME)}" hidden data-app-chrome data-umami-event="app-apri-chrome" data-umami-event-dove="{dove}">Apri in Chrome {ic("arrow","ic-s")}</a>'
+            f'<button class="btn {c}" type="button" hidden data-app-dentro data-copia-app data-umami-event="app-copia-indirizzo" data-umami-event-dove="{dove}">Copia l\'indirizzo</button>')
 # lo script che lo fa (anche su /ig/): riconosce il browser di Instagram/Facebook e Android
 APP_JS = ('<script>(function(){var d=document,u=navigator.userAgent||"",an=/Android/i.test(u),'
           'dentro=/Instagram|FBAN|FBAV|FB_IAB|FB4A|FBIOS|Messenger|Barcelona/i.test(u);if(!dentro)return;'
           'd.documentElement.setAttribute("data-dentro-ig","");'
           '[].forEach.call(d.querySelectorAll("[data-dentro],[data-app-dentro]"),function(x){x.hidden=false});'
           '[].forEach.call(d.querySelectorAll("[data-app-fuori]"),function(x){x.hidden=true});'
-          'if(an)[].forEach.call(d.querySelectorAll("[data-app-chrome]"),function(x){x.hidden=false});'
+          'if(an){[].forEach.call(d.querySelectorAll("[data-app-chrome],[data-os-android]"),function(x){x.hidden=false});'
+          '[].forEach.call(d.querySelectorAll("[data-os-ios]"),function(x){x.hidden=true});'
+          '[].forEach.call(d.querySelectorAll("[data-copia-app]"),function(x){x.classList.add("btn-line")})}'
           'var ia=d.querySelector("[data-ig-alto]"),ic=d.querySelector("[data-ig-chiudi]");if(ia&&ic)ic.addEventListener("click",function(){ia.hidden=true})'
           '})();'
           '(function(){var d=document,A="' + APP + '";function msg(t){var o=d.querySelector(".toast");if(o)o.remove();var e=d.createElement("div");e.className="toast";e.setAttribute("role","status");e.textContent=t;d.body.appendChild(e);setTimeout(function(){e.remove()},3500)}'
@@ -775,20 +779,30 @@ seq_cap = ''.join(f'<span>{e(c)}</span>' for _, _, c in CP_SEQ)
 # Dentro Instagram o Facebook (il loro browser interno) Serena non si installa e i dati potrebbero non restare.
 # In cima alla pagina, fisso, un cartello con una freccia grande verso l'angolo in alto a destra, dove quei browser
 # hanno «⋯»; più giù, in «Mettila sul telefono», lo stesso avviso con il disegno della barra. Si vedono solo lì dentro.
-CP_IG_TESTO = 'Tocca <b class="cp-ig-pt">⋯</b> e scegli <span class="cp-nw">«Apri nel browser»</span>'
-CP_IG_SOTTO = 'Dentro Instagram o Facebook Serena non si mette sul telefono, e quello che scrivi potrebbe non restare. A volte la voce si chiama «Apri in Safari» o «Apri nel browser esterno».'
+CP_IG_SOTTO = 'Dentro Instagram o Facebook Serena non si mette sul telefono, e quello che scrivi potrebbe non restare.'
+# iPhone (e ogni sistema che non è Android): «⋯»; Android: «⋮». Le parti Android partono nascoste, le accende APP_JS.
+CP_IG_TESTO = ('<span data-os-ios>Tocca <b class="cp-ig-pt">⋯</b> in alto a destra e scegli <span class="cp-nw">«Apri nel browser esterno»</span></span>'
+               '<span data-os-android hidden>Tocca <b class="cp-ig-pt cp-ig-v">⋮</b> in alto a destra</span>')
+CP_IG_PIU = ('<span data-os-ios>A volte la voce si chiama «Apri in Safari».</span>'
+             '<span data-os-android hidden>Poi scegli «Apri con…» e il nome del browser.</span>')
+CP_IG_SAMSUNG = ('<p class="cp-ig-avviso" data-os-android hidden><b>Se la voce dice «Apri con Samsung Browser»</b>, è meglio usare il tasto '
+                 '«Apri in Chrome» qui sotto: con il browser Samsung Serena non si installa bene.</p>')
+CP_IG_CHROME = f'<a class="btn btn-sm" href="{e(APP_CHROME)}" hidden data-app-chrome data-umami-event="app-apri-chrome" data-umami-event-dove="avviso">Apri in Chrome {ic("arrow","ic-s")}</a>'
 CP_IG_COPIA = f'<button class="btn btn-sm" type="button" data-copia-app data-umami-event="app-copia-indirizzo" data-umami-event-dove="avviso">Copia l\'indirizzo</button>'
 CP_IG_FRECCIA = ('<svg class="cp-ig-freccia" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
                  '<path d="M14 112C30 70 58 38 104 16"/><path d="M66 12l40 3-15 37"/></svg>')
 CP_DENTRO_ALTO = f'''<div class="cp-ig" data-dentro data-ig-alto hidden role="dialog" aria-labelledby="cp-ig-t">{CP_IG_FRECCIA}
 <p class="cp-ig-t" id="cp-ig-t">{CP_IG_TESTO}</p>
-<p class="cp-ig-s">{CP_IG_SOTTO}</p>
-<div class="row">{CP_IG_COPIA}<button class="btn btn-sm btn-line" type="button" data-ig-chiudi>Chiudi</button></div></div>'''
+<p class="cp-ig-s">{CP_IG_SOTTO} {CP_IG_PIU}</p>
+{CP_IG_SAMSUNG}
+<div class="row">{CP_IG_CHROME}{CP_IG_COPIA}<button class="btn btn-sm btn-line" type="button" data-ig-chiudi>Chiudi</button></div></div>'''
 CP_DENTRO = f'''<div class="cp-dentro" data-dentro hidden role="note">
-<div class="cp-ig-barra" aria-hidden="true"><span>✕</span><span class="cp-ig-url">serenainmente.it</span><span class="cp-ig-pt">⋯</span>{CP_IG_FRECCIA}</div>
+<div class="cp-ig-barra" data-os-ios aria-hidden="true"><span>✕</span><span class="cp-ig-url">serenainmente.it</span><span class="cp-ig-pt">⋯</span>{CP_IG_FRECCIA}</div>
+<div class="cp-ig-barra" data-os-android hidden aria-hidden="true"><span class="cp-ig-url">serenainmente.it</span><span>✕</span><span class="cp-ig-pt cp-ig-v">⋮</span>{CP_IG_FRECCIA}</div>
 <p class="cp-ig-t">{CP_IG_TESTO}</p>
-<p>{CP_IG_SOTTO}</p>
-{CP_IG_COPIA}</div>'''
+<p>{CP_IG_SOTTO} {CP_IG_PIU}</p>
+{CP_IG_SAMSUNG}
+<div class="row">{CP_IG_CHROME}{CP_IG_COPIA}</div></div>'''
 
 CP_PER = [('Con i bambini', 'agenda', 'L\'agenda di oggi con il nuoto di Sofia e la domanda «Chi ci va per Sofia?» con Anna, Luca e Rosa', '',
         ['Il vaccino di Leo, il nuoto di Sofia, la riunione a scuola: ognuno col suo colore.',
@@ -1159,7 +1173,7 @@ ig_altri = [t for t in TOOLS if t[0] not in visti and t[0] != '/scopri/']  # l'a
 IG_APP = f'''<section class="ig-app vetro"><p class="eyebrow">L'app di Serena · gratis</p><h1>Una cosa in meno <em>da tenere a mente.</em></h1>
 <p>Impegni, visite da prenotare, medicine, scadenze, spesa e conti di tutta la casa, in un'app sola. Senza account: quello che scrivi resta sul telefono.</p>
 <div class="row">{b_app('ig')}</div>
-<p class="small" data-dentro hidden>Dentro Instagram Serena non si mette sul telefono: copia l'indirizzo, <b>app.serenainmente.it</b>, e incollalo in Safari o Chrome.</p>
+<p class="small" data-dentro hidden><span data-os-ios>Dentro Instagram Serena non si mette sul telefono: copia l'indirizzo, <b>app.serenainmente.it</b>, e incollalo in Safari.</span><span data-os-android hidden>Dentro Instagram Serena non si mette sul telefono: tocca «Apri in Chrome». Se non si apre, copia l'indirizzo, <b>app.serenainmente.it</b>, e incollalo in Chrome.</span></p>
 <a class="ig-app-come" href="~/scopri/#installa" data-umami-event="ig-come-si-mette">Come si mette sul telefono {ic('arrow','ic-s')}</a></section>'''
 IG_STILE = ('<style>.ig-app{display:flex;flex-direction:column;gap:12px;align-items:flex-start;padding:22px 20px;margin-top:22px;border-radius:var(--r2)}'
             '.ig-app h1{font-size:clamp(1.75rem,7.5vw,2.375rem);line-height:1.08}.ig-app h1 em{color:var(--marca-t)}.ig-app .eyebrow{margin:0}'
