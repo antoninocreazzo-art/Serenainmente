@@ -798,7 +798,7 @@ CP_DENTRO_ALTO = f'''<div class="cp-ig" data-dentro data-ig-alto hidden role="di
 <div class="row">{CP_IG_CHROME}{CP_IG_COPIA}<button class="btn btn-sm btn-line" type="button" data-ig-chiudi>Chiudi</button></div></div>'''
 CP_DENTRO = f'''<div class="cp-dentro" data-dentro hidden role="note">
 <div class="cp-ig-barra" data-os-ios aria-hidden="true"><span>✕</span><span class="cp-ig-url">serenainmente.it</span><span class="cp-ig-pt">⋯</span>{CP_IG_FRECCIA}</div>
-<div class="cp-ig-barra" data-os-android hidden aria-hidden="true"><span class="cp-ig-url">serenainmente.it</span><span>✕</span><span class="cp-ig-pt cp-ig-v">⋮</span>{CP_IG_FRECCIA}</div>
+<div class="cp-ig-barra cp-ig-barra-an" data-os-android hidden aria-hidden="true"><span>✕</span><span class="cp-ig-url">serenainmente.it<small>Instagram</small></span><svg class="cp-ig-crono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 13.5V9.5M9.5 2.5h5M18.5 6.5l1.5-1.5"/></svg><span class="cp-ig-pt cp-ig-v">⋮</span>{CP_IG_FRECCIA}</div>
 <p class="cp-ig-t">{CP_IG_TESTO}</p>
 <p>{CP_IG_SOTTO} {CP_IG_PIU}</p>
 {CP_IG_SAMSUNG}
