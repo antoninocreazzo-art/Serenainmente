@@ -301,7 +301,7 @@ def page(path, title, desc, body, ld=None, cls='', seo=None, og=None, pre=''):
 <div class="ft-in">
 <div class="ft-brand"><a class="brand" href="~/">{LOGO_PIEDE}</a><p>Guide brevi con le loro fonti, strumenti gratuiti e parole in cui ritrovarsi, per chi si prende cura della famiglia.</p>
 <a class="ft-ig" href="{IG}" rel="noopener" data-umami-event="instagram">{ic('insta')} Segui @serenainmente</a></div>
-<nav aria-label="Esplora"><h2>Esplora</h2><ul><li><a href="~/guide/">Guide</a></li><li><a href="~/da-sapere/">Da sapere</a></li><li><a href="~/domande/">Domande rapide</a></li><li><a href="~/vocabolario/">Il vocabolario di Serena</a></li><li><a href="~/risorse/">Strumenti gratuiti</a></li><li><a href="~/gestionale/">Il gestionale di famiglia</a></li>{FRASI_LI}</ul></nav>
+<nav aria-label="Esplora"><h2>Esplora</h2><ul><li><a href="~/guide/">Guide</a></li><li><a href="~/da-sapere/">Da sapere</a></li><li><a href="~/domande/">Domande rapide</a></li><li><a href="~/vocabolario/">Il vocabolario di Serena</a></li><li><a href="~/risorse/">Strumenti gratuiti</a></li><li><a href="~/gestionale/">L'app di Serena</a></li>{FRASI_LI}</ul></nav>
 <nav aria-label="Serena"><h2>Serena</h2><ul><li><a href="~/chi-e-serena/">Chi è Serena</a></li><li><a href="~/metodo/">Il metodo</a></li><li><a href="~/fonti/">Le fonti</a></li><li><a href="~/correzioni/">Correzioni</a></li><li><a href="~/salvati/">I tuoi salvati</a></li><li><a href="~/privacy/">Privacy</a></li><li><a href="~/note-legali/">Note legali</a></li><li><a href="mailto:{MAIL}?subject=Segnalazione">Scrivi o segnala un errore</a></li></ul></nav>
 </div>
 <div class="ft-low"><p>Serena è ideata e curata da una persona, con il supporto dell'intelligenza artificiale per testi, immagini e verifica delle fonti. Informazioni generali: non sostituiscono il parere del pediatra o del medico.</p>
@@ -419,14 +419,14 @@ def tabella(t):
     return f'<section><h2>{e(t["titolo"])}</h2><div class="tbl{' pila' if pila else ''}"><table><thead><tr>{th}</tr></thead><tbody>{"".join(tr(r) for r in t["righe"])}</tbody></table></div>{nota}</section>'
 def strumento_breve(key):
     if not key: return ''
-    h, t = {'gestionale': ('/gestionale/', 'Il gestionale di famiglia'), 'preparo': ('/strumenti/preparo-la-visita/', 'Apri «Preparo la visita»'), 'medicine': ('/strumenti/medicine-di-casa/', 'Apri «Medicine di casa»')}.get(key, (None, None))
+    h, t = {'gestionale': ('/gestionale/', 'L\'app di Serena'), 'preparo': ('/strumenti/preparo-la-visita/', 'Apri «Preparo la visita»'), 'medicine': ('/strumenti/medicine-di-casa/', 'Apri «Medicine di casa»')}.get(key, (None, None))
     if key == 'gestionale': return ''
     if not h: f = key.split(':', 1)[1]; h, t = f'/stampabili/{f}/', 'Guarda il foglio da stampare'
     return f'<a class="btn btn-full" href="~{h}" data-umami-event="guida-strumento-alto">{t} {ic("arrow","ic-s")}</a>'
 def strumento_box(key):
     if not key: return ''
     if key == 'gestionale':
-        return f'''<aside class="tool"><span class="chip">Strumento gratuito</span><h2>Il gestionale di famiglia</h2><p>Visite, scadenze e documenti in un file solo. I dati restano tuoi.</p><a class="btn" href="~/gestionale/" data-umami-event="guida-strumento" data-umami-event-tool="gestionale">Scopri il gestionale {ic('arrow','ic-s')}</a></aside>'''
+        return f'''<aside class="tool"><span class="chip">Gratis, sul telefono</span><h2>L'app di Serena</h2><p>Visite, scadenze, medicine e documenti di tutta la famiglia, in un posto solo. Quello che scrivi resta sul tuo telefono.</p><a class="btn" href="~/gestionale/" data-umami-event="guida-strumento" data-umami-event-tool="gestionale">Scopri l'app {ic('arrow','ic-s')}</a></aside>'''
     if key == 'preparo':
         return f'''<aside class="tool"><span class="chip">Strumento gratuito, dal telefono</span><h2>Preparo la visita</h2><p>Scrivi a casa cosa hai notato e le domande in ordine; in ambulatorio le hai davanti, con lo spazio per le risposte. Resta solo sul tuo telefono.</p><a class="btn" href="~/strumenti/preparo-la-visita/" data-umami-event="guida-strumento" data-umami-event-tool="preparo">Apri lo strumento {ic('arrow','ic-s')}</a></aside>'''
     if key == 'medicine':
@@ -436,7 +436,7 @@ def strumento_box(key):
 # (indirizzo, titolo, descrizione, icona, chiave, per chi, miniatura, etichetta)
 TOOLS = [('/strumenti/preparo-la-visita/', 'Preparo la visita', 'Le domande in ordine e lo spazio per le risposte. Si usa dal telefono.', 'list', 'preparo', 'bambino anziano', None, 'Dal telefono'),
          ('/strumenti/medicine-di-casa/', 'Medicine di casa', 'La lista delle medicine, da stampare grande o mandare, con i promemoria degli orari.', 'clock', 'medicine', 'anziano', None, 'Telefono e computer'),
-         ('/gestionale/', 'Il gestionale di famiglia', 'Visite, scadenze, documenti e la settimana in un file solo.', 'calendar', 'gestionale', 'bambino anziano', mini('gestionale'), 'File gratuito')] + \
+         ('/gestionale/', 'L\'app di Serena', 'Visite, scadenze, medicine, documenti e la settimana di casa, sul telefono.', 'calendar', 'gestionale', 'bambino anziano', mini('app'), 'Sul telefono · gratis')] + \
         [(f'/stampabili/{f}/', t, d + '.', 'download', f, ST_PER[f], mini('foglio-' + f), 'Da stampare') for f, t, d in STAMPABILI]
 def anteprima(k):
     """Mini-anteprima animata di uno strumento, con dati di esempio (inventati). Parte quando si vede e gira una volta
@@ -718,56 +718,53 @@ if DS:
 {gruppi_ds}''', cls='p-list p-ds-i'))
 domande_pagine()  # domande
 
-# ---------- gestionale ----------
-SCHEDE = [('Inizia da qui', 'Appena lo apri: le scadenze dei prossimi 30 giorni, le visite delle prossime due settimane, i documenti da rinnovare e la lista dei prossimi impegni, dal più vicino. Più sotto, quello che è rimasto indietro.'),
-          ('Famiglia', 'I nomi di casa, scritti una volta sola: diventano il menu di tutte le altre schede. L\'età si calcola dalla data di nascita.'),
-          ('Scadenze', 'Richiami, rinnovi, iscrizioni, pagamenti. Se si ripete ogni mese o ogni anno, la data si sposta da sola. Spunta «Fatto» e sparisce.'),
-          ('Visite', 'Data, ora, per chi e dove; lo stato (programmata, completata, annullata); la data entro cui disdire, che puoi correggere se la tua struttura dice diverso; il ticket. Poi le domande da fare.'),
-          ('Documenti', 'La cartellina: dove sta ogni documento, su carta e online, e quando scade. Due mesi prima compare tra gli impegni.'),
-          ('Settimana, Contatti, Prime volte', 'La settimana fissa di tutti, i numeri utili da stampare, i ricordi scritti il giorno stesso.')]
-b_excel = f'<a class="btn {{c}}" href="{GEST}" download data-umami-event="gestionale-excel">{ic("download","ic-s")} Scarica il file Excel</a>'
-b_fogli = f'<a class="btn {{c}}" href="{e(SHEETS)}" rel="noopener" data-umami-event="gestionale-fogli">Apri in Fogli Google</a>' if SHEETS else ''
-passi_pc = '<ol><li>Scarica il file Excel e aprilo.</li><li>Nella scheda <b>Famiglia</b> scrivi i nomi di casa.</li><li>Aggiungi una visita o una scadenza, poi apri <b>Inizia da qui</b>: trovi il riepilogo.</li></ol>'
-passi_tel = '<ol><li>Tocca «Apri in Fogli Google».</li><li>Google ti propone di fare una copia: tocca <b>Crea una copia</b>. È tua, nel tuo Drive.</li><li>Nella scheda <b>Famiglia</b> scrivi i nomi di casa.</li><li>Aggiungi il primo impegno e usa il file dall\'app Fogli Google.</li></ol>'
-pages.append(page('/gestionale/', 'Il gestionale di famiglia', 'Un file gratuito per organizzare documenti, scadenze, visite, la settimana e i ricordi della famiglia.', f'''
+# ---------- l'app di Serena (29 nov 2026: al posto del gestionale Excel, decisione del presidente) ----------
+# L'indirizzo /gestionale/ resta, perché ci portano post, QR e link già in giro. Il file Excel resta in /scarica
+# (chi aveva il link lo scarica ancora), ma il sito non lo propone più. gen/gestionale.py non serve più al sito.
+APP = 'https://app.serenainmente.it/'
+b_app = f'<a class="btn {{c}}" href="{APP}" rel="noopener" data-umami-event="app-apri">Apri l\'app {ic("arrow","ic-s")}</a>'
+APP_PUNTI = ['Una frase sola ti dice cosa c\'è oggi, e per chi', 'Scrivi come parli: «domani alle 10 dentista per Luca», e Serena lo mette al suo posto',
+             'Tutta la famiglia, ognuno col suo colore', 'Gratis e senza account: quello che scrivi resta sul tuo telefono']
+APP_DENTRO = [('Oggi', 'Appena la apri: cosa c\'è adesso, cosa viene dopo e cosa Serena tiene d\'occhio. I conti da pagare, le cose da fare, la spesa e i documenti in scadenza a portata di dito.'),
+              ('Agenda', 'Gli impegni di tutti, giorno per giorno, con le visite, le medicine da prendere e le cose da fare.'),
+              ('Il tasto «+»', 'Scrivi o incolla un messaggio: Serena capisce cosa, quando e per chi, e ti fa vedere come l\'ha capito prima di metterlo via.'),
+              ('Famiglia', 'Le persone di casa, con le loro cose: visite, scadenze, medicine, documenti.'),
+              ('Liste', 'Da fare, spesa, conti, scadenze, note: ognuna al suo posto.'),
+              ('SOS', 'Sempre in alto: i numeri da chiamare quando serve, senza cercarli.')]
+passi_android = '<ol><li>Apri <b>app.serenainmente.it</b> con Chrome o Samsung Internet.</li><li>In <b>Profilo</b> tocca «Installa Serena», oppure dal menu del browser scegli «Aggiungi a schermata Home».</li><li>Serena ha la sua icona, come le altre app, e si apre anche senza rete.</li></ol>'
+passi_iphone = '<ol><li>Apri <b>app.serenainmente.it</b> con Safari.</li><li>Tocca il tasto <b>Condividi</b>, poi «Aggiungi alla schermata Home».</li><li>Serena ha la sua icona, come le altre app, e si apre anche senza rete.</li></ol>'
+pages.append(page('/gestionale/', 'L\'app di Serena', 'L\'app gratuita di Serena: visite, scadenze, medicine, documenti e la settimana di casa sul telefono. Senza account, i dati restano sul telefono.', f'''
 <section class="gs-hero wrap">
-<div class="gs-txt"><span class="chip">File gratuito · senza registrazione</span><h1>Il gestionale <em>di famiglia</em></h1>
-<p class="lead">Il quaderno di casa, in un file solo. Lo apri e vedi subito cosa c'è da fare, entro quando e per chi: visite, scadenze e documenti.</p>
-<div class="row solo-tocco">{b_fogli.format(c='')}{b_excel.format(c='btn-line')}</div>
-<div class="row solo-mouse">{b_excel.format(c='')}{b_fogli.format(c='btn-line')}</div>
-<p class="small solo-tocco">Dal telefono conviene Fogli Google: tocca «Apri in Fogli Google», poi «Crea una copia», e il file è tuo. Nessun dato che scrivi arriva a Serena.</p>
-<p class="small solo-mouse">Sul computer si apre con Excel o Numbers. Nessun dato che scrivi arriva a Serena.</p>
-<div class="azioni">{salva('/gestionale/', 'Il gestionale di famiglia')}</div></div>
-<img class="gs-shot" src="~/assets/gestionale/inizia-sm.webp" srcset="~/assets/gestionale/inizia-sm.webp 800w, ~/assets/gestionale/inizia.webp 1600w" sizes="(min-width:960px) 520px, 92vw" alt="La prima scheda del file, «Inizia da qui»: le scadenze dei prossimi giorni e i prossimi impegni" width="1600" height="1000" decoding="async" fetchpriority="high">
+<div class="gs-txt"><span class="chip">Gratis · senza account · sul telefono</span><h1>L'app <em>di Serena</em></h1>
+<p class="lead">Visite, scadenze, medicine, documenti e la settimana di casa, in un posto solo. La apri e vedi subito cosa c'è oggi, e per chi.</p>
+<div class="row">{b_app.format(c='')}</div>
+<p class="small">Si apre dal browser, senza passare dagli store. Quello che scrivi resta sul tuo telefono: non arriva a noi.</p>
+<div class="azioni">{salva('/gestionale/', 'L\'app di Serena')}</div></div>
+<img class="gs-shot gs-tel" src="~/assets/app/home-sm.webp" srcset="~/assets/app/home-sm.webp 390w, ~/assets/app/home.webp 780w" sizes="(min-width:960px) 320px, 70vw" alt="La pagina Oggi dell'app: il saluto, le persone di casa, la prossima cosa da fare e i riquadri di conti, cose da fare, spesa e documenti" width="780" height="1688" decoding="async" fetchpriority="high">
 </section>
 <section class="wrap-t gs-body">
-<section><h2>Come si comincia</h2>
-<details class="piega solo-tocco" open><summary>Dal telefono, in 4 passaggi</summary>{passi_tel}</details>
-<details class="piega solo-tocco"><summary>Dal computer, in 3 passaggi</summary>{passi_pc}</details>
-<details class="piega solo-mouse" open><summary>Dal computer, in 3 passaggi</summary>{passi_pc}</details>
-<details class="piega solo-mouse"><summary>Dal telefono, in 4 passaggi</summary>{passi_tel}</details>
+<section><ul class="ticks">{''.join(f'<li>{ic("check","ic-s")}<span>{p}</span></li>' for p in APP_PUNTI)}</ul></section>
+<section><h2>Come si mette sul telefono</h2>
+<details class="piega" open><summary>Su Android</summary>{passi_android}</details>
+<details class="piega"><summary>Su iPhone</summary>{passi_iphone}</details>
 </section>
-<section><ul class="ticks">{''.join(f'<li>{ic("check","ic-s")}<span>{p}</span></li>' for p in GEST_PUNTI)}</ul></section>
-<figure class="vid"><video controls playsinline muted preload="none" poster="~/video/gestionale-tutorial.jpg" width="1080" height="1920" data-umami-event="gestionale-video"><source src="~/video/gestionale-tutorial.mp4" type="video/mp4"></video>
-<figcaption><b>Come si usa, in un minuto.</b> Il video è senza audio.</figcaption></figure>
 <section><h2>Cosa c'è dentro</h2>
-{''.join(f'<details class="piega"><summary>{e(a)}</summary><p>{e(b)}</p></details>' for a, b in SCHEDE)}</section>
-<figure class="shot"><img src="~/assets/gestionale/visite.webp" alt="La scheda Visite: data, ora, per chi, medico o struttura, stato, data entro cui disdire e ticket" loading="lazy" decoding="async" width="1800" height="478"><figcaption>La scheda Visite, con le righe di esempio che trovi nel file.</figcaption></figure>
-<section class="box box-salvia"><h2>Come si usa</h2><ul class="plain"><li>Comincia dalla scheda Famiglia: scrivi i nomi di casa.</li><li>Le celle da compilare hanno il testo blu; quelle nere si calcolano da sole. Le righe di esempio vanno cancellate.</li><li>Sul computer aprilo con Excel; sul telefono usa la copia in Fogli Google.</li><li>Il file non manda notifiche: ti mostra cosa arriva ogni volta che lo apri.</li><li>Non è un archivio medico: scrivi solo quello che serve. Il file resta dove lo salvi tu, e nessun dato arriva a Serena.</li></ul></section>
-<section><h2>Preferisci qualcosa di più semplice?</h2><ul class="rows">{riga('~/strumenti/preparo-la-visita/', 'Preparo la visita', 'Si usa dal telefono, senza scaricare niente', icona='list')}{riga('~/strumenti/medicine-di-casa/', 'Medicine di casa', 'Per chi segue una persona anziana: lista, stampa grande e promemoria', icona='clock')}{riga('~/stampabili/settimana-sul-frigo/', 'La settimana di tutti', 'Un foglio da stampare e attaccare al frigo', mini('foglio-settimana-sul-frigo'))}</ul></section>
+{''.join(f'<details class="piega"><summary>{e(a)}</summary><p>{e(b)}</p></details>' for a, b in APP_DENTRO)}</section>
+<section class="box box-salvia"><h2>Da sapere</h2><ul class="plain"><li>Non serve un account: Serena non manda quello che scrivi a nessuno.</li><li>Se cambi telefono, prima salva una copia da Profilo → «I tuoi dati».</li><li>Serena aiuta a ricordare e organizzare. Non fa diagnosi e non sostituisce il medico.</li><li>Tutto quello che riguarda i dati è spiegato nell'informativa, dentro l'app.</li></ul></section>
+<section><h2>Preferisci qualcosa di più semplice?</h2><ul class="rows">{riga('~/strumenti/preparo-la-visita/', 'Preparo la visita', 'Si usa dal telefono, senza installare niente', icona='list')}{riga('~/strumenti/medicine-di-casa/', 'Medicine di casa', 'Per chi segue una persona anziana: lista, stampa grande e promemoria', icona='clock')}{riga('~/stampabili/settimana-sul-frigo/', 'La settimana di tutti', 'Un foglio da stampare e attaccare al frigo', mini('foglio-settimana-sul-frigo'))}</ul></section>
 <p class="small">Informazioni organizzative generali. Per vaccini, terapie e documenti sanitari il riferimento resta il pediatra, il medico o la ASL.</p>
-{share('/gestionale/', 'Il gestionale di famiglia')}
+{share('/gestionale/', 'L\'app di Serena')}
 </section>'''))
 
 # ---------- strumenti gratuiti ----------
 ck_rows = ''.join(f'''<li class="due"><a class="rowl" href="~/guide/{g['slug']}/#lista"><span class="t"><b>{e(g['titolo'])}</b><small>{len(g['checklist'])} cose da spuntare · si usa sul sito</small></span></a><a class="dl" href="~/guide/{g['slug']}/checklist.xlsx" download data-umami-event="checklist-excel" data-umami-event-guida="{g['slug']}" aria-label="Scarica la lista «{e(g.get('titolo_seo') or g['titolo'])}» in Excel">{ic('download','ic-s')} Excel</a></li>''' for g in GUIDE if g.get('checklist'))
 st_rows = ''.join(f'''<li class="due"><a class="rowl" href="~/stampabili/{f}/"><img src="~{mini('foglio-' + f)}" alt="" width="64" height="64" loading="lazy"><span class="t"><b>{e(t)}</b><small>{e(d)}</small></span></a><a class="dl" href="~/scarica/{f}.pdf" download data-umami-event="stampabile" data-umami-event-file="{f}" aria-label="Scarica «{e(t)}» in PDF">{ic('download','ic-s')} PDF</a></li>''' for f, t, d in STAMPABILI)
-pages.append(page('/risorse/', 'Strumenti gratuiti', 'Strumenti gratuiti per la famiglia: Preparo la visita, il gestionale di famiglia, fogli da stampare e le liste delle guide.', f'''
+pages.append(page('/risorse/', 'Strumenti gratuiti', 'Strumenti gratuiti per la famiglia: l\'app di Serena, Preparo la visita, fogli da stampare e le liste delle guide.', f'''
 <section class="ph-hd wrap-t"><h1>Strumenti <em>gratuiti</em></h1><p class="lead">Da usare subito, senza registrazione. Quello che scrivi resta sul tuo telefono o computer.</p></section>
 <section class="wrap-t"><h2 class="sec-t">Dal telefono, senza scaricare niente</h2><ul class="vivi">{''.join(f'<li><a class="tcard vetro vivo-t" href="~{h}" data-umami-event="risorse-strumento" data-umami-event-tool="{k}">{anteprima(k)}<b>{t}</b><small>{d}</small><span class="chip">Dal telefono · gratis</span></a></li>' for h, t, d, k in [('/strumenti/preparo-la-visita/', 'Preparo la visita', 'Le domande in ordine e lo spazio per le risposte del medico', 'preparo'), ('/strumenti/medicine-di-casa/', 'Medicine di casa', 'La lista delle medicine: si stampa grande, si manda, ricorda gli orari', 'medicine')])}</ul>
 <p class="small an-nota">Nelle anteprime, dati di esempio: quello che scrivi tu resta sul tuo telefono.</p></section>
 <section class="wrap-t"><h2 class="sec-t">Fogli da stampare</h2><ul class="rows">{st_rows}</ul></section>
-<section class="wrap-t"><h2 class="sec-t">Per chi usa il computer</h2><ul class="rows">{riga('~/gestionale/', 'Il gestionale di famiglia', 'Visite, scadenze, documenti e la settimana in un file Excel', mini('gestionale'))}</ul></section>
+<section class="wrap-t"><h2 class="sec-t">L'app di Serena</h2><ul class="rows">{riga('~/gestionale/', 'L\'app di Serena', 'Visite, scadenze, medicine, documenti e la settimana di casa, sul telefono', mini('app'))}</ul></section>
 <section class="wrap-t"><h2>Le liste da spuntare delle guide</h2><p class="lead-s">Ogni guida ha la sua lista: la spunti sul sito, la salvi in Note o la metti in calendario.</p><ul class="rows">{ck_rows}</ul></section>'''))
 
 # ---------- pagine dei fogli da stampare ----------
@@ -781,7 +778,7 @@ for f, t, d in STAMPABILI:
         rel += riga('~/strumenti/medicine-di-casa/', 'Medicine di casa', 'La stessa lista sul telefono, con i promemoria degli orari', icona='clock')
     if g: rel += riga_guida(g)
     if I['tool'] == 'gestionale':
-        rel += riga('~/gestionale/', 'Il gestionale di famiglia', 'Visite, scadenze, documenti e la settimana in un file', mini('gestionale'))
+        rel += riga('~/gestionale/', 'L\'app di Serena', 'Visite, scadenze, medicine e la settimana di casa, sul telefono', mini('app'))
     for f2, t2, d2 in STAMPABILI:
         if f2 != f: rel += riga(f'~/stampabili/{f2}/', t2, 'Foglio da stampare', mini('foglio-' + f2))
     ld = {"@context": "https://schema.org", "@type": "DigitalDocument", "name": I['h1'], "description": I['intro'], "encodingFormat": "application/pdf",
@@ -1057,7 +1054,7 @@ TAPPE = [('01', 'Crescita', 'rosa', 'Ogni giorno è una', 'prima volta.', 'Il so
           [('/guide/lista-medicine-genitore-anziano/', 'Le medicine di un genitore anziano'), ('/guide/visita-specialistica-come-funziona/', 'La visita specialistica, passo per passo')]),
          ('03', 'Organizzazione', 'salvia', 'Meno cose sparse.', 'Più spazio per te.', 'Documenti, domande per il medico, scadenze: strumenti gratuiti per fare ordine senza aggiungere fatica.',
           'meno<br>pensieri', 'viaggio-ordine', ('/strumenti/preparo-la-visita/', 'Prepara la prossima visita'),
-          [('/gestionale/', 'Il gestionale di famiglia'), ('/guide/documenti-sanitari-dove-trovarli/', 'Dove trovare i documenti sanitari')]),
+          [('/gestionale/', 'L\'app di Serena'), ('/guide/documenti-sanitari-dove-trovarli/', 'Dove trovare i documenti sanitari')]),
          ('04', 'Il tuo spazio', 'crema', 'Quello che ti serve,', 'a\u00a0portata di mano.', 'In ogni guida c\'è «Salva per dopo»: Serena la tiene da parte su questo telefono o computer, e la ritrovi anche senza rete. Niente account, niente dati che partono.',
           'tienilo<br>per dopo', 'viaggio-spazio', ('/salvati/', 'I tuoi salvati'),
           [('/risorse/', 'Tutti gli strumenti gratuiti'), ('/guide/', 'Tutte le guide')])]
@@ -1253,8 +1250,8 @@ IDX.append(voce('/strumenti/preparo-la-visita/', 'Preparo la visita', 'Scrivi a 
                 'preparo la visita domande pediatra medico dottore ambulatorio domani appuntamento', 'strumento telefono appuntare risposte specialista chiedo chiedere', az='Apri lo strumento', c='bambino anziano', fa=TUTTE_ETA, dq=1, ar='salute'))
 IDX.append(voce('/strumenti/medicine-di-casa/', 'Medicine di casa', 'La lista delle medicine di una persona: la stampi grande, la mandi a un familiare o al medico, e il calendario ti ricorda gli orari.', 'Strumento gratuito',
                 'medicine di casa lista medicine farmaci pastiglie pillole compresse terapia promemoria orari ricordare', 'anziano anziana nonna nonno mamma papà badante stampare grande', az='Apri lo strumento', c='anziano', fa=[], ar='organizzazione'))
-IDX.append(voce('/gestionale/', 'Il gestionale di famiglia', 'Visite, scadenze e documenti in un file solo, gratuito.', 'File gratuito',
-                'gestionale di famiglia organizzare settimana scadenze calendario agenda promemoria excel fogli google', 'visite documenti impegni file scaricare', az='Scopri il gestionale', i=mini('gestionale'), ar='organizzazione'))
+IDX.append(voce('/gestionale/', 'L\'app di Serena', 'Visite, scadenze, medicine, documenti e la settimana di casa, sul telefono. Gratis, senza account.', 'App gratuita',
+                'app serena applicazione gestionale di famiglia organizzare settimana scadenze calendario agenda promemoria medicine', 'visite documenti impegni telefono installare scaricare', az='Scopri l\'app', i=mini('app'), ar='organizzazione'))
 for f, t, d in STAMPABILI:
     IDX.append(voce(f'/stampabili/{f}/', t, d + '.', 'Foglio da stampare', t + ' stampare foglio pdf planner ' + {'settimana-sul-frigo': 'settimana organizzare frigo', 'domande-per-il-pediatra': 'pediatra visita domande', 'lista-delle-medicine': 'medicine farmaci pastiglie anziano nonna nonno mamma papà terapia'}[f],
                     d + ' ' + ' '.join(SP_INFO[f]['contiene']), az='Guarda il foglio', i=mini('foglio-' + f), c=ST_PER[f], fa=[] if ST_PER[f] == 'anziano' else TUTTE_ETA, ar=GN[SP_INFO[f]['guida']]['arg']))
@@ -1305,7 +1302,7 @@ if not PREVIEW:
     sm = ''.join(f'<url><loc>{SITE}{p}</loc><lastmod>{today}</lastmod></url>' for p in pages if p not in ('/privacy/', '/salvati/', '/senza-rete/') and not p.startswith(('/libri/', '/n/')))  # la pagina Privacy (col nome del titolare) resta fuori dai motori di ricerca
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
 else:
-    for d in ['assets/fonts', 'assets/brand', 'assets/gestionale', 'assets/foto', 'assets/mini', 'assets/ig', 'assets/stampabili', 'scarica']:
+    for d in ['assets/fonts', 'assets/brand', 'assets/gestionale', 'assets/app', 'assets/foto', 'assets/mini', 'assets/ig', 'assets/stampabili', 'scarica']:
         s = os.path.join(ROOT, d)
         if os.path.isdir(s): shutil.copytree(s, os.path.join(OUT, d), dirs_exist_ok=True)
     for f in ['stile3.css', 'sito.js']: shutil.copy(os.path.join(ROOT, 'assets', f), os.path.join(OUT, 'assets', f))

@@ -1119,3 +1119,7 @@ main :is(p,li,dd,summary,h1,h2,h3){overflow-wrap:break-word}
 .lb-gruppo{display:flex;flex-direction:column}
 .lb-gruppo h3{font-size:1.25rem;margin:10px 0 6px}
 @media print{.lb-voce{break-inside:avoid-page}.lb .src{break-inside:avoid}.lb .src a{min-height:0;display:block}.lb .src a::after{content:" " attr(href);font-weight:400;font-size:8pt;overflow-wrap:anywhere}.lb .src a .ic-s{display:none}}
+
+/* L'app di Serena su /gestionale/ (29 nov 2026): lo schermo del telefono non prende tutta la larghezza */
+.gs-shot.gs-tel{max-width:300px;margin:0 auto;display:block;border-radius:28px}
+@media (min-width:960px){.gs-shot.gs-tel{max-width:340px}}
