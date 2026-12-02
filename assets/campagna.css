@@ -176,6 +176,4 @@
  .cp-fine{padding:40px}
 }
 @media print{.cp-seq img:not(:first-child),.cp-cap,.cp-ferma,.cp-video,.cp-ig{display:none}}
-.cp-si .ic-s{color:var(--ok)}
-.cp-oggi-t{font:400 1.375rem/1.2 var(--parole);margin-top:8px}
 .cp-punto{flex:none;width:7px;height:7px;border-radius:50%;background:var(--marca-t);margin-top:11px;margin-left:5px;margin-right:4px}

@@ -849,18 +849,17 @@ CP_FILA = [(n, t, s, next(a for _, n_, a, _, _ in CP_PER if n_ == n)) for n, t, 
         ('sos-numeri', 'SOS', 'Sempre in alto: il 112 e i numeri utili.', 'Le schede emergenza della famiglia: chiama il 112, la guardia medica, il centro antiveleni'),
         ('dati', 'I tuoi dati', 'La copia la tieni tu. E il PIN, se vuoi.', 'I tuoi dati: Salva una copia, Riprendi da una copia, Imposta un PIN, il conteggio anonimo')]
 
-# «Detto chiaro» (2 dic 2026, scelta A del presidente dopo il parere di tre esperti): le promesse che valgono
-# sempre, separate da com'è la prima versione, che cambierà. Sotto «promette» solo ciò che vale davvero sempre.
-CP_PROMETTE = ['I tuoi dati sono tuoi: non li vendiamo e non li usiamo per la pubblicità.',
-          'Niente pubblicità.',
-          'Niente diagnosi e niente dosi: le dosi le scrivi tu, come da ricetta.',
-          'Prima di cambiare come tratta i tuoi dati, Serena te lo dice e ti chiede il permesso.']
+# «Detto chiaro» (2 dic 2026, presidente: «cauti sul futuro»: niente promesse per il domani, nemmeno se un giorno
+# la società cambiasse mano). Solo com'è Serena OGGI, più la nota sulla prima versione: l'unico impegno sul futuro è
+# quello che la legge chiede comunque (dire prima i cambi sul trattamento dei dati).
 CP_OGGI = ['Nessun account: niente email, niente numero, niente password.',
           'Quello che scrivi resta sul tuo telefono: Serena non lo manda a nessuno, nemmeno a noi. Se vuoi condividere qualcosa, lo mandi tu.',
+          'Non fa diagnosi e non suggerisce dosi: le dosi le scrivi tu, come da ricetta.',
+          'Non ha pubblicità.',
           'Vive su un telefono solo.',
           'Non usa l\'intelligenza artificiale.']
-CP_VERSIONE = ('Questa è la prima versione di Serena. Le prossime potranno aggiungere la famiglia condivisa fra più telefoni, '
-               'l\'account o l\'intelligenza artificiale: te lo diremo prima e ti chiederemo il permesso.')
+CP_VERSIONE = ('Questa è la prima versione di Serena: le prossime potranno essere diverse. Se cambierà qualcosa '
+               'su come tratta i tuoi dati, lo troverai scritto qui e nell\'informativa prima che succeda.')
 
 # I VIDEO. Ogni video è un file in video/app/<nome>.mp4 (720×1280, con musica) con la sua copertina
 # video/app/<nome>.jpg (altrimenti fa da copertina la schermata indicata). <nome> è lo stesso nome della catena dei
@@ -971,9 +970,7 @@ CORPO_APP = f'''{CP_DENTRO_ALTO}<div class="cp">
 </section>
 
 <section class="wrap cp-fid" id="fiducia">
-<div class="cp-testo"><p class="eyebrow">Detto chiaro</p><h2>Cosa Serena promette, oggi e domani.</h2>
-<ul class="cp-no cp-si">{''.join(f'<li>{ic("check","ic-s")}<span>{e(x)}</span></li>' for x in CP_PROMETTE)}</ul>
-<h3 class="cp-oggi-t">Com'è oggi.</h3>
+<div class="cp-testo"><p class="eyebrow">Detto chiaro</p><h2>Com'è Serena oggi.</h2>
 <ul class="cp-no cp-oggi">{''.join(f'<li><i class="cp-punto" aria-hidden="true"></i><span>{e(x)}</span></li>' for x in CP_OGGI)}</ul>
 <p class="small cp-nota">{e(CP_VERSIONE)}</p>
 <p class="small cp-ia">Per i testi, le immagini e la verifica delle fonti di questo sito, invece, ci aiutiamo anche con l'intelligenza artificiale. Ogni guida riporta le sue fonti.</p></div>
