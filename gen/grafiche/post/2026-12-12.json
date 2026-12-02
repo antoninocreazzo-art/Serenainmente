@@ -1,0 +1,66 @@
+[
+ {
+  "tipo": "frase",
+  "sfondo": "#FBF6F4",
+  "dim": 76,
+  "frase": "a te che i regali\nli hai nascosti\nin un posto\nsicurissimo…",
+  "freccia": true,
+  "rubricaSotto": "continua, scorri →",
+  "file": "2026-12-12-1.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#FBF6F4",
+  "conta": "1/6",
+  "frase": "Talmente sicuro\nche adesso\nnon ti ricordi\nquale sia.",
+  "file": "2026-12-12-2.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#FBF6F4",
+  "conta": "2/6",
+  "frase": "Hai guardato\nsopra l'armadio,\ndentro la valigia,\nnel box.",
+  "file": "2026-12-12-3.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#FBF6F4",
+  "conta": "3/6",
+  "frase": "Ne hai comprato un altro\nper sicurezza.\nPoi hai ritrovato\nil primo.",
+  "file": "2026-12-12-4.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#FBF6F4",
+  "conta": "4/6",
+  "frase": "La notte del 24\nmonterai qualcosa\ncon due pezzi avanzati\ne nessuna istruzione.",
+  "file": "2026-12-12-5.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#FBF6F4",
+  "conta": "5/6",
+  "frase": "La mattina del 25\ndurerà undici minuti.\nLo sai,\ne lo fai lo stesso.",
+  "file": "2026-12-12-6.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#FBF6F4",
+  "conta": "6/6",
+  "frase": "Perché quello che prepari\nnon è il regalo.\nÈ la faccia\ndi chi lo apre.",
+  "file": "2026-12-12-7.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#FBF6F4",
+  "frase": "Qual è il posto\ndove nascondi le cose\na casa tua?",
+  "file": "2026-12-12-8.jpg"
+ }
+]

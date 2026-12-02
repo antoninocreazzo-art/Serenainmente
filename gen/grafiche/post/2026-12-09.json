@@ -1,0 +1,45 @@
+[
+ {
+  "file": "2026-12-09-1.jpg",
+  "tipo": "frase",
+  "stile": "lettera fitta",
+  "sfondo": "#F4E9EC",
+  "frase": "A chi fa la spesa sapendo a memoria\ni gusti di tutti:\nlo yogurt alla pesca solo per uno,\nil pane senza semi\nperché gli altri li tolgono,\ndue confezioni di quella cosa lì\nche l'ultima volta è finita subito.\nNessuno te l'ha mai detto.\n\nHai imparato guardando\ncosa restava nel piatto.",
+  "freccia": true
+ },
+ {
+  "file": "2026-12-09-2.jpg",
+  "tipo": "frase",
+  "stile": "lettera",
+  "sfondo": "#F4E9EC",
+  "frase": "Davanti allo scaffale\nti fermi un secondo\ne fai il conto di chi c'è\na cena giovedì.\nLo fai mentre scegli i pelati,\nsenza accorgertene,\ncome si respira."
+ },
+ {
+  "file": "2026-12-09-3.jpg",
+  "tipo": "frase",
+  "stile": "lettera",
+  "sfondo": "#F4E9EC",
+  "frase": "Prendi anche quella cosa\nche piace solo a una persona\ne che tu non mangi.\nCosta un euro e settanta,\nnon la nomina mai nessuno,\nma se manca\nse ne accorgono tutti."
+ },
+ {
+  "file": "2026-12-09-4.jpg",
+  "tipo": "frase",
+  "stile": "lettera",
+  "sfondo": "#F4E9EC",
+  "frase": "A casa poi dicono\n«non c'è mai niente»,\ne intanto aprono il frigo pieno.\nTu non rispondi.\nRimetti a posto le buste\ne pensi già\na cosa manca per domani."
+ },
+ {
+  "file": "2026-12-09-5.jpg",
+  "tipo": "frase",
+  "stile": "lettera",
+  "sfondo": "#F4E9EC",
+  "frase": "Tenere a mente i gusti\ndi cinque persone diverse\nè un modo di voler bene\nche non si vede,\nnon si ringrazia\ne non si racconta a nessuno.\nPerò si sente, ogni giorno,\na tavola."
+ },
+ {
+  "file": "2026-12-09-6.jpg",
+  "tipo": "frase",
+  "stile": "lettera",
+  "sfondo": "#F4E9EC",
+  "frase": "Qual è la cosa\nche compri solo\nper una persona?"
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "tipo": "frase",
+  "sfondo": "#EBD3D9",
+  "dim": 76,
+  "frase": "a te che le scarpe\nle prendi sempre\nun numero\nin più…",
+  "freccia": true,
+  "rubricaSotto": "continua, scorri →",
+  "file": "2026-12-10-1.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#EBD3D9",
+  "conta": "1/6",
+  "frase": "Le provi la domenica\npremendo il pollice\nsulla punta,\ncome faceva tua madre.",
+  "file": "2026-12-10-2.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#EBD3D9",
+  "conta": "2/6",
+  "frase": "Quelle di settembre\nsono già strette.\nLe ha messe\nquarantadue volte.",
+  "file": "2026-12-10-3.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#EBD3D9",
+  "conta": "3/6",
+  "frase": "Nella scatola in alto\nne tieni un paio\nche non entrano più\ne non butti.",
+  "file": "2026-12-10-4.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#EBD3D9",
+  "conta": "4/6",
+  "frase": "Ogni numero in più\nè un pezzo di strada\nche ha fatto\nsenza che te ne accorgessi.",
+  "file": "2026-12-10-5.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#EBD3D9",
+  "conta": "5/6",
+  "frase": "Lui non lo sa.\nDice solo\nche quelle nuove\nfanno correre più forte.",
+  "file": "2026-12-10-6.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#EBD3D9",
+  "conta": "6/6",
+  "frase": "E ogni volta\nche prendi il numero dopo\nstai dicendo\nche crescerà ancora.",
+  "file": "2026-12-10-7.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#EBD3D9",
+  "frase": "Qual è il paio\nche non hai mai\nbuttato?",
+  "file": "2026-12-10-8.jpg"
+ }
+]
