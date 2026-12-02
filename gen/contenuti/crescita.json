@@ -325,9 +325,17 @@
    "id": "CR-41",
    "ente": "Parlamento italiano – Normattiva",
    "anno": 2026,
-   "titolo": "Decreto-legge 30 settembre 2026, n. 170: misure urgenti per l'avvio dell'anno scolastico 2026/2027 (art. 1: sostegno didattico agli alunni con disabilità, modifiche al d.lgs. 66/2017), in attesa di conversione in legge",
+   "titolo": "Decreto-legge 30 settembre 2026, n. 170: misure urgenti per l'avvio dell'anno scolastico 2026/2027 (art. 1: sostegno didattico agli alunni con disabilità, modifiche al d.lgs. 66/2017; art. 2: GLO), testo con le modifiche della legge di conversione 27 novembre 2026, n. 219 (consultato il 2 dicembre 2026)",
    "tipo": "Norma",
-   "url": "https://www.normattiva.it/eli/id/2026/09/30/26G00190/ORIGINAL"
+   "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2026-09-30&atto.codiceRedazionale=26G00190&tipoDettaglio=multivigenza&qId="
+  },
+  {
+   "id": "CR-42",
+   "ente": "Parlamento italiano – Normattiva",
+   "anno": 2026,
+   "titolo": "Legge 27 novembre 2026, n. 219: conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170 (Gazzetta Ufficiale n. 277 del 27 novembre 2026, in vigore dal 28 novembre 2026)",
+   "tipo": "Norma",
+   "url": "https://www.normattiva.it/eli/id/2026/11/27/26G00242/ORIGINAL"
   }
  ],
  "guide": [
@@ -862,6 +870,13 @@
    "categoria": "Organizzarsi",
    "argomento": "documenti",
    "data": "2026-11-13",
+   "aggiornata": "2026-12-02",
+   "storia": [
+    [
+     "2026-12-02",
+     "il decreto-legge 170/2026 è stato convertito dalla legge 27 novembre 2026, n. 219 (Gazzetta Ufficiale n. 277): ora il PEI già scritto a giugno si aggiorna entro il 15 ottobre, da un anno all'altro si cerca di mantenere le ore di sostegno, e le riunioni del GLO si possono seguire anche a distanza."
+    ]
+   ],
    "titolo": "Bambini con disabilità a scuola: certificazione, sostegno e PEI",
    "titolo_seo": "Disabilità a scuola: certificazione, sostegno e PEI",
    "sommario": "Dalla scuola dell'infanzia in su, la scuola costruisce con la famiglia un piano per ogni alunno con disabilità. I passi: la certificazione, i documenti da consegnare, il GLO e il PEI, il piano scritto ogni anno insieme agli insegnanti. E a chi rivolgersi.",
@@ -892,11 +907,11 @@
     ],
     [
      "Partecipa al GLO",
-     "Il GLO è il gruppo che si occupa di tuo figlio a scuola: gli insegnanti della classe, presieduti dal dirigente scolastico, e i genitori. Di solito partecipa anche uno specialista sanitario. Porta le tue osservazioni: i genitori sono interlocutori essenziali."
+     "Il GLO è il gruppo che si occupa di tuo figlio a scuola: gli insegnanti della classe, presieduti dal dirigente scolastico, e i genitori. Di solito partecipa anche uno specialista sanitario. Porta le tue osservazioni: i genitori sono interlocutori essenziali. La scuola deve permettere di partecipare alle riunioni anche a distanza, in collegamento, pensando soprattutto alla famiglia, che resta parte delle riunioni."
     ],
     [
      "Il PEI, ogni anno",
-     "Il GLO scrive e approva il PEI, e nel PEI indica anche, con le motivazioni, le ore di sostegno per la classe. Le date le ha cambiate il decreto-legge 170 del 30 settembre 2026, in vigore dal 1° ottobre e in attesa di essere convertito in legge dal Parlamento. Se tuo figlio è già iscritto in quella scuola, il PEI definitivo si scrive entro giugno, per l'anno dopo, e si può aggiornare entro le prime due settimane di ottobre. Se è un nuovo iscritto o ha una nuova certificazione, si scrive un PEI provvisorio entro giugno e quello definitivo entro il 15 ottobre. Si può modificare anche dopo, se cambia la situazione di tuo figlio. Con la conversione in legge le date possono cambiare: chiedi alla scuola."
+     "Il GLO scrive e approva il PEI, e nel PEI indica, con le motivazioni, come si organizza il sostegno, comprese le ore di sostegno per la classe. Le date le ha fissate il decreto-legge 170 del 30 settembre 2026, convertito in legge, con modifiche, dalla legge 219 del 27 novembre 2026. Se tuo figlio è già iscritto in quella scuola, il PEI definitivo si scrive entro giugno, per l'anno dopo, e si può aggiornare entro il 15 ottobre. Se è un nuovo iscritto o ha una nuova certificazione, si scrive un PEI provvisorio entro giugno e quello definitivo entro il 15 ottobre. Da un anno all'altro si valuta prima di tutto di mantenere le ore di sostegno e di assistenza dell'anno prima, salvo cambiamenti motivati e nei limiti degli insegnanti assegnati alla scuola. Il PEI si aggiorna anche nel passaggio al grado di scuola successivo, già dall'infanzia alla primaria, e quando cambia la situazione di tuo figlio."
     ],
     [
      "Sostegno a scuola, assistenza dall'ente locale",
@@ -932,9 +947,10 @@
     "CR-27",
     "CR-28",
     "CR-15",
-    "CR-41"
+    "CR-41",
+    "CR-42"
    ],
-   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS, del Ministero dell'Istruzione e del Merito e di un suo ufficio territoriale, aggiornate a novembre 2026. La procedura di certificazione sta cambiando, le date del PEI sono in un decreto-legge non ancora convertito in legge, e tempi e uffici variano da Regione a Regione: ricontrolleremo questa pagina a gennaio, quando la riforma della disabilità dovrebbe valere in tutta Italia. Per il tuo caso chiedi al pediatra, all'Azienda sanitaria, alla scuola o a un patronato.",
+   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS, del Ministero dell'Istruzione e del Merito e di un suo ufficio territoriale, aggiornate a novembre 2026. La procedura di certificazione sta cambiando, le date del PEI sono quelle del decreto-legge 170 del 2026 come convertito dalla legge 219 del 27 novembre 2026, ricontrollate il 2 dicembre 2026, e tempi e uffici variano da Regione a Regione: ricontrolleremo questa pagina a gennaio, quando la riforma della disabilità dovrebbe valere in tutta Italia. Per il tuo caso chiedi al pediatra, all'Azienda sanitaria, alla scuola o a un patronato.",
    "domanda": "Come funzionano certificazione, sostegno e PEI a scuola",
    "ricontrolla": "2027-01",
    "correlate": [
@@ -2218,14 +2234,14 @@
       0,
       2
      ],
-     "p": "Slide MIM: il PEI è elaborato e approvato dal GLO; verifica conclusiva a fine anno. Decreto-legge 170/2026: il PEI «definisce, con adeguata motivazione, il numero di ore di sostegno da assegnare alla classe»."
+     "p": "Slide MIM: il PEI è elaborato e approvato dal GLO; verifica conclusiva a fine anno. Decreto-legge 170/2026, come convertito dalla legge 219/2026: il PEI «definisce, con adeguata motivazione, le modalità di sostegno didattico, compreso il numero di ore di sostegno alla classe»."
     },
     {
-     "t": "Le date le ha cambiate il decreto-legge 170 del 2026, in attesa di conversione in legge: per chi è già iscritto nella stessa scuola il PEI definitivo si scrive entro giugno e si aggiorna entro metà ottobre; per i nuovi iscritti o le nuove certificazioni, provvisorio entro giugno e definitivo entro il 15 ottobre.",
+     "t": "Le date le ha fissate il decreto-legge 170 del 2026, convertito in legge a novembre 2026: per chi è già iscritto nella stessa scuola il PEI definitivo si scrive entro giugno e si aggiorna entro il 15 ottobre; per i nuovi iscritti o le nuove certificazioni, provvisorio entro giugno e definitivo entro il 15 ottobre. Da un anno all'altro si valuta prima di tutto di mantenere le ore dell'anno prima.",
      "f": [
       2
      ],
-     "p": "Nuova lettera g) dell'art. 7, c. 2, d.lgs. 66/2017: nuova iscrizione o certificazione, PEI provvisorio entro giugno e definitivo «entro e non oltre il 15 ottobre»; già iscritti nella stessa scuola, definitivo entro giugno, aggiornamenti «entro e non oltre le prime due settimane del mese di ottobre»."
+     "p": "Lettera g) dell'art. 7, c. 2, d.lgs. 66/2017, come modificata in conversione: nuova iscrizione o certificazione, PEI provvisorio entro giugno e definitivo entro il 15 ottobre; già iscritti nella stessa scuola, definitivo entro giugno, «aggiornamenti, correttivi e integrazioni entro il 15 ottobre». Lettera g-bis): nel passaggio d'anno si valuta il «mantenimento del numero di ore di sostegno» e dell'assistenza per l'autonomia e la comunicazione, salvo «aggiornamenti motivati»."
     },
     {
      "t": "Le risorse le chiede il dirigente scolastico, in base ai bisogni rilevati; l'assistenza per l'autonomia la dà l'ente locale, per esempio il Comune, sulle ore proposte dal GLO.",
@@ -2267,9 +2283,9 @@
     },
     {
      "ente": "Parlamento italiano – Normattiva",
-     "pagina": "Decreto-legge 30 settembre 2026, n. 170, art. 1 (modifiche all'art. 7 del d.lgs. 66/2017), in attesa di conversione",
-     "url": "https://www.normattiva.it/eli/id/2026/09/30/26G00190/ORIGINAL",
-     "data": "2026-09-30"
+     "pagina": "Decreto-legge 30 settembre 2026, n. 170, artt. 1 e 2, come convertito dalla legge 27 novembre 2026, n. 219 (Gazzetta Ufficiale n. 277 del 27 novembre 2026)",
+     "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2026-09-30&atto.codiceRedazionale=26G00190&tipoDettaglio=multivigenza&qId=",
+     "data": "2026-11-27"
     }
    ]
   },
@@ -2294,19 +2310,20 @@
      "p": "Partecipano lo specialista sanitario designato, i docenti e gli operatori; lo specialista illustra le ricadute del Profilo di funzionamento nel GLO."
     },
     {
-     "t": "I genitori sono interlocutori essenziali: il GLO ascolta le loro esigenze e il loro contributo viene messo a verbale.",
+     "t": "I genitori sono interlocutori essenziali: il GLO ascolta le loro esigenze e il loro contributo viene messo a verbale. La scuola deve permettere di partecipare alle riunioni anche a distanza, in collegamento.",
      "f": [
-      1
+      1,
+      2
      ],
-     "p": "I genitori sono interlocutori essenziali: il GLO ascolta le loro esigenze, ne valorizza il contributo e viene verbalizzato."
+     "p": "I genitori sono interlocutori essenziali: il GLO ascolta le loro esigenze, ne valorizza il contributo e viene verbalizzato. Art. 15, c. 11-ter, legge 104/1992 (aggiunto in conversione): riunioni del GLO anche «in modalità telematica sincrona», «ferma restando la partecipazione della famiglia»."
     },
     {
-     "t": "La base del PEI sono il verbale di accertamento e il Profilo di funzionamento. Con il decreto-legge 170 del 2026, in attesa di conversione in legge, il PEI definitivo si scrive entro giugno per chi è già iscritto, ed entro il 15 ottobre per i nuovi iscritti; si può modificare anche dopo, se cambia la situazione.",
+     "t": "La base del PEI sono il verbale di accertamento e il Profilo di funzionamento. Con il decreto-legge 170 del 2026, convertito in legge a novembre 2026, il PEI definitivo si scrive entro giugno per chi è già iscritto, ed entro il 15 ottobre per i nuovi iscritti; si può modificare anche dopo, se cambia la situazione.",
      "f": [
       0,
       2
      ],
-     "p": "Slide MIM: documenti di partenza verbale di accertamento e profilo di funzionamento. Decreto-legge 170/2026: già iscritti, PEI definitivo entro giugno; nuova iscrizione o certificazione, provvisorio entro giugno e definitivo entro il 15 ottobre; modificabile in presenza di nuove condizioni."
+     "p": "Slide MIM: documenti di partenza verbale di accertamento e profilo di funzionamento. Decreto-legge 170/2026 come convertito dalla legge 219/2026: già iscritti, PEI definitivo entro giugno con aggiornamenti entro il 15 ottobre; nuova iscrizione o certificazione, provvisorio entro giugno e definitivo entro il 15 ottobre; aggiornato al mutare delle condizioni."
     }
    ],
    "guide": [
@@ -2334,9 +2351,9 @@
     },
     {
      "ente": "Parlamento italiano – Normattiva",
-     "pagina": "Decreto-legge 30 settembre 2026, n. 170, art. 1 (modifiche all'art. 7 del d.lgs. 66/2017), in attesa di conversione",
-     "url": "https://www.normattiva.it/eli/id/2026/09/30/26G00190/ORIGINAL",
-     "data": "2026-09-30"
+     "pagina": "Decreto-legge 30 settembre 2026, n. 170, artt. 1 e 2, come convertito dalla legge 27 novembre 2026, n. 219 (Gazzetta Ufficiale n. 277 del 27 novembre 2026)",
+     "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2026-09-30&atto.codiceRedazionale=26G00190&tipoDettaglio=multivigenza&qId=",
+     "data": "2026-11-27"
     }
    ]
   },
