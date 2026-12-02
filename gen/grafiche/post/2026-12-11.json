@@ -1,0 +1,46 @@
+[
+ {
+  "file": "2026-12-11-1.jpg",
+  "tipo": "frase",
+  "stile": "lettera fitta",
+  "sfondo": "#F7E6DC",
+  "frase": "A chi si sveglia venti minuti prima\ndi tutti gli altri:\nnon è per portarsi avanti,\nnon è per fare le cose.\nÈ per stare in una casa\nche per un momento non chiede niente,\ncon il rumore della moka\nche conosci prima che arrivi\ne la luce ancora spenta.\n\nPoi accendi, e comincia tutto.",
+  "freccia": true,
+  "scorri": true
+ },
+ {
+  "file": "2026-12-11-2.jpg",
+  "tipo": "frase",
+  "stile": "lettera",
+  "sfondo": "#F7E6DC",
+  "frase": "In quei venti minuti\nnon pensi a niente di importante.\nGuardi fuori,\ncontrolli il tempo che farà,\nleggi due righe\ne ne dimentichi una.\nÈ proprio quello il punto."
+ },
+ {
+  "file": "2026-12-11-3.jpg",
+  "tipo": "frase",
+  "stile": "lettera",
+  "sfondo": "#F7E6DC",
+  "frase": "Senti i primi passi\nal piano di sopra\ne il tempo cambia velocità.\nQuando arrivano giù\nle tazze sono già sul tavolo\ne tu sei di nuovo\nuna persona che serve a qualcosa."
+ },
+ {
+  "file": "2026-12-11-4.jpg",
+  "tipo": "frase",
+  "stile": "lettera",
+  "sfondo": "#F7E6DC",
+  "frase": "Nessuno ti ha mai chiesto\ndi alzarti prima.\nNon lo sa nemmeno nessuno,\na parte il gatto\ne quelli che passano\nsotto casa a quell'ora."
+ },
+ {
+  "file": "2026-12-11-5.jpg",
+  "tipo": "frase",
+  "stile": "lettera",
+  "sfondo": "#F7E6DC",
+  "frase": "Non è tempo rubato,\ne non è nemmeno riposo.\nÈ l'unico pezzo di giornata\nin cui non sei utile a nessuno.\nServe anche quello,\ne serve più di quanto sembri."
+ },
+ {
+  "file": "2026-12-11-6.jpg",
+  "tipo": "frase",
+  "stile": "lettera",
+  "sfondo": "#F7E6DC",
+  "frase": "Tu a che ora ti svegli,\ne per fare cosa?"
+ }
+]

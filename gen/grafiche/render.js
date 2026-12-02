@@ -1,7 +1,8 @@
 // Grafiche di @serenainmente, generate in locale e gratis (nessun servizio a pagamento).
 // Uso:  cd gen/grafiche && npm install && node render.js input.json ../../img
 // input.json è un elenco di immagini. Campi comuni: file (nome jpg), tipo, sfondo (colore).
-//   tipo "frase"      → frase, stile: "" (frase breve minuscola) | "pensiero" | "forte" | "riconoscimento" | "parola"
+//   tipo "frase"      → frase, stile: "" (frase breve minuscola) | "pensiero" | "forte" | "riconoscimento" | "parola" | "lettera"
+//                       "lettera": testo lungo 8-12 righe allineato a sinistra, tutto dentro una schermata (aggiungi "fitta": true oltre le 11 righe)
 //                       per "parola": parola, numero (n. del vocabolario), frase = definizione
 //                       freccia: true → aggiunge "→" (prima slide di una frase a sospeso)
 //   tipo "tabella" → etichetta, titolo, colonne[], righe[][], stato (indice colonna con chip), numeri (indice colonna numerica), nota
@@ -31,6 +32,10 @@ const css = `
 .f{position:absolute;left:150px;top:420px;width:780px;height:400px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:Fraunces,Georgia,serif;font-size:60px;line-height:1.32;text-transform:lowercase;white-space:pre-line}
 .pensiero .f{font-size:44px;line-height:1.4;text-transform:none;left:110px;width:860px;top:330px;height:520px}
 .riconoscimento .f{font-size:54px;line-height:1.3;text-transform:none;text-align:center;justify-content:center;left:110px;width:860px;top:300px;height:540px}
+.lettera .f{font-size:46px;line-height:1.38;text-transform:none;text-align:left;justify-content:flex-start;align-items:center;left:130px;width:820px;top:170px;height:820px}
+.lettera .t{top:1000px}
+.lettera .arrow{top:960px;right:120px;font-size:72px}
+.lettera.fitta .f{font-size:40px;line-height:1.36}
 .forte .f{font-family:'DM Sans',sans-serif;font-weight:800;font-size:64px;line-height:1.12;text-transform:uppercase;text-align:left;justify-content:flex-start;letter-spacing:.5px;left:150px;width:780px;top:280px;height:580px}
 .parola .f{font-size:50px;line-height:1.36;text-transform:none;text-align:left;justify-content:flex-start;align-items:flex-start;left:150px;width:800px;top:610px;height:300px}
 .parola .t{top:950px}
@@ -39,7 +44,8 @@ const css = `
 .lab small{display:block;font-weight:500;font-size:20px;letter-spacing:2px;color:#97606F;text-transform:none;margin-top:6px}
 .t{position:absolute;left:0;top:860px;width:1080px;height:200px}
 .s{position:absolute;left:240px;top:1210px;width:600px;height:50px;display:flex;align-items:center;justify-content:center;font-family:'DM Sans',sans-serif;font-weight:500;font-size:24px;letter-spacing:3px;color:#97606F}
-.arrow{position:absolute;right:110px;top:1190px;font-family:Fraunces,serif;font-size:64px;color:#97606F}
+.arrow{position:absolute;right:110px;top:1190px;font-family:Fraunces,serif;font-size:64px;color:#97606F;display:flex;align-items:center;gap:14px;white-space:nowrap}
+.arrow .sc{font-family:'DM Sans',sans-serif;font-weight:500;font-size:26px;letter-spacing:3px;text-transform:uppercase;position:relative;top:3px}
 .story.c{height:1920px}.story .f{top:560px;height:640px}.story .t{top:1290px}.story .s{top:1640px}
 /* caroselli */
 .cnt{position:absolute;right:110px;top:110px;font-family:'DM Sans',sans-serif;font-weight:500;font-size:28px;letter-spacing:3px;color:#97606F}
@@ -88,7 +94,7 @@ function corpo(it) {
   const tipo = it.tipo || 'frase';
   if (tipo === 'frase') {
     const lab = it.parola ? `<div class="lab">${esc(it.parola)}<small>il vocabolario di Serena · n. ${esc(it.numero)}</small></div>` : '';
-    return `${it.conta ? `<div class="cnt">${esc(it.conta)}</div>` : ''}${lab}<div class="f"${it.dim ? ` style="font-size:${it.dim}px"` : ''}>${esc(it.frase)}</div>${filo}${it.rubricaSotto ? `<div class="rsotto">${esc(it.rubricaSotto)}</div>` : ''}<div class="s">serenainmente</div>${it.freccia ? '<div class="arrow">→</div>' : ''}`;
+    return `${it.conta ? `<div class="cnt">${esc(it.conta)}</div>` : ''}${lab}<div class="f"${it.dim ? ` style="font-size:${it.dim}px"` : ''}>${esc(it.frase)}</div>${filo}${it.rubricaSotto ? `<div class="rsotto">${esc(it.rubricaSotto)}</div>` : ''}<div class="s">serenainmente</div>${it.freccia ? `<div class="arrow">${it.scorri ? '<span class="sc">scorri</span>' : ''}→</div>` : ''}`;
   }
   const piede = `${filoMini}<div class="firma">serenainmente</div>`;
   if (tipo === 'copertina')

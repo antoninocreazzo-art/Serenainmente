@@ -1,0 +1,66 @@
+[
+ {
+  "tipo": "frase",
+  "sfondo": "#F9F5EA",
+  "dim": 76,
+  "frase": "a te che la domenica\nsera metti in fila\nla settimana\ndi tutti…",
+  "freccia": true,
+  "file": "2026-12-14-1.jpg",
+  "scorri": true
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#F9F5EA",
+  "conta": "1/6",
+  "frase": "Palestra il martedì,\nrientro lungo il giovedì,\nla mamma di Luca\nche deve richiamare.",
+  "file": "2026-12-14-2.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#F9F5EA",
+  "conta": "2/6",
+  "frase": "Metti la sveglia\ne poi ripassi\nla lista\na occhi chiusi.",
+  "file": "2026-12-14-3.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#F9F5EA",
+  "conta": "3/6",
+  "frase": "Non la scrivi mai.\nLa tieni in testa\ne funziona,\nquasi sempre.",
+  "file": "2026-12-14-4.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#F9F5EA",
+  "conta": "4/6",
+  "frase": "Se ti chiedono\na cosa pensi\nrispondi «niente».\nNon è vero.",
+  "file": "2026-12-14-5.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#F9F5EA",
+  "conta": "5/6",
+  "frase": "Lunedì mattina\nescono di casa\nsapendo dove andare.\nFunziona così.",
+  "file": "2026-12-14-6.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#F9F5EA",
+  "conta": "6/6",
+  "frase": "Quella calma lì\nnon arriva da sola.\nArriva la domenica sera,\nmentre nessuno guarda.",
+  "file": "2026-12-14-7.jpg"
+ },
+ {
+  "tipo": "frase",
+  "stile": "riconoscimento",
+  "sfondo": "#F9F5EA",
+  "frase": "Qual è la cosa\nche la domenica sera\nnon riesci a non pensare?",
+  "file": "2026-12-14-8.jpg"
+ }
+]
