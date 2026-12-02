@@ -336,6 +336,22 @@
    "titolo": "Entra con CIE: livelli 1 e 2 (ultima modifica il 19 gennaio 2023, pagina in inglese)",
    "tipo": "Documento istituzionale",
    "url": "https://www.cartaidentita.interno.gov.it/en/useful-info-for-citizens/entra-con-cie-level-1-and-2/"
+  },
+  {
+   "id": "SO-43",
+   "ente": "Agenzia delle Entrate – Dichiarazione precompilata",
+   "anno": 2024,
+   "titolo": "Altre spese: abbonamenti al trasporto pubblico, «importo massimo cumulativo e complessivo di 250,00 euro», comprese le spese per i familiari a carico (pagina della precompilata 2024, sulle spese del 2023; consultata il 2 dicembre 2026)",
+   "tipo": "Guida per i cittadini",
+   "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/semplificata-mod-altre-spese"
+  },
+  {
+   "id": "SO-44",
+   "ente": "AgID – Agenzia per l'Italia Digitale",
+   "anno": 2024,
+   "titolo": "Avviso SPID n. 44 del 10 aprile 2024: chiarimenti sulle Linee guida operative per la fruizione dei servizi SPID da parte dei minori (consultato il 2 dicembre 2026)",
+   "tipo": "Documento istituzionale",
+   "url": "https://www.agid.gov.it/sites/default/files/repository_files/spid-avviso-n44-spid_minori_signed_0.pdf"
   }
  ],
  "guide": [
@@ -464,6 +480,13 @@
    "categoria": "Organizzarsi",
    "argomento": "soldi",
    "data": "2026-11-13",
+   "aggiornata": "2026-12-02",
+   "storia": [
+    [
+     "2026-12-02",
+     "chiarito, con la pagina dell'Agenzia delle Entrate sulla dichiarazione precompilata, che il tetto di 250 euro per gli abbonamenti al trasporto pubblico vale in tutto, anche per gli abbonamenti dei familiari a carico."
+    ]
+   ],
    "titolo": "Sport, scuola, nido e abbonamenti dei figli: cosa puoi detrarre nel 730",
    "titolo_seo": "Detrarre sport, scuola, nido e abbonamento dei figli nel 730",
    "sommario": "Nel 730 una parte delle spese per i figli torna indietro: il 19% della spesa, fino a un tetto diverso per ogni voce. Sport dai 5 ai 18 anni, scuola, nido, abbonamento a bus e treni, strumenti per i DSA, scuola di musica. Cosa conservare e come pagare.",
@@ -502,7 +525,7 @@
      [
       "Abbonamento a bus, tram e treni",
       "Trasporto pubblico locale, regionale e interregionale, anche per i figli a carico",
-      "250 euro"
+      "250 euro in tutto, anche con più abbonamenti"
      ],
      [
       "Strumenti per i DSA",
@@ -535,7 +558,7 @@
     ],
     [
      "Abbonamento a bus e treni",
-     "Gli abbonamenti al trasporto pubblico locale, regionale e interregionale si detraggono fino a 250 euro, anche quando sono intestati a un figlio a carico. Conserva l'abbonamento e la ricevuta del pagamento."
+     "Gli abbonamenti al trasporto pubblico locale, regionale e interregionale si detraggono fino a 250 euro, anche quando sono intestati a un figlio a carico. Il tetto di 250 euro vale in tutto, per i tuoi abbonamenti e per quelli dei familiari a carico insieme, non per ogni abbonamento. Conserva l'abbonamento e la ricevuta del pagamento."
     ],
     [
      "DSA e scuola di musica",
@@ -566,7 +589,8 @@
     "SO-02",
     "SO-06",
     "SO-08",
-    "SO-05"
+    "SO-05",
+    "SO-43"
    ],
    "avvertenza": "Informazioni generali tratte dalla documentazione della Camera dei deputati (marzo 2026), dalle pagine dell'INPS e dalle guide dell'Agenzia delle Entrate, controllate a novembre 2026. Il sito principale dell'Agenzia delle Entrate non era raggiungibile dai nostri controlli: per il tuo caso fanno fede le istruzioni del modello 730 dell'anno. Tetti e regole possono cambiare con la legge di bilancio: ricontrolleremo a gennaio. Non è una consulenza fiscale: per il tuo caso chiedi a un CAF.",
    "domanda": "Cosa si può detrarre nel 730 per i figli",
@@ -1135,6 +1159,13 @@
    "categoria": "Organizzarsi",
    "argomento": "documenti",
    "data": "2026-11-13",
+   "aggiornata": "2026-12-02",
+   "storia": [
+    [
+     "2026-12-02",
+     "aggiunto l'avviso SPID n. 44 dell'AgID del 10 aprile 2024 sullo SPID per i minori: è chi offre il servizio online a indicare per quali età è aperto."
+    ]
+   ],
    "titolo": "SPID e CIE per tutta la famiglia: come si attivano",
    "titolo_seo": "SPID e CIE in famiglia: attivazione, PIN e PUK, minori",
    "sommario": "Per le pratiche online serve un'identità digitale: lo SPID o la carta d'identità elettronica, la CIE. Come si attivano le credenziali della CIE, cosa sono PIN e PUK, cosa possono fare i ragazzi e come chiedere lo SPID per un figlio.",
@@ -1168,7 +1199,7 @@
     ],
     [
      "SPID per un figlio: chiedi al tuo gestore",
-     "Le linee guida dell'AgID del 2022 permettono a un genitore di chiedere lo SPID per un figlio dai 5 anni, al gestore del proprio SPID. Sotto i 14 anni il bambino va identificato insieme a un genitore e lo usa sotto la sua supervisione; gli avvisi di sicurezza arrivano al telefono del genitore. Nella prima fase, per i bambini dai 5 ai 14 anni, valeva solo per i servizi delle scuole: chiedi al tuo gestore come funziona oggi."
+     "Le linee guida dell'AgID del 2022 permettono a un genitore di chiedere lo SPID per un figlio dai 5 anni, al gestore del proprio SPID. Sotto i 14 anni il bambino va identificato insieme a un genitore e lo usa sotto la sua supervisione; gli avvisi di sicurezza arrivano al telefono del genitore. Nella prima fase, per i bambini dai 5 ai 14 anni, valeva solo per i servizi delle scuole. Un avviso dell'AgID del 10 aprile 2024 conferma che è chi offre il servizio online a indicare per quali età è aperto: chiedi al tuo gestore come funziona oggi."
     ],
     [
      "Per un genitore anziano, le deleghe",
@@ -1196,9 +1227,10 @@
     "SO-27",
     "SO-28",
     "SO-25",
-    "SO-10"
+    "SO-10",
+    "SO-44"
    ],
-   "avvertenza": "Informazioni generali tratte dalle pagine della carta d'identità elettronica del Ministero dell'Interno e dall'AgID, controllate a novembre 2026. Sullo SPID per i minori non abbiamo trovato una fonte ufficiale più recente della notizia del 2022: chiedi al tuo gestore. Le regole sulle identità digitali stanno cambiando: ricontrolleremo a maggio 2027.",
+   "avvertenza": "Informazioni generali tratte dalle pagine della carta d'identità elettronica del Ministero dell'Interno e dall'AgID, controllate a novembre 2026. Sullo SPID per i minori la fonte ufficiale più recente che abbiamo trovato è un avviso tecnico dell'AgID del 10 aprile 2024: chiedi al tuo gestore se lo rilascia. Le regole sulle identità digitali stanno cambiando: ricontrolleremo a maggio 2027.",
    "domanda": "Come si attivano SPID e CIE in famiglia",
    "correlate": [
     "pratiche-online-per-un-genitore",
@@ -2631,7 +2663,7 @@
    "slug": "l-abbonamento-del-bus-dei-figli-si-detrae",
    "gruppo": "soldi",
    "domanda": "L'abbonamento del bus dei figli si detrae?",
-   "risposta": "Sì: si detrae il 19% della spesa per gli abbonamenti al trasporto pubblico, fino a 250 euro, anche quando l'abbonamento è di un figlio a carico.",
+   "risposta": "Sì: si detrae il 19% della spesa per gli abbonamenti al trasporto pubblico, fino a 250 euro in tutto, anche quando l'abbonamento è di un figlio a carico.",
    "righe": [
     {
      "t": "Vale per il trasporto pubblico locale, regionale e interregionale.",
@@ -2648,11 +2680,11 @@
      "p": "Figlio a carico: reddito complessivo non superiore a 2.840,51 euro; 4.000 euro fino a 24 anni."
     },
     {
-     "t": "Su 250 euro di abbonamento si recuperano 47,50 euro, il 19%. Con più abbonamenti in famiglia, chiedi al CAF come si conta il tetto.",
+     "t": "Il tetto di 250 euro è uno solo: vale per tutti gli abbonamenti insieme, i tuoi e quelli dei familiari a carico. Su 250 euro di spesa si recuperano al massimo 47,50 euro, il 19%.",
      "f": [
-      0
+      1
      ],
-     "p": "Calcolo: 250 × 19% = 47,50 euro. La fonte non dice se il tetto di 250 euro vale per ogni abbonamento o per tutte le spese di chi detrae."
+     "p": "Agenzia delle Entrate: detrazione «per un importo massimo cumulativo e complessivo di 250,00 euro», comprese le spese per i familiari a carico; l'importo si indica in totale, senza dividerlo per codice fiscale. Calcolo: 250 × 19% = 47,50 euro."
     },
     {
      "t": "Vale anche per gli altri familiari fiscalmente a carico: in generale, una spesa detraibile lo è anche quando la paghi per un familiare a carico.",
@@ -2683,6 +2715,12 @@
      "pagina": "Le agevolazioni fiscali per la famiglia (focus)",
      "url": "https://temi.camera.it/leg19/post/le-agevolazioni-fiscali-per-la-famiglia.html",
      "data": "2026-03-27"
+    },
+    {
+     "ente": "Agenzia delle Entrate · Dichiarazione precompilata",
+     "pagina": "Altre spese: abbonamenti al trasporto pubblico (precompilata 2024, spese del 2023)",
+     "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/semplificata-mod-altre-spese",
+     "data": "2026-12-02"
     }
    ]
   },
@@ -2852,9 +2890,11 @@
      "p": "Fase sperimentale 5-14 anni fino al 30 giugno 2023, solo servizi degli istituti scolastici; per gli altri servizi l'accesso è stabilito da chi li offre."
     },
     {
-     "t": "Non abbiamo trovato una fonte ufficiale più recente: chiedi al tuo gestore se oggi lo rilascia e per quali servizi vale.",
-     "f": [],
-     "p": ""
+     "t": "Un avviso dell'AgID del 10 aprile 2024 conferma che è chi offre il servizio online a indicare per quali età è aperto. Chiedi al tuo gestore se oggi lo rilascia e per quali servizi vale.",
+     "f": [
+      2
+     ],
+     "p": "Avviso SPID n. 44 del 10/04/2024: l'elemento AgeLimit «indica la fascia di età per l'accesso al nodo di erogazione dei servizi»; al fornitore «si raccomanda» di evitare che servizi non rivolti ai minori siano raggiungibili da loro."
     },
     {
      "t": "In alternativa c'è la carta d'identità elettronica: dai 5 ai 18 anni, oggi, permette di entrare nei servizi online delle scuole.",
@@ -2889,6 +2929,12 @@
      "pagina": "Attiva (pagina in inglese)",
      "url": "https://www.cartaidentita.interno.gov.it/en/activate/",
      "data": "pagina senza data"
+    },
+    {
+     "ente": "AgID · Agenzia per l'Italia Digitale",
+     "pagina": "Avviso SPID n. 44: chiarimenti sulle Linee guida SPID per i minori",
+     "url": "https://www.agid.gov.it/sites/default/files/repository_files/spid-avviso-n44-spid_minori_signed_0.pdf",
+     "data": "2024-04-10"
     }
    ]
   },
