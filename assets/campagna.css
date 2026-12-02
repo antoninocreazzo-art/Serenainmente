@@ -177,3 +177,5 @@
 }
 @media print{.cp-seq img:not(:first-child),.cp-cap,.cp-ferma,.cp-video,.cp-ig{display:none}}
 .cp-punto{flex:none;width:7px;height:7px;border-radius:50%;background:var(--marca-t);margin-top:11px;margin-left:5px;margin-right:4px}
+.cp-si .ic-s{color:var(--ok)}
+.cp-si b{font-weight:600}

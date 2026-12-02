@@ -849,15 +849,19 @@ CP_FILA = [(n, t, s, next(a for _, n_, a, _, _ in CP_PER if n_ == n)) for n, t, 
         ('sos-numeri', 'SOS', 'Sempre in alto: il 112 e i numeri utili.', 'Le schede emergenza della famiglia: chiama il 112, la guardia medica, il centro antiveleni'),
         ('dati', 'I tuoi dati', 'La copia la tieni tu. E il PIN, se vuoi.', 'I tuoi dati: Salva una copia, Riprendi da una copia, Imposta un PIN, il conteggio anonimo')]
 
-# «Detto chiaro» (2 dic 2026, presidente: «cauti sul futuro»: niente promesse per il domani, nemmeno se un giorno
-# la società cambiasse mano). Solo com'è Serena OGGI, più la nota sulla prima versione: l'unico impegno sul futuro è
-# quello che la legge chiede comunque (dire prima i cambi sul trattamento dei dati).
-CP_OGGI = ['Nessun account: niente email, niente numero, niente password.',
-          'Quello che scrivi resta sul tuo telefono: Serena non lo manda a nessuno, nemmeno a noi. Se vuoi condividere qualcosa, lo mandi tu.',
-          'Non fa diagnosi e non suggerisce dosi: le dosi le scrivi tu, come da ricetta.',
-          'Non ha pubblicità.',
-          'Vive su un telefono solo.',
-          'Non usa l\'intelligenza artificiale.']
+# «Perché Serena è sicura» (2 dic 2026, presidente: rassicurare con i fatti di oggi, «cauti sul futuro»; testo
+# approvato alle 14:37). Ogni riga è un fatto verificato nel codice pubblicato (CSP connect-src 'self', nessun
+# archivio online, sola funzione /conta, PIN PBKDF2, copia AES-GCM 256, PIN delle sezioni). Niente promesse.
+CP_SICURA = [('I dati restano sul tuo telefono.', 'Serena non ha un archivio online dove finisce quello che scrivi: noi non lo vediamo.'),
+          ('Non può parlare con altri siti.', 'È costruita così: niente pubblicità, niente programmi di altre aziende che raccolgono dati.'),
+          ('Nessun account.', 'Non ci sono email o password da rubare.'),
+          ('Un PIN, se vuoi.', 'Serena si apre solo con le tue quattro cifre, e le sezioni più private di ogni persona, come ciclo e contraccezione, si possono chiudere con un PIN loro.'),
+          ('La copia è cifrata.', 'È protetta da una password che scegli tu, con una cifratura AES a 256 bit, uno standard usato in tutto il mondo. Senza la password nessuno la apre, nemmeno noi.'),
+          ('Una sola cosa parte dal telefono:', 'un conteggio anonimo, una volta al giorno, senza niente di quello che scrivi. Si spegne in «I tuoi dati».'),
+          ('Funziona anche senza internet.', ''),
+          ('Cancelli tutto quando vuoi,', 'con «Elimina tutti i dati».'),
+          ('Non fa diagnosi e non suggerisce dosi.', 'L\'SOS con il 112 è sempre in alto.')]
+CP_OGGI_RIGA = 'Com\'è oggi: vive su un telefono solo e non usa l\'intelligenza artificiale.'
 CP_VERSIONE = ('Questa è la prima versione di Serena: le prossime potranno essere diverse. Se cambierà qualcosa '
                'su come tratta i tuoi dati, lo troverai scritto qui e nell\'informativa prima che succeda.')
 
@@ -970,12 +974,13 @@ CORPO_APP = f'''{CP_DENTRO_ALTO}<div class="cp">
 </section>
 
 <section class="wrap cp-fid" id="fiducia">
-<div class="cp-testo"><p class="eyebrow">Detto chiaro</p><h2>Com'è Serena oggi.</h2>
-<ul class="cp-no cp-oggi">{''.join(f'<li><i class="cp-punto" aria-hidden="true"></i><span>{e(x)}</span></li>' for x in CP_OGGI)}</ul>
+<div class="cp-testo"><p class="eyebrow">Detto chiaro</p><h2>Perché Serena è sicura.</h2>
+<ul class="cp-no cp-si">{''.join(f'<li>{ic("check","ic-s")}<span><b>{e(t)}</b>{(" " + e(x)) if x else ""}</span></li>' for t, x in CP_SICURA)}</ul>
+<p class="small">{e(CP_OGGI_RIGA)}</p>
 <p class="small cp-nota">{e(CP_VERSIONE)}</p>
 <p class="small cp-ia">Per i testi, le immagini e la verifica delle fonti di questo sito, invece, ci aiutiamo anche con l'intelligenza artificiale. Ogni guida riporta le sue fonti.</p></div>
 <div class="cp-testo">
-<div class="cp-carta"><h3>Cosa parte dal telefono</h3><p>Una cosa sola: un conteggio anonimo. Una volta al giorno Serena dice al nostro sito che è stata aperta. Niente di quello che scrivi, nessun nome. Si spegne in «I tuoi dati».</p></div>
+<div class="cp-carta"><h3>Se perdi il telefono</h3><p>Proprio perché i dati stanno solo sul telefono, se lo perdi perdi anche Serena. Per questo conviene salvare ogni tanto una copia, in «I tuoi dati».</p></div>
 <p class="small">Tutto quello che riguarda i dati è spiegato nell'informativa, dentro l'app.</p></div>
 </section>
 
