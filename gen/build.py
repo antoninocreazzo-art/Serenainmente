@@ -232,7 +232,8 @@ ESEMPI = ['non vuole dormire', 'domani ho il pediatra', 'spostare una visita', '
 # Lo stile sta dentro ogni pagina (10 KB compressi): la pagina compare senza aspettare un secondo file. La fonte resta assets/stile3.css.
 STILE = re.sub(r'\s*([{};,])\s*', r'\1', re.sub(r'/\*.*?\*/', '', open(os.path.join(ROOT, 'assets', 'stile3.css'), encoding='utf-8').read(), flags=re.S)).replace(';}', '}').strip()
 SCRITTI = []
-def page(path, title, desc, body, ld=None, cls='', seo=None, og=None, pre='', canon=None, stile=''):
+def page(path, title, desc, body, ld=None, cls='', seo=None, og=None, pre='', canon=None, stile='', cerca=True):
+    # cerca=False: niente casella «Cerca» in testata (su /ig/ in cima c'è l'app, la ricerca non serve alla pagina)
     canon = canon or SITE + path   # canon: per una pagina scritta a due indirizzi (/gestionale/ → /scopri/)
     t = 'serenainmente · Serena, parole e idee per chi si prende cura della famiglia' if path == '/' else f'{seo or title} · serenainmente'
     if path == '/' and not ld:
@@ -283,7 +284,7 @@ def page(path, title, desc, body, ld=None, cls='', seo=None, og=None, pre='', ca
 <header class="hd">
 <div class="hd-in">
 <a class="brand" href="~/" aria-label="serenainmente, pagina iniziale">{LOGO}</a>
-<a class="campo-hd" href="~/guide/#cerca" data-cerca role="button" data-umami-event="cerca-apri-casella"><span>Cerca: scrivi cosa ti serve</span><i>{ic('search')}<b>Cerca</b></i></a>
+{f'<a class="campo-hd" href="~/guide/#cerca" data-cerca role="button" data-umami-event="cerca-apri-casella"><span>Cerca: scrivi cosa ti serve</span><i>{ic("search")}<b>Cerca</b></i></a>' if cerca else ''}
 <div class="hd-act">
 <button class="icbtn aa" type="button" data-aa aria-expanded="false" aria-controls="aa-p" aria-label="Grandezza del testo: normale. Tocca per cambiarla"><b aria-hidden="true"></b><small aria-hidden="true">Testo</small></button>
 <button class="icbtn tema" type="button" data-tema-btn aria-label="Cambia aspetto"><span class="luna">{ic('moon')}</span><span class="sole">{ic('sun')}</span></button>
@@ -735,15 +736,31 @@ SCOPRI = '/scopri/'
 # col browser predefinito); lì «Copia l'indirizzo» passa in secondo piano. Senza script e fuori da quei browser resta
 # il solo «Apri l'app». Le istruzioni dell'avviso cambiano col sistema: su iPhone «⋯», su Android «⋮» (prova sul
 # vero Samsung S22, 30 nov: il menu del browser di Instagram su Android ha «⋮» e «Apri con Samsung Browser»).
-APP_CHROME = 'intent://app.serenainmente.it/#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fapp.serenainmente.it%2F;end'
+# Samsung Internet (fuori da Instagram, user agent con «SamsungBrowser»): Serena lì non si installa bene (prova sul
+# vero S22, 2 dic: dentro Instagram il menu ⋮ propone «Apri con Samsung Browser»). Lo script mette per primo «Apri in
+# Chrome» (lo stesso intent), sotto la riga APP_SAMSUNG, e lascia «Apri l'app» come tasto secondario.
+# Provenienza: da /ig/ ogni link verso l'app porta ?da=ig (anche nell'intent, nel suo fallback e nell'indirizzo copiato).
+# L'app per ora non legge il parametro e un parametro sconosciuto non le dà fastidio (verificato in js/app.js,
+# auth.js, semeProva.js e sw.js il 2 dic: leggono solo error, error_description e prova).
+def app_url(da=''):
+    return APP + (f'?da={da}' if da else '')
+def app_chrome(da=''):
+    q = f'?da={da}' if da else ''
+    return f'intent://app.serenainmente.it/{q}#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url={urllib.parse.quote(app_url(da), safe="")};end'
+APP_CHROME = app_chrome()
 APP_COPIATO = 'Indirizzo copiato: incollalo in Safari o Chrome'
-def b_app(dove, c=''):
-    return (f'<a class="btn {c}" href="{APP}" rel="noopener" data-app-fuori data-umami-event="app-apri" data-umami-event-dove="{dove}">Apri l\'app {ic("arrow","ic-s")}</a>'
-            f'<a class="btn {c}" href="{e(APP_CHROME)}" hidden data-app-chrome data-umami-event="app-apri-chrome" data-umami-event-dove="{dove}">Apri in Chrome {ic("arrow","ic-s")}</a>'
-            f'<button class="btn {c}" type="button" hidden data-app-dentro data-copia-app data-umami-event="app-copia-indirizzo" data-umami-event-dove="{dove}">Copia l\'indirizzo</button>')
+APP_SAMSUNG = '<p class="small" data-samsung hidden>Con il browser Samsung Serena non si installa bene: aprila con Chrome.</p>'
+def b_app(dove, c='', da=''):
+    return (f'<a class="btn {c}" href="{e(app_chrome(da))}" hidden data-app-chrome data-umami-event="app-apri-chrome" data-umami-event-dove="{dove}">Apri in Chrome {ic("arrow","ic-s")}</a>'
+            f'<a class="btn {c}" href="{app_url(da)}" rel="noopener" data-app-fuori data-umami-event="app-apri" data-umami-event-dove="{dove}">Apri l\'app {ic("arrow","ic-s")}</a>'
+            f'<button class="btn {c}" type="button" hidden data-app-dentro data-copia-app="{app_url(da)}" data-umami-event="app-copia-indirizzo" data-umami-event-dove="{dove}">Copia l\'indirizzo</button>')
 # lo script che lo fa (anche su /ig/): riconosce il browser di Instagram/Facebook e Android
 APP_JS = ('<script>(function(){var d=document,u=navigator.userAgent||"",an=/Android/i.test(u),'
-          'dentro=/Instagram|FBAN|FBAV|FB_IAB|FB4A|FBIOS|Messenger|Barcelona/i.test(u);if(!dentro)return;'
+          'dentro=/Instagram|FBAN|FBAV|FB_IAB|FB4A|FBIOS|Messenger|Barcelona/i.test(u);'
+          'if(!dentro&&/SamsungBrowser/i.test(u)){d.documentElement.setAttribute("data-browser-samsung","");'
+          '[].forEach.call(d.querySelectorAll("[data-app-chrome],[data-samsung]"),function(x){x.hidden=false});'
+          '[].forEach.call(d.querySelectorAll("[data-app-fuori]"),function(x){x.classList.add("btn-line")});return}'
+          'if(!dentro)return;'
           'd.documentElement.setAttribute("data-dentro-ig","");'
           '[].forEach.call(d.querySelectorAll("[data-dentro],[data-app-dentro]"),function(x){x.hidden=false});'
           '[].forEach.call(d.querySelectorAll("[data-app-fuori]"),function(x){x.hidden=true});'
@@ -753,10 +770,10 @@ APP_JS = ('<script>(function(){var d=document,u=navigator.userAgent||"",an=/Andr
           'var ia=d.querySelector("[data-ig-alto]"),ic=d.querySelector("[data-ig-chiudi]");if(ia&&ic)ic.addEventListener("click",function(){ia.hidden=true})'
           '})();'
           '(function(){var d=document,A="' + APP + '";function msg(t){var o=d.querySelector(".toast");if(o)o.remove();var e=d.createElement("div");e.className="toast";e.setAttribute("role","status");e.textContent=t;d.body.appendChild(e);setTimeout(function(){e.remove()},3500)}'
-          'function vecchio(){var t=d.createElement("textarea");t.value=A;t.setAttribute("readonly","");t.style.cssText="position:fixed;top:0;opacity:0";d.body.appendChild(t);t.select();var ok=false;try{ok=d.execCommand("copy")}catch(e){}d.body.removeChild(t);'
+          'function vecchio(A){var t=d.createElement("textarea");t.value=A;t.setAttribute("readonly","");t.style.cssText="position:fixed;top:0;opacity:0";d.body.appendChild(t);t.select();var ok=false;try{ok=d.execCommand("copy")}catch(e){}d.body.removeChild(t);'
           'msg(ok?"' + APP_COPIATO + '":"Scrivi in Safari o Chrome: app.serenainmente.it")}'
-          '[].forEach.call(d.querySelectorAll("[data-copia-app]"),function(b){b.addEventListener("click",function(){'
-          'if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(A).then(function(){msg("' + APP_COPIATO + '")},vecchio);else vecchio()})})})()</script>')
+          '[].forEach.call(d.querySelectorAll("[data-copia-app]"),function(b){b.addEventListener("click",function(){var a=b.getAttribute("data-copia-app")||A;'
+          'if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(a).then(function(){msg("' + APP_COPIATO + '")},function(){vecchio(a)});else vecchio(a)})})})()</script>')
 def shot(nome, alt, cls='cp-tel', eager=False, sizes='(min-width:900px) 300px, 74vw'):
     return (f'<div class="{cls}"><img src="~/assets/app/{nome}-sm.webp" srcset="~/assets/app/{nome}-sm.webp 390w, ~/assets/app/{nome}.webp 780w" sizes="{sizes}" '
             f'alt="{e(alt)}" width="780" height="1688" decoding="async"{" fetchpriority=high" if eager else " loading=lazy"}></div>')
@@ -914,7 +931,7 @@ CORPO_APP = f'''{CP_DENTRO_ALTO}<div class="cp">
 <div class="cp-testo"><h1>Una cosa in meno <em>da tenere a mente.</em></h1>
 <p class="lead">Impegni, visite da prenotare, medicine, scadenze, spesa e conti: Serena li tiene per tutta la casa, in un'app sola. La apri e ti dice cosa c'è adesso, e per chi.</p>
 <ul class="cp-garanzie">{''.join(f'<li>{ic("check","ic-s")}{t}</li>' for t in ['Gratis', 'Senza account', 'Senza pubblicità', 'Anche senza rete'])}</ul>
-<div class="row">{b_app('apertura')}{f'<a class="btn btn-line" href="#video" data-umami-event="app-guarda">Guarda Serena in un minuto</a>' if c_tutta else '<a class="btn btn-line" href="#installa" data-umami-event="app-come-si-mette">Come si mette sul telefono</a>'}</div></div>
+<div class="row">{b_app('apertura')}{f'<a class="btn btn-line" href="#video" data-umami-event="app-guarda">Guarda Serena in un minuto</a>' if c_tutta else '<a class="btn btn-line" href="#installa" data-umami-event="app-come-si-mette">Come si mette sul telefono</a>'}</div>{APP_SAMSUNG}</div>
 <div class="cp-vista"><div class="cp-tel"><div class="cp-seq">{seq_img}</div></div>
 <p class="cp-cap" aria-hidden="true">{seq_cap}</p>
 <button class="cp-ferma" type="button" data-ferma hidden aria-pressed="false"><i aria-hidden="true"></i><span>Ferma le schermate</span></button></div>
@@ -984,7 +1001,7 @@ CORPO_APP = f'''{CP_DENTRO_ALTO}<div class="cp">
 </section>
 
 <section class="wrap cp-stretta cp-chiude">
-<div class="cp-fine"><h2>Una cosa in meno da tenere a mente.</h2><div class="row">{b_app('chiusura')}</div>
+<div class="cp-fine"><h2>Una cosa in meno da tenere a mente.</h2><div class="row">{b_app('chiusura')}</div>{APP_SAMSUNG}
 <p class="small">Gratis · senza account · i dati restano sul telefono</p></div>
 <div class="cp-testo"><p class="small">Informazioni organizzative generali. Per vaccini, terapie e documenti sanitari il riferimento resta il pediatra, il medico o la ASL.</p>
 <div class="azioni">{salva(SCOPRI, 'L\'app di Serena')}</div>
@@ -1172,20 +1189,21 @@ if IGU:
 ig_altri = [t for t in TOOLS if t[0] not in visti and t[0] != '/scopri/']  # l'app è già in cima
 IG_APP = f'''<section class="ig-app vetro"><p class="eyebrow">L'app di Serena · gratis</p><h1>Una cosa in meno <em>da tenere a mente.</em></h1>
 <p>Impegni, visite da prenotare, medicine, scadenze, spesa e conti di tutta la casa, in un'app sola. Senza account: quello che scrivi resta sul telefono.</p>
-<div class="row">{b_app('ig')}</div>
+<div class="row">{b_app('ig', da='ig')}</div>{APP_SAMSUNG}
 <p class="small" data-dentro hidden><span data-os-ios>Dentro Instagram Serena non si mette sul telefono: copia l'indirizzo, <b>app.serenainmente.it</b>, e incollalo in Safari.</span><span data-os-android hidden>Dentro Instagram Serena non si mette sul telefono: tocca «Apri in Chrome». Se non si apre, copia l'indirizzo, <b>app.serenainmente.it</b>, e incollalo in Chrome.</span></p>
 <a class="ig-app-come" href="~/scopri/#installa" data-umami-event="ig-come-si-mette">Come si mette sul telefono {ic('arrow','ic-s')}</a></section>'''
 IG_STILE = ('<style>.ig-app{display:flex;flex-direction:column;gap:12px;align-items:flex-start;padding:22px 20px;margin-top:22px;border-radius:var(--r2)}'
             '.ig-app h1{font-size:clamp(1.75rem,7.5vw,2.375rem);line-height:1.08}.ig-app h1 em{color:var(--marca-t)}.ig-app .eyebrow{margin:0}'
             '.ig-app .row{margin:0}.ig-app-come{display:inline-flex;align-items:center;gap:6px;min-height:44px;font:600 1rem var(--titoli);color:var(--marca-t)}'
-            '.ig-hd h2{font:700 1.375rem/1.2 var(--titoli);letter-spacing:-.015em}</style>')
+            '.ig-hd h2{font:700 1.375rem/1.2 var(--titoli);letter-spacing:-.015em}'
+            '@media(min-width:960px){.p-ig .hd-act{margin-left:auto}}</style>')  # senza la casella Cerca i tasti restano a destra
 pages.append(page('/ig/', 'Da Instagram', 'Gli strumenti, i fogli e le guide dei post di @serenainmente, a portata di tocco.', f'''
 <section class="wrap-t ig-page">{IG_APP}<div class="ig-hd"><img src="~/assets/brand/avatar-160.png" alt="" width="56" height="56"><div><h2>Dai post di Serena</h2><p class="small">Tutto quello che hai visto su Instagram. Gratis, senza account.</p></div></div>
 {ig_primo}
 <section data-salvati hidden><h2 class="sec-t"></h2><ul class="rows"></ul></section>
 {f'<section><h2 class="sec-t">Dai post precedenti</h2><ul class="rows">' + ''.join(ig_li(x) for x in IGU[1:8]) + '</ul></section>' if len(IGU) > 1 else ''}
 {'<section><h2 class="sec-t">Sempre a portata di mano</h2><ul class="rows">' + ''.join(riga('~' + t[0], t[1], t[2], t[6], t[3]) for t in ig_altri) + '</ul></section>' if ig_altri else ''}
-<div class="row"><a class="btn btn-line" href="~/guide/">Tutte le guide</a><a class="btn btn-line" href="~/chi-e-serena/">Chi è Serena</a></div></section>{APP_JS}''', cls='p-ig', stile=IG_STILE))
+<div class="row"><a class="btn btn-line" href="~/guide/">Tutte le guide</a><a class="btn btn-line" href="~/chi-e-serena/">Chi è Serena</a></div></section>{APP_JS}''', cls='p-ig', stile=IG_STILE, cerca=False))
 
 # ---------- note legali ----------
 pages.append(page('/note-legali/', 'Note legali', 'Chi cura serenainmente.it, come si possono usare i contenuti, informazioni sanitarie, link esterni e immagini.', f'''
