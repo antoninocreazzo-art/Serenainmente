@@ -863,7 +863,7 @@ CP_NON_FA = ['Non ti chiede un account: niente email, niente numero, niente pass
 # niente riquadri vuoti, e il nome del file non compare mai a schermo.
 VIDEO_TUTTA = ('serena-in-70-secondi', 'Serena in un minuto', 'La Home, un «+» scritto come si parla, una medicina per Rosa, la spesa per reparto, la copia dei dati.', 'home')
 VIDEO_IMPARA = [('tutorial-1-iphone', '1 · Metterla sull\'iPhone', 'Da Safari, con «Condividi» e «Aggiungi alla schermata Home».', 'home'),
-                ('tutorial-2-android', '2 · Metterla su Android', 'Da Chrome: i tre puntini, «Aggiungi a schermata Home», «Installa».', 'profilo'),
+                ('tutorial-2-android', '2 · Metterla su Android', 'Da Chrome: i tre puntini, «Installa e crea scorciatoia», «Installa».', 'profilo'),
                 ('tutorial-3-primo-profilo', '3 · Il primo profilo', 'Il tuo nome e la prima persona di casa.', 'famiglia'),
                 ('tutorial-4-il-piu', '4 · Il tasto «+»', 'Scegli dal foglio, oppure scrivi come parli: Serena divide la frase in visita e spesa.', 'capito'),
                 ('tutorial-5-salva-una-copia', '5 · Salva una copia', 'I dati sono solo sul telefono: una copia con password la tieni tu.', 'dati'),
@@ -983,7 +983,7 @@ CORPO_APP = f'''{CP_DENTRO_ALTO}<div class="cp">
 <ol><li>Apri <b>app.serenainmente.it</b> con Safari.</li><li>Tocca «Condividi» (su iOS 26 è dentro il pulsante ⋯).</li><li>Scegli «Aggiungi alla schermata Home», poi «Aggiungi».</li></ol></div>
 <div class="cp-carta cp-i-android"><p class="cp-tuo">Il tuo telefono</p><h3>Su Android</h3>
 <p class="cp-tasti"><span>Chrome</span>{CP_FRECCIA}<span>⋮</span>{CP_FRECCIA}<span>Installa</span></p>
-<ol><li>Apri <b>app.serenainmente.it</b> con Chrome.</li><li>Tocca i tre puntini ⋮ in alto a destra e scegli «Installa e crea scorciatoia» (o «Aggiungi a schermata Home»).</li><li>Conferma con «Installa».</li></ol>
+<ol><li>Apri <b>app.serenainmente.it</b> con Chrome.</li><li>Tocca i tre puntini ⋮ in alto a destra e scegli «Installa e crea scorciatoia» (con un Chrome meno recente può chiamarsi «Installa app» o «Aggiungi a schermata Home»).</li><li>Tocca «Installa», poi conferma con «Installa».</li><li>Se l'icona non compare nella schermata Home, cercala nell'elenco delle app.</li></ol>
 <p class="small">Con il browser Samsung Serena non si installa bene: aprila con Chrome.</p></div>
 <div class="cp-carta cp-i-pc"><p class="cp-tuo">Sei al computer</p><h3>Dal computer</h3>
 <p>Inquadra il codice con la fotocamera del telefono: si apre Serena.</p>
