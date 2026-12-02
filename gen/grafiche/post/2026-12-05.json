@@ -5,7 +5,8 @@
   "stile": "lettera fitta",
   "sfondo": "#EDEAF2",
   "frase": "A te che hai detto\n«niente dolci prima di cena»\ne sai già come andrà a finire:\nil cassetto si apre\nappena esci dalla stanza,\ntuo padre fa finta di niente,\ntua madre dice «ma è una sola»\ne tuo figlio ti guarda\ncon la faccia di chi non c'entra.\nSono tre contro uno.\n\nE tu li lasci fare,\nperché quella faccia lì\nl'avevi anche tu.",
-  "freccia": true
+  "freccia": true,
+  "scorri": true
  },
  {
   "file": "2026-12-05-2.jpg",

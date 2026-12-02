@@ -5,7 +5,8 @@
   "stile": "lettera fitta",
   "sfondo": "#F7E6DC",
   "frase": "A chi si sveglia venti minuti prima\ndi tutti gli altri:\nnon è per portarsi avanti,\nnon è per fare le cose.\nÈ per stare in una casa\nche per un momento non chiede niente,\ncon il rumore della moka\nche conosci prima che arrivi\ne la luce ancora spenta.\n\nPoi accendi, e comincia tutto.",
-  "freccia": true
+  "freccia": true,
+  "scorri": true
  },
  {
   "file": "2026-12-11-2.jpg",

@@ -5,7 +5,8 @@
   "stile": "lettera fitta",
   "sfondo": "#F4E9EC",
   "frase": "A chi fa la spesa sapendo a memoria\ni gusti di tutti:\nlo yogurt alla pesca solo per uno,\nil pane senza semi\nperché gli altri li tolgono,\ndue confezioni di quella cosa lì\nche l'ultima volta è finita subito.\nNessuno te l'ha mai detto.\n\nHai imparato guardando\ncosa restava nel piatto.",
-  "freccia": true
+  "freccia": true,
+  "scorri": true
  },
  {
   "file": "2026-12-09-2.jpg",

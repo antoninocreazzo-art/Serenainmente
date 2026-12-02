@@ -44,7 +44,8 @@ const css = `
 .lab small{display:block;font-weight:500;font-size:20px;letter-spacing:2px;color:#97606F;text-transform:none;margin-top:6px}
 .t{position:absolute;left:0;top:860px;width:1080px;height:200px}
 .s{position:absolute;left:240px;top:1210px;width:600px;height:50px;display:flex;align-items:center;justify-content:center;font-family:'DM Sans',sans-serif;font-weight:500;font-size:24px;letter-spacing:3px;color:#97606F}
-.arrow{position:absolute;right:110px;top:1190px;font-family:Fraunces,serif;font-size:64px;color:#97606F}
+.arrow{position:absolute;right:110px;top:1190px;font-family:Fraunces,serif;font-size:64px;color:#97606F;display:flex;align-items:center;gap:14px;white-space:nowrap}
+.arrow .sc{font-family:'DM Sans',sans-serif;font-weight:500;font-size:26px;letter-spacing:3px;text-transform:uppercase;position:relative;top:3px}
 .story.c{height:1920px}.story .f{top:560px;height:640px}.story .t{top:1290px}.story .s{top:1640px}
 /* caroselli */
 .cnt{position:absolute;right:110px;top:110px;font-family:'DM Sans',sans-serif;font-weight:500;font-size:28px;letter-spacing:3px;color:#97606F}
@@ -93,7 +94,7 @@ function corpo(it) {
   const tipo = it.tipo || 'frase';
   if (tipo === 'frase') {
     const lab = it.parola ? `<div class="lab">${esc(it.parola)}<small>il vocabolario di Serena · n. ${esc(it.numero)}</small></div>` : '';
-    return `${it.conta ? `<div class="cnt">${esc(it.conta)}</div>` : ''}${lab}<div class="f"${it.dim ? ` style="font-size:${it.dim}px"` : ''}>${esc(it.frase)}</div>${filo}${it.rubricaSotto ? `<div class="rsotto">${esc(it.rubricaSotto)}</div>` : ''}<div class="s">serenainmente</div>${it.freccia ? '<div class="arrow">→</div>' : ''}`;
+    return `${it.conta ? `<div class="cnt">${esc(it.conta)}</div>` : ''}${lab}<div class="f"${it.dim ? ` style="font-size:${it.dim}px"` : ''}>${esc(it.frase)}</div>${filo}${it.rubricaSotto ? `<div class="rsotto">${esc(it.rubricaSotto)}</div>` : ''}<div class="s">serenainmente</div>${it.freccia ? `<div class="arrow">${it.scorri ? '<span class="sc">scorri</span>' : ''}→</div>` : ''}`;
   }
   const piede = `${filoMini}<div class="firma">serenainmente</div>`;
   if (tipo === 'copertina')

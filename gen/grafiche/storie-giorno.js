@@ -43,7 +43,7 @@ const corpo=s=>{
   else{mid=`<img class="thumb" src="${img64(s.immagine)}">`}
   return `<span class="chip">${esc(s.chip)}</span><h1>${esc(s.titolo)}</h1><p>${esc(s.testo)}</p><div class="mid">${mid}</div><div class="f"><span>serenainmente.it</span><span class="g">${pill}</span></div>`;
 };
-(async()=>{const b=await chromium.launch({executablePath:'/opt/pw-browsers/chromium_headless_shell-1194/chrome-linux/headless_shell'});const p=await b.newPage({viewport:{width:1080,height:1920}});
+(async()=>{const b=await chromium.launch({executablePath:process.env.CHROME_PATH||'/opt/pw-browsers/chromium_headless_shell-1194/chrome-linux/headless_shell'});const p=await b.newPage({viewport:{width:1080,height:1920}});
 for(const s of piano.storie){await p.setContent(`<!doctype html><meta charset="utf-8"><style>${css}</style><div class="c ${s.tipo}" style="--bg:${s.sfondo}">${corpo(s)}</div>`);
 await p.evaluate(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))});
 const over=await p.evaluate(()=>{const c=document.querySelector('.c');return c.scrollHeight>c.clientHeight+1});
