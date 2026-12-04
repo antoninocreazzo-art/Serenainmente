@@ -1005,7 +1005,7 @@ CORPO_APP = f'''{CP_DENTRO_ALTO}<div class="cp">
 <p>Inquadra il codice con la fotocamera del telefono: si apre Serena.</p>
 <img class="cp-qr" src="~/assets/app/qr-app.svg" alt="Codice QR che apre app.serenainmente.it" width="168" height="168" loading="lazy"></div>
 </div>
-<button class="cp-altri" type="button" data-altri hidden>Hai un altro telefono? Mostra tutte le istruzioni</button>{f'<p class="small"><a href="~{INSTALLA}" data-umami-event="app-installa-passi">Tutti i passi, con le schermate, per iPhone, iPad e Android {ic("arrow","ic-s")}</a></p>' if INSTALLA_APERTA else ''}
+<button class="cp-altri" type="button" data-altri hidden>Hai un altro telefono? Mostra tutte le istruzioni</button>{f'<p class="small"><a href="~{INSTALLA}" data-umami-event="app-installa-passi">Tutti i passi per iPhone, iPad e Android {ic("arrow","ic-s")}</a></p>' if INSTALLA_APERTA else ''}
 <div class="row">{b_app('installa')}</div>
 </section>
 
