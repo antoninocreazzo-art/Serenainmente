@@ -40,6 +40,11 @@ def ver(*p):
     """?v=… dall'impronta del file: cambia solo se cambia il contenuto (così la ricostruzione del mattino non tocca tutte le pagine)"""
     return hashlib.md5(open(os.path.join(ROOT, *p), 'rb').read()).hexdigest()[:8]
 INDICE_V = '@@INDICE@@'  # si riempie in fondo con l'impronta dell'indice
+# La pagina «Installa Serena» (/installa/). Finché INSTALLA_APERTA è False la pagina è online ma nascosta: noindex,
+# fuori da sitemap e ricerca, nessun collegamento dal sito (decisione del presidente, 3 dic: «la pubblichiamo oggi e
+# la facciamo uscire il 7»). Il giorno dell'uscita basta True: collegamento da /scopri/#installa, ricerca e sitemap.
+INSTALLA = '/installa/'
+INSTALLA_APERTA = False
 os.makedirs(os.path.join(OUT, 'assets'), exist_ok=True)
 
 # ---------- argomenti ----------
@@ -258,7 +263,7 @@ def page(path, title, desc, body, ld=None, cls='', seo=None, og=None, pre='', ca
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{e(t)}</title>
 <meta name="description" content="{e(desc)}">
-<link rel="canonical" href="{canon}">{'<meta name="robots" content="noindex">' if path in ('/privacy/', '/404/', '/salvati/', '/senza-rete/') or path.startswith(('/libri/', '/n/')) else ''}
+<link rel="canonical" href="{canon}">{'<meta name="robots" content="noindex">' if path in ('/privacy/', '/404/', '/salvati/', '/senza-rete/') or path.startswith(('/libri/', '/n/')) or (path == INSTALLA and not INSTALLA_APERTA) else ''}
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canon}">
@@ -1000,7 +1005,7 @@ CORPO_APP = f'''{CP_DENTRO_ALTO}<div class="cp">
 <p>Inquadra il codice con la fotocamera del telefono: si apre Serena.</p>
 <img class="cp-qr" src="~/assets/app/qr-app.svg" alt="Codice QR che apre app.serenainmente.it" width="168" height="168" loading="lazy"></div>
 </div>
-<button class="cp-altri" type="button" data-altri hidden>Hai un altro telefono? Mostra tutte le istruzioni</button>
+<button class="cp-altri" type="button" data-altri hidden>Hai un altro telefono? Mostra tutte le istruzioni</button>{f'<p class="small"><a href="~{INSTALLA}" data-umami-event="app-installa-passi">Tutti i passi, con le schermate, per iPhone, iPad e Android {ic("arrow","ic-s")}</a></p>' if INSTALLA_APERTA else ''}
 <div class="row">{b_app('installa')}</div>
 </section>
 
@@ -1022,6 +1027,98 @@ CORPO_APP = f'''{CP_DENTRO_ALTO}<div class="cp">
 for _p in (SCOPRI, '/gestionale/'):
     pages.append(page(_p, APP_TITOLO, APP_DESC, CORPO_APP, ld=APP_LD, seo=APP_TITOLO,
                       og='assets/og/app.jpg' if esiste('assets', 'og', 'app.jpg') else None, stile=CP_STILE, canon=SITE + SCOPRI))
+
+# ---------- «Installa Serena» (/installa/): i passi per mettere Serena sulla schermata Home ----------
+# 4 dic 2026 (rifatta: la versione del 3 dic era andata persa con l'ambiente di lavoro). Passi verificati sulle guide
+# ufficiali: Apple «Aggiungere l'icona di un sito web alla schermata Home» (iPhone, iph42ab2f3a7; iPad, ipadc602b75b:
+# «Condividi», anche dentro il pulsante del menu della pagina; «Modifica azioni» se la voce manca; «Apri come app web»;
+# «Aggiungi»), Google «Usare le app web» per Chrome su Android (9658361: menu «Altro» ⋮ → «Installa e crea scorciatoia»
+# → «Installa»). Le frasi su iPhone e sui browser interni sono quelle dell'app (IOS_SETTE_GIORNI e foglioBrowserInterno
+# in js/app.js): se cambiano lì, si cambiano qui. Le foto dei passi su Android (Galaxy S22) si aggiungono in
+# assets/app/installa-android-<n>.webp: finché mancano, la pagina mostra solo i passi scritti.
+INS_FOTO = [(n, a) for n, a in [
+    ('installa-android-1', 'Chrome su Android: il menu dei tre puntini aperto, con la voce «Installa e crea scorciatoia»'),
+    ('installa-android-2', 'Chrome su Android: la finestra «Installa e crea scorciatoia» con il pulsante «Installa»'),
+    ('installa-android-3', 'Chrome su Android: la richiesta «Installare l\'app?» con il pulsante «Installa»')] if esiste('assets', 'app', f'{n}.webp')]
+INS_SETTE = 'Su iPhone, finché Serena resta una pagina di Safari, il telefono può cancellare i suoi dati dopo sette giorni che non la apri. Se la aggiungi alla schermata Home, non succede più.'
+ins_foto = '' if not INS_FOTO else ('<ul class="ins-foto">' + ''.join(
+    f'<li><img src="~/assets/app/{n}.webp" alt="{e(a)}" width="540" height="1170" loading="lazy" decoding="async"><span>{i}</span></li>'
+    for i, (n, a) in enumerate(INS_FOTO, 1)) + '</ul>')
+INS_DESC = 'Come mettere l\'app di Serena sulla schermata Home: iPhone e iPad con Safari, Android con Chrome, e cosa fare dentro Instagram o Facebook. Gratis, senza account.'
+CORPO_INSTALLA = f'''{CP_DENTRO_ALTO}<div class="cp ins">
+<section class="wrap cp-testo">
+<h1>Mettere Serena <em>sul telefono.</em></h1>
+<p class="lead">Serena non è negli store: si apre dal browser e si mette sulla schermata Home, con la sua icona. Da lì si apre come un\'app, anche senza rete. Ci vuole un minuto.</p>
+<ul class="ins-vai">{''.join(f'<li><a href="#{h}">{t}</a></li>' for h, t in [('iphone', 'iPhone e iPad'), ('android', 'Android'), ('samsung', 'Browser Samsung'), ('instagram', 'Dentro Instagram o Facebook'), ('computer', 'Dal computer')])}</ul>
+</section>
+
+<section class="wrap cp-testo" id="iphone">
+<p class="eyebrow">Con Safari</p><h2>iPhone e iPad</h2>
+<p class="cp-tasti"><span>Safari</span>{CP_FRECCIA}<span>{CP_I_SHARE} Condividi</span>{CP_FRECCIA}<span>{CP_I_PIU} Aggiungi alla schermata Home</span>{CP_FRECCIA}<span>Aggiungi</span></p>
+<ol class="ins-passi">
+<li>Apri <b>app.serenainmente.it</b> con Safari.</li>
+<li>Tocca «Condividi» {CP_I_SHARE}. Se in basso non lo vedi, tocca il pulsante con i tre puntini ⋯ accanto all\'indirizzo: «Condividi» è lì dentro.</li>
+<li>Scorri l\'elenco e tocca «Aggiungi alla schermata Home». Se non c\'è, in fondo all\'elenco tocca «Modifica azioni» e aggiungila.</li>
+<li>Lascia acceso «Apri come app web», se c\'è, e tocca «Aggiungi».</li>
+<li>Da adesso apri Serena dall\'icona nella schermata Home, non da Safari.</li>
+</ol>
+<div class="cp-carta"><h3>Perché conviene farlo subito</h3><p>{e(INS_SETTE)}</p></div>
+<div class="cp-carta"><h3>Se hai già scritto qualcosa in Safari</h3><p>Serena sulla schermata Home e Serena in Safari non si vedono a vicenda: quello che hai scritto in Safari non passa da solo. In Safari apri Impostazioni → «I tuoi dati» e tocca «Salva una copia». Poi apri Serena dall\'icona e, in «I tuoi dati», scegli «Riprendi da una copia».</p></div>
+</section>
+
+<section class="wrap cp-testo" id="android">
+<p class="eyebrow">Con Chrome</p><h2>Android</h2>
+<p class="cp-tasti"><span>Chrome</span>{CP_FRECCIA}<span>⋮</span>{CP_FRECCIA}<span>Installa e crea scorciatoia</span>{CP_FRECCIA}<span>Installa</span></p>
+<ol class="ins-passi">
+<li>Apri <b>app.serenainmente.it</b> con Chrome.</li>
+<li>Tocca i tre puntini ⋮ in alto a destra e scegli «Installa e crea scorciatoia». Con un Chrome meno recente può chiamarsi «Installa app» o «Aggiungi a schermata Home».</li>
+<li>Tocca «Installa». Se Chrome lo chiede ancora, conferma con «Installa».</li>
+<li>Se l\'icona non compare nella schermata Home, cercala nell\'elenco delle app.</li>
+</ol>
+{ins_foto}
+</section>
+
+<section class="wrap cp-testo" id="samsung">
+<p class="eyebrow">Galaxy</p><h2>Col browser Samsung</h2>
+<p>Con il browser Samsung (Samsung Internet) Serena non si installa bene: aprila con Chrome, che c\'è su quasi tutti i telefoni Android, e segui i passi qui sopra.</p>
+<div class="row"><a class="btn" href="{e(app_chrome('installa'))}" data-umami-event="app-apri-chrome" data-umami-event-dove="installa-samsung">Apri in Chrome {ic("arrow","ic-s")}</a></div>
+</section>
+
+<section class="wrap cp-testo" id="instagram">
+<p class="eyebrow">Dentro un\'altra app</p><h2>Dentro Instagram o Facebook</h2>
+<p>Se tocchi il link di Serena dentro Instagram, Facebook o Messenger, Serena si apre nel loro browser. Lì non si mette sulla schermata Home, e quello che scrivi potrebbe non restare.</p>
+<ul class="ins-passi">
+<li><b>Su iPhone:</b> tocca ⋯ in alto a destra, poi «Apri nel browser esterno» o «Apri in Safari».</li>
+<li><b>Su Android:</b> tocca ⋮ in alto a destra, poi «Apri con…» o «Apri nel browser». Meglio Chrome: con il browser Samsung Serena non si installa bene.</li>
+</ul>
+<p>Oppure copia l\'indirizzo e incollalo nel browser del telefono.</p>
+<div class="row"><button class="btn btn-line" type="button" data-copia-app data-umami-event="app-copia-indirizzo" data-umami-event-dove="installa">Copia l\'indirizzo</button></div>
+</section>
+
+<section class="wrap cp-testo" id="computer">
+<p class="eyebrow">Sei al computer</p><h2>Dal computer</h2>
+<p>Inquadra il codice con la fotocamera del telefono: si apre Serena. Poi segui i passi del tuo telefono.</p>
+<img class="cp-qr" src="~/assets/app/qr-app.svg" alt="Codice QR che apre app.serenainmente.it" width="168" height="168" loading="lazy">
+</section>
+
+<section class="wrap cp-testo">
+<div class="cp-fine"><h2>Pronta in un minuto.</h2><div class="row">{b_app('installa-fine')}</div>{APP_SAMSUNG}
+<p class="small">Gratis · senza account · i dati restano sul telefono</p></div>
+<p class="small">I passi seguono le guide di <a href="https://support.apple.com/it-it/guide/iphone/iph42ab2f3a7/ios" rel="noopener">Apple per iPhone</a>, <a href="https://support.apple.com/it-it/guide/ipad/ipadc602b75b/ipados" rel="noopener">Apple per iPad</a> e <a href="https://support.google.com/chrome/answer/9658361?hl=it&amp;co=GENIE.Platform%3DAndroid" rel="noopener">Google per Chrome su Android</a>. I nomi delle voci possono cambiare un po\' con la versione del telefono.</p>
+<p class="small"><a href="~{SCOPRI}">Cos\'è l\'app di Serena {ic("arrow","ic-s")}</a></p>
+</section>
+</div>
+{CP_JS}'''
+INS_STILE = CP_STILE.replace('</style>', '.ins>section:first-child{padding-top:28px}.ins h1{font-size:clamp(2.25rem,9vw,3.5rem);line-height:1.06}.ins h1 em{color:var(--marca-t)}.ins-vai{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}'
+    '.ins-vai a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:999px;background:var(--tinta);color:var(--ink);font:600 .9375rem/1.2 var(--titoli);text-decoration:none}'
+    '.ins-passi{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;max-width:46ch}'
+    '.ins-passi svg{width:18px;height:18px;vertical-align:-3px}'
+    '.ins .cp-tasti{display:flex}@media(max-width:899px){.ins .cp-tasti{display:none}}'
+    '.ins .cp-carta{max-width:46ch}'
+    '.ins-foto{list-style:none;margin:4px 0 0;padding:0;display:flex;gap:12px;overflow-x:auto;max-width:100%}'
+    '.ins-foto li{flex:0 0 auto;width:min(200px,52vw);display:flex;flex-direction:column;align-items:center;gap:6px;font:700 .9375rem var(--titoli)}'
+    '.ins-foto img{width:100%;height:auto;border-radius:18px;border:1px solid var(--linea)}</style>')
+pages.append(page(INSTALLA, 'Installa Serena', INS_DESC, CORPO_INSTALLA, seo='Installa Serena sul telefono: iPhone, iPad e Android', stile=INS_STILE))
 
 # ---------- strumenti gratuiti ----------
 ck_rows = ''.join(f'''<li class="due"><a class="rowl" href="~/guide/{g['slug']}/#lista"><span class="t"><b>{e(g['titolo'])}</b><small>{len(g['checklist'])} cose da spuntare · si usa sul sito</small></span></a><a class="dl" href="~/guide/{g['slug']}/checklist.xlsx" download data-umami-event="checklist-excel" data-umami-event-guida="{g['slug']}" aria-label="Scarica la lista «{e(g.get('titolo_seo') or g['titolo'])}» in Excel">{ic('download','ic-s')} Excel</a></li>''' for g in GUIDE if g.get('checklist'))
@@ -1529,6 +1626,9 @@ IDX.append(voce('/strumenti/medicine-di-casa/', 'Medicine di casa', 'La lista de
                 'medicine di casa lista medicine farmaci pastiglie pillole compresse terapia promemoria orari ricordare', 'anziano anziana nonna nonno mamma papà badante stampare grande', az='Apri lo strumento', c='anziano', fa=[], ar='organizzazione'))
 IDX.append(voce('/scopri/', 'L\'app di Serena', 'Visite, scadenze, medicine, documenti e la settimana di casa, sul telefono. Gratis, senza account.', 'App gratuita',
                 'app serena applicazione gestionale di famiglia organizzare settimana scadenze calendario agenda promemoria medicine', 'visite documenti impegni telefono installare scaricare', az='Scopri l\'app', i=mini('app'), ar='organizzazione'))
+if INSTALLA_APERTA:
+    IDX.append(voce(INSTALLA, 'Installa Serena', 'Come mettere l\'app di Serena sulla schermata Home: iPhone e iPad con Safari, Android con Chrome.', 'App gratuita',
+                    'installare installa app serena schermata home iphone ipad android chrome safari icona telefono', 'scaricare aggiungere samsung instagram facebook', az='Leggi i passi', i=mini('app'), ar='organizzazione'))
 for f, t, d in STAMPABILI:
     IDX.append(voce(f'/stampabili/{f}/', t, d + '.', 'Foglio da stampare', t + ' stampare foglio pdf planner ' + {'settimana-sul-frigo': 'settimana organizzare frigo', 'domande-per-il-pediatra': 'pediatra visita domande', 'lista-delle-medicine': 'medicine farmaci pastiglie anziano nonna nonno mamma papà terapia'}[f],
                     d + ' ' + ' '.join(SP_INFO[f]['contiene']), az='Guarda il foglio', i=mini('foglio-' + f), c=ST_PER[f], fa=[] if ST_PER[f] == 'anziano' else TUTTE_ETA, ar=GN[SP_INFO[f]['guida']]['arg']))
@@ -1576,7 +1676,7 @@ if os.path.isdir(fd):
         if os.path.isdir(os.path.join(fd, n)) and n not in vivi: shutil.rmtree(os.path.join(fd, n))
 if not PREVIEW:
     today = datetime.date.today().isoformat()
-    sm = ''.join(f'<url><loc>{SITE}{p}</loc><lastmod>{today}</lastmod></url>' for p in pages if p not in ('/privacy/', '/salvati/', '/senza-rete/', '/gestionale/') and not p.startswith(('/libri/', '/n/')))  # la pagina Privacy (col nome del titolare) resta fuori dai motori di ricerca
+    sm = ''.join(f'<url><loc>{SITE}{p}</loc><lastmod>{today}</lastmod></url>' for p in pages if p not in ('/privacy/', '/salvati/', '/senza-rete/', '/gestionale/') and not (p == INSTALLA and not INSTALLA_APERTA) and not p.startswith(('/libri/', '/n/')))  # la pagina Privacy (col nome del titolare) resta fuori dai motori di ricerca
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
 else:
     for d in ['assets/fonts', 'assets/brand', 'assets/gestionale', 'assets/app', 'assets/og', 'assets/foto', 'assets/mini', 'assets/ig', 'assets/stampabili', 'scarica', 'video/app']:
