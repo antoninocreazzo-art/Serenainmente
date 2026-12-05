@@ -6,11 +6,11 @@
   "freccia": true,
   "file": "2026-12-14-1.jpg",
   "scorri": true,
-  "stile": "riconoscimento"
+  "stile": "riconoscimento sinistra"
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#F9F5EA",
   "conta": "1/6",
   "frase": "Palestra il martedì,\nrientro lungo il giovedì,\nla mamma di Luca\nche deve richiamare.",
@@ -18,7 +18,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#F9F5EA",
   "conta": "2/6",
   "frase": "Metti la sveglia\ne poi ripassi\nla lista\na occhi chiusi.",
@@ -26,7 +26,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#F9F5EA",
   "conta": "3/6",
   "frase": "Non la scrivi mai.\nLa tieni in testa\ne funziona,\nquasi sempre.",
@@ -34,7 +34,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#F9F5EA",
   "conta": "4/6",
   "frase": "Se ti chiedono\na cosa pensi\nrispondi «niente».\nNon è vero.",
@@ -42,7 +42,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#F9F5EA",
   "conta": "5/6",
   "frase": "Lunedì mattina\nescono di casa\nsapendo dove andare.\nFunziona così.",
@@ -50,7 +50,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#F9F5EA",
   "conta": "6/6",
   "frase": "Quella calma lì\nnon arriva da sola.\nArriva la domenica sera,\nmentre nessuno guarda.",
@@ -58,7 +58,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#F9F5EA",
   "frase": "Qual è la cosa\nche la domenica sera\nnon riesci a non pensare?",
   "file": "2026-12-14-8.jpg"

@@ -6,11 +6,11 @@
   "freccia": true,
   "file": "2026-12-06-1.jpg",
   "scorri": true,
-  "stile": "riconoscimento"
+  "stile": "riconoscimento sinistra"
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#F9F5EA",
   "conta": "1/6",
   "frase": "Hai cucito un costume\nda albero\nin una sera,\ncon quello che c'era in casa.",
@@ -18,7 +18,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#F9F5EA",
   "conta": "2/6",
   "frase": "Arrivi mezz'ora prima\nper prendere il posto\nin seconda fila,\nquello giusto.",
@@ -26,7 +26,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#F9F5EA",
   "conta": "3/6",
   "frase": "Lui entra,\ncerca te fra le teste,\nti trova.\nPoi dimentica la battuta.",
@@ -34,7 +34,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#F9F5EA",
   "conta": "4/6",
   "frase": "La dice piano,\nfuori tempo,\nguardando per terra.\nTu applaudi comunque.",
@@ -42,7 +42,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#F9F5EA",
   "conta": "5/6",
   "frase": "Nel video che hai girato\nsi sente soprattutto\nla tua voce\nche dice «bravo».",
@@ -50,7 +50,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#F9F5EA",
   "conta": "6/6",
   "frase": "Fra vent'anni\ndi questa sera\nresterà una cosa sola:\nche tu c'eri.",
@@ -58,7 +58,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#F9F5EA",
   "frase": "Qual è la recita\nche a casa vostra\nricordate ancora?",
   "file": "2026-12-06-8.jpg"

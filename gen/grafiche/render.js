@@ -1,7 +1,7 @@
 // Grafiche di @serenainmente, generate in locale e gratis (nessun servizio a pagamento).
 // Uso:  cd gen/grafiche && npm install && node render.js input.json ../../img
 // input.json è un elenco di immagini. Campi comuni: file (nome jpg), tipo, sfondo (colore).
-//   tipo "frase"      → frase, stile: "" (frase breve minuscola) | "pensiero" | "forte" | "riconoscimento" | "parola" | "lettera"
+//   tipo "frase"      → frase, stile: "" (frase breve minuscola) | "pensiero" | "forte" | "riconoscimento" (+ "sinistra") | "parola" | "lettera"
 //                       "lettera": testo lungo 8-12 righe allineato a sinistra, tutto dentro una schermata (aggiungi "fitta": true oltre le 11 righe)
 //                       per "parola": parola, numero (n. del vocabolario), frase = definizione
 //                       freccia: true → aggiunge "→" (prima slide di una frase a sospeso)
@@ -32,6 +32,7 @@ const css = `
 .f{position:absolute;left:150px;top:420px;width:780px;height:400px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:Fraunces,Georgia,serif;font-size:60px;line-height:1.32;text-transform:lowercase;white-space:pre-line}
 .pensiero .f{font-size:44px;line-height:1.4;text-transform:none;left:110px;width:860px;top:330px;height:520px}
 .riconoscimento .f{font-size:54px;line-height:1.3;text-transform:none;text-align:center;justify-content:center;left:110px;width:860px;top:300px;height:540px}
+.riconoscimento.sinistra .f{text-align:left;justify-content:flex-start;left:130px;width:830px}
 .lettera .f{font-size:46px;line-height:1.38;text-transform:none;text-align:left;justify-content:flex-start;align-items:center;left:130px;width:820px;top:170px;height:820px}
 .lettera .t{top:1000px}
 .lettera .arrow{top:960px;right:120px;font-size:72px}

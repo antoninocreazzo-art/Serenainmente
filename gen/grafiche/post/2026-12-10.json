@@ -6,11 +6,11 @@
   "freccia": true,
   "file": "2026-12-10-1.jpg",
   "scorri": true,
-  "stile": "riconoscimento"
+  "stile": "riconoscimento sinistra"
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#EBD3D9",
   "conta": "1/6",
   "frase": "Le provi la domenica\npremendo il pollice\nsulla punta,\ncome faceva tua madre.",
@@ -18,7 +18,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#EBD3D9",
   "conta": "2/6",
   "frase": "Quelle di settembre\nsono già strette.\nLe ha messe\nquarantadue volte.",
@@ -26,7 +26,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#EBD3D9",
   "conta": "3/6",
   "frase": "Nella scatola in alto\nne tieni un paio\nche non entrano più\ne non butti.",
@@ -34,7 +34,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#EBD3D9",
   "conta": "4/6",
   "frase": "Ogni numero in più\nè un pezzo di strada\nche ha fatto\nsenza che te ne accorgessi.",
@@ -42,7 +42,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#EBD3D9",
   "conta": "5/6",
   "frase": "Lui non lo sa.\nDice solo\nche quelle nuove\nfanno correre più forte.",
@@ -50,7 +50,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#EBD3D9",
   "conta": "6/6",
   "frase": "E ogni volta\nche prendi il numero dopo\nstai dicendo\nche crescerà ancora.",
@@ -58,7 +58,7 @@
  },
  {
   "tipo": "frase",
-  "stile": "riconoscimento",
+  "stile": "riconoscimento sinistra",
   "sfondo": "#EBD3D9",
   "frase": "Qual è il paio\nche non hai mai\nbuttato?",
   "file": "2026-12-10-8.jpg"
