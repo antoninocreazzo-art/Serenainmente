@@ -755,10 +755,14 @@ def app_chrome(da=''):
 APP_CHROME = app_chrome()
 APP_COPIATO = 'Indirizzo copiato: incollalo in Safari o Chrome'
 APP_SAMSUNG = '<p class="small" data-samsung hidden>Con il browser Samsung Serena non si installa bene: aprila con Chrome.</p>'
-def b_app(dove, c='', da=''):
+# sempre=True (solo l'apertura di /ig/, 5 dic 2026): su iPhone, dentro Instagram/Facebook, «Apri l'app» NON si nasconde.
+# Chi arriva dall'annuncio può guardare Serena subito, anche lì dentro: alla prima apertura l'app stessa (browserInterno
+# in js/app.js) spiega come aprirla in Safari, prima che si scriva qualcosa. Su Android resta il solo «Apri in Chrome»
+# (apre l'app già nel browser giusto). «Copia l'indirizzo» qui non c'è: è più giù, in «Mettila sul telefono».
+def b_app(dove, c='', da='', sempre=False):
     return (f'<a class="btn {c}" href="{e(app_chrome(da))}" hidden data-app-chrome data-umami-event="app-apri-chrome" data-umami-event-dove="{dove}">Apri in Chrome {ic("arrow","ic-s")}</a>'
-            f'<a class="btn {c}" href="{app_url(da)}" rel="noopener" data-app-fuori data-umami-event="app-apri" data-umami-event-dove="{dove}">Apri l\'app {ic("arrow","ic-s")}</a>'
-            f'<button class="btn {c}" type="button" hidden data-app-dentro data-copia-app="{app_url(da)}" data-umami-event="app-copia-indirizzo" data-umami-event-dove="{dove}">Copia l\'indirizzo</button>')
+            f'<a class="btn {c}" href="{app_url(da)}" rel="noopener" data-app-fuori{" data-app-sempre" if sempre else ""} data-umami-event="app-apri" data-umami-event-dove="{dove}">Apri l\'app {ic("arrow","ic-s")}</a>'
+            + ('' if sempre else f'<button class="btn {c}" type="button" hidden data-app-dentro data-copia-app="{app_url(da)}" data-umami-event="app-copia-indirizzo" data-umami-event-dove="{dove}">Copia l\'indirizzo</button>'))
 # lo script che lo fa (anche su /ig/): riconosce il browser di Instagram/Facebook e Android
 APP_JS = ('<script>(function(){var d=document,u=navigator.userAgent||"",an=/Android/i.test(u),'
           'dentro=/Instagram|FBAN|FBAV|FB_IAB|FB4A|FBIOS|Messenger|Barcelona/i.test(u);'
@@ -768,7 +772,7 @@ APP_JS = ('<script>(function(){var d=document,u=navigator.userAgent||"",an=/Andr
           'if(!dentro)return;'
           'd.documentElement.setAttribute("data-dentro-ig","");'
           '[].forEach.call(d.querySelectorAll("[data-dentro],[data-app-dentro]"),function(x){x.hidden=false});'
-          '[].forEach.call(d.querySelectorAll("[data-app-fuori]"),function(x){x.hidden=true});'
+          '[].forEach.call(d.querySelectorAll("[data-app-fuori]"),function(x){if(an||!x.hasAttribute("data-app-sempre"))x.hidden=true});'
           'if(an){[].forEach.call(d.querySelectorAll("[data-app-chrome],[data-os-android]"),function(x){x.hidden=false});'
           '[].forEach.call(d.querySelectorAll("[data-os-ios]"),function(x){x.hidden=true});'
           '[].forEach.call(d.querySelectorAll("[data-copia-app]"),function(x){x.classList.add("btn-line")})}'
@@ -940,18 +944,47 @@ CP_I_SHARE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
 CP_I_PIU = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg>'
 CP_FRECCIA = '<i aria-hidden="true">→</i>'
 
-CORPO_APP = f'''{CP_DENTRO_ALTO}<div class="cp">
-<section class="wrap cp-hero">
+# l'apertura della pagina dell'app e «Mettila sul telefono»: le stesse su /scopri/ e su /ig/ (5 dic 2026: chi arriva da
+# Instagram deve vedere l'app prima di toccare un pulsante). dove = etichetta del conteggio, da = provenienza (?da=ig).
+CP_LEAD = '<p class="lead">Impegni, visite da prenotare, medicine, scadenze, spesa e conti: Serena li tiene per tutta la casa, in un\'app sola. La apri e ti dice cosa c\'è adesso, e per chi.</p>'
+def cp_hero(dove, da='', secondo='', sempre=False, dentro='', lead=''):
+    return f'''<section class="wrap cp-hero">
 <div class="cp-testo"><h1>Una cosa in meno <em>da tenere a mente.</em></h1>
-<p class="lead">Impegni, visite da prenotare, medicine, scadenze, spesa e conti: Serena li tiene per tutta la casa, in un'app sola. La apri e ti dice cosa c'è adesso, e per chi.</p>
+{lead or CP_LEAD}
 <ul class="cp-garanzie">{''.join(f'<li>{ic("check","ic-s")}{t}</li>' for t in ['Gratis', 'Senza account', 'Senza pubblicità', 'Anche senza rete'])}</ul>
-<div class="row">{b_app('apertura')}{f'<a class="btn btn-line" href="#video" data-umami-event="app-guarda">Guarda Serena in un minuto</a>' if c_tutta else '<a class="btn btn-line" href="#installa" data-umami-event="app-come-si-mette">Come si mette sul telefono</a>'}</div>{APP_SAMSUNG}</div>
+<div class="row">{b_app(dove, da=da, sempre=sempre)}{secondo}</div>{APP_SAMSUNG}{dentro}</div>
 <div class="cp-vista"><div class="cp-tel"><div class="cp-seq">{seq_img}</div></div>
 <p class="cp-cap" aria-hidden="true">{seq_cap}</p>
 <button class="cp-ferma" type="button" data-ferma hidden aria-pressed="false"><i aria-hidden="true"></i><span>Ferma le schermate</span></button></div>
 <p class="small cp-sotto">Si apre dal browser, senza passare dagli store. Quello che scrivi resta sul tuo telefono: non arriva a noi.</p>
 </section>
+'''
+def cp_installa(dove, da='', sempre=False):
+    return f'''<section class="wrap cp-testo" id="installa">
+<p class="eyebrow">Un minuto</p><h2>Mettila sul telefono.</h2>
+<p class="lead">Serena non è negli store: si apre dal browser e poi si mette sulla schermata Home, con la sua icona. Da lì si apre come un'app, anche senza rete.</p>
+{CP_DENTRO}
+<div class="cp-ins">
+<div class="cp-carta cp-i-iphone"><p class="cp-tuo">Il tuo telefono</p><h3>Su iPhone</h3>
+<p class="cp-tasti"><span>Safari</span>{CP_FRECCIA}<span>{CP_I_SHARE} Condividi</span>{CP_FRECCIA}<span>{CP_I_PIU} Aggiungi alla schermata Home</span></p>
+<ol><li>Apri <b>app.serenainmente.it</b> con Safari.</li><li>Tocca «Condividi» (su iOS 26 è dentro il pulsante ⋯).</li><li>Scegli «Aggiungi alla schermata Home», poi «Aggiungi».</li></ol></div>
+<div class="cp-carta cp-i-android"><p class="cp-tuo">Il tuo telefono</p><h3>Su Android</h3>
+<p class="cp-tasti"><span>Chrome</span>{CP_FRECCIA}<span>⋮</span>{CP_FRECCIA}<span>Installa</span></p>
+<ol><li>Apri <b>app.serenainmente.it</b> con Chrome.</li><li>Tocca i tre puntini ⋮ in alto a destra e scegli «Installa e crea scorciatoia» (con un Chrome meno recente può chiamarsi «Installa app» o «Aggiungi a schermata Home»).</li><li>Tocca «Installa», poi conferma con «Installa».</li><li>Se l'icona non compare nella schermata Home, cercala nell'elenco delle app.</li></ol>
+<p class="small">Con il browser Samsung Serena non si installa bene: aprila con Chrome.</p></div>
+<div class="cp-carta cp-i-pc"><p class="cp-tuo">Sei al computer</p><h3>Dal computer</h3>
+<p>Inquadra il codice con la fotocamera del telefono: si apre Serena.</p>
+<img class="cp-qr" src="~/assets/app/qr-app.svg" alt="Codice QR che apre app.serenainmente.it" width="168" height="168" loading="lazy"></div>
+</div>
+<button class="cp-altri" type="button" data-altri hidden>Hai un altro telefono? Mostra tutte le istruzioni</button>{f'<p class="small"><a href="~{INSTALLA}" data-umami-event="app-installa-passi">Tutti i passi per iPhone, iPad e Android {ic("arrow","ic-s")}</a></p>' if INSTALLA_APERTA else ''}
+<div class="row">{b_app(dove, da=da, sempre=sempre)}</div>
+</section>
+'''
+CP_SECONDO = (f'<a class="btn btn-line" href="#video" data-umami-event="app-guarda">Guarda Serena in un minuto</a>' if c_tutta
+              else '<a class="btn btn-line" href="#installa" data-umami-event="app-come-si-mette">Come si mette sul telefono</a>')
 
+CORPO_APP = f'''{CP_DENTRO_ALTO}<div class="cp">
+{cp_hero('apertura', secondo=CP_SECONDO)}
 <section class="wrap cp-blocco" id="da-prenotare">
 <div class="cp-testo"><p class="eyebrow">Da prenotare</p><h2>Hai l'impegnativa. <em>Serena tiene il resto.</em></h2>
 <p class="lead">Il medico ti dà l'impegnativa, il CUP è occupato, ti dicono di richiamare. Serena tiene il filo.</p>
@@ -989,26 +1022,7 @@ CORPO_APP = f'''{CP_DENTRO_ALTO}<div class="cp">
 <p class="small">Tutto quello che riguarda i dati è spiegato nell'informativa, dentro l'app.</p></div>
 </section>
 
-<section class="wrap cp-testo" id="installa">
-<p class="eyebrow">Un minuto</p><h2>Mettila sul telefono.</h2>
-<p class="lead">Serena non è negli store: si apre dal browser e poi si mette sulla schermata Home, con la sua icona. Da lì si apre come un'app, anche senza rete.</p>
-{CP_DENTRO}
-<div class="cp-ins">
-<div class="cp-carta cp-i-iphone"><p class="cp-tuo">Il tuo telefono</p><h3>Su iPhone</h3>
-<p class="cp-tasti"><span>Safari</span>{CP_FRECCIA}<span>{CP_I_SHARE} Condividi</span>{CP_FRECCIA}<span>{CP_I_PIU} Aggiungi alla schermata Home</span></p>
-<ol><li>Apri <b>app.serenainmente.it</b> con Safari.</li><li>Tocca «Condividi» (su iOS 26 è dentro il pulsante ⋯).</li><li>Scegli «Aggiungi alla schermata Home», poi «Aggiungi».</li></ol></div>
-<div class="cp-carta cp-i-android"><p class="cp-tuo">Il tuo telefono</p><h3>Su Android</h3>
-<p class="cp-tasti"><span>Chrome</span>{CP_FRECCIA}<span>⋮</span>{CP_FRECCIA}<span>Installa</span></p>
-<ol><li>Apri <b>app.serenainmente.it</b> con Chrome.</li><li>Tocca i tre puntini ⋮ in alto a destra e scegli «Installa e crea scorciatoia» (con un Chrome meno recente può chiamarsi «Installa app» o «Aggiungi a schermata Home»).</li><li>Tocca «Installa», poi conferma con «Installa».</li><li>Se l'icona non compare nella schermata Home, cercala nell'elenco delle app.</li></ol>
-<p class="small">Con il browser Samsung Serena non si installa bene: aprila con Chrome.</p></div>
-<div class="cp-carta cp-i-pc"><p class="cp-tuo">Sei al computer</p><h3>Dal computer</h3>
-<p>Inquadra il codice con la fotocamera del telefono: si apre Serena.</p>
-<img class="cp-qr" src="~/assets/app/qr-app.svg" alt="Codice QR che apre app.serenainmente.it" width="168" height="168" loading="lazy"></div>
-</div>
-<button class="cp-altri" type="button" data-altri hidden>Hai un altro telefono? Mostra tutte le istruzioni</button>{f'<p class="small"><a href="~{INSTALLA}" data-umami-event="app-installa-passi">Tutti i passi per iPhone, iPad e Android {ic("arrow","ic-s")}</a></p>' if INSTALLA_APERTA else ''}
-<div class="row">{b_app('installa')}</div>
-</section>
-
+{cp_installa('installa')}
 {VIDEO_SEZ}
 
 <section class="wrap cp-testo cp-stretta" id="domande">
@@ -1295,23 +1309,34 @@ if IGU:
     if post0: az = 'Da dove viene questo dato'
     ig_primo = f'''<a class="ig-primo vetro cede" href="~{x['link']}" data-umami-event="ig-link" data-umami-event-link="{e(x['link'])}">{f'<img src="~{im}" alt="" width="720" height="450" decoding="async" fetchpriority="high">' if im else ''}<span class="b"><span class="chip">Dall'ultimo post · {data_it(x['data'])}</span><h2>{e(post0['titolo'] if post0 else x['titolo'])}</h2>{detto}<span class="btn">{az} {ic('arrow','ic-s')}</span></span></a>'''
 ig_altri = [t for t in TOOLS if t[0] not in visti and t[0] != '/scopri/']  # l'app è già in cima
-IG_APP = f'''<section class="ig-app vetro"><p class="eyebrow">L'app di Serena · gratis</p><h1>Una cosa in meno <em>da tenere a mente.</em></h1>
-<p>Impegni, visite da prenotare, medicine, scadenze, spesa e conti di tutta la casa, in un'app sola. Senza account: quello che scrivi resta sul telefono.</p>
-<div class="row">{b_app('ig', da='ig')}</div>{APP_SAMSUNG}
-<p class="small" data-dentro hidden><span data-os-ios>Dentro Instagram Serena non si mette sul telefono: copia l'indirizzo, <b>app.serenainmente.it</b>, e incollalo in Safari.</span><span data-os-android hidden>Dentro Instagram Serena non si mette sul telefono: tocca «Apri in Chrome». Se non si apre, copia l'indirizzo, <b>app.serenainmente.it</b>, e incollalo in Chrome.</span></p>
-<a class="ig-app-come" href="~/scopri/#installa" data-umami-event="ig-come-si-mette">Come si mette sul telefono {ic('arrow','ic-s')}</a></section>'''
+# 5 dic 2026 (presidente: «chi non conosce l'app entra lì e non capisce niente, non c'è impatto visivo»): in cima la
+# stessa apertura di /scopri/ (le schermate vere che si danno il cambio, «Gratis · Senza account…», «Apri l'app»), poi
+# lo spot da 15 secondi dell'annuncio e «Mettila sul telefono» con i passi scritti qui, senza un altro clic. I post
+# restano sotto. Niente cartello fisso in cima dentro Instagram (CP_DENTRO_ALTO): coprirebbe le schermate; l'avviso
+# resta dentro «Mettila sul telefono» e, aprendo l'app, lo dà Serena stessa.
+IG_DENTRO = ('<p class="small" data-dentro hidden><span data-os-ios>Si apre anche qui. Per metterla sul telefono serve Safari: '
+             'Serena te lo spiega appena la apri.</span><span data-os-android hidden>Si apre in Chrome: da lì si mette sul telefono.</span></p>')
+IG_SPOT = '' if not esiste('video', 'app', 'spot-15s.mp4') else f'''<section class="wrap cp-testo ig-spot" id="spot"><p class="eyebrow">Lo spot</p><h2>Un post-it in meno sul frigo.</h2>
+<video controls playsinline preload="none" poster="~/video/app/spot-15s.jpg" width="720" height="1280"><source src="~/video/app/spot-15s.mp4" type="video/mp4"></video>
+<p class="small">Immagini e voce dello spot sono generate al computer. Le schermate qui sopra sono dell'app vera, con la famiglia di prova: nessun dato di persone reali.</p></section>'''
+IG_APP = ('<div class="cp ig-cp">' + cp_hero('ig', da='ig', sempre=True, dentro=IG_DENTRO,
+                    lead='<p class="lead">Impegni, visite, medicine, scadenze, spesa e conti di tutta la casa, in un\'app sola.</p>',
+                    secondo=f'<a class="ig-app-come" href="#installa" data-umami-event="ig-come-si-mette">Come si mette sul telefono {ic("arrow","ic-s")}</a>')
+          + IG_SPOT + cp_installa('ig-installa', da='ig') + '</div>')
 IG_STILE = ('<style>.ig-app{display:flex;flex-direction:column;gap:12px;align-items:flex-start;padding:22px 20px;margin-top:22px;border-radius:var(--r2)}'
             '.ig-app h1{font-size:clamp(1.75rem,7.5vw,2.375rem);line-height:1.08}.ig-app h1 em{color:var(--marca-t)}.ig-app .eyebrow{margin:0}'
             '.ig-app .row{margin:0}.ig-app-come{display:inline-flex;align-items:center;gap:6px;min-height:44px;font:600 1rem var(--titoli);color:var(--marca-t)}'
             '.ig-hd h2{font:700 1.375rem/1.2 var(--titoli);letter-spacing:-.015em}'
+            '.ig-spot video{width:min(100%,320px);height:auto;aspect-ratio:9/16;border-radius:var(--r2);background:#000}'
+            '.ig-cp{margin-top:18px}'
             '@media(min-width:960px){.p-ig .hd-act{margin-left:auto}}</style>')  # senza la casella Cerca i tasti restano a destra
 pages.append(page('/ig/', 'Da Instagram', 'Gli strumenti, i fogli e le guide dei post di @serenainmente, a portata di tocco.', f'''
-<section class="wrap-t ig-page">{IG_APP}<div class="ig-hd"><img src="~/assets/brand/avatar-160.png" alt="" width="56" height="56"><div><h2>Dai post di Serena</h2><p class="small">Tutto quello che hai visto su Instagram. Gratis, senza account.</p></div></div>
+{IG_APP}<section class="wrap-t ig-page"><div class="ig-hd"><img src="~/assets/brand/avatar-160.png" alt="" width="56" height="56"><div><h2>Dai post di Serena</h2><p class="small">Tutto quello che hai visto su Instagram. Gratis, senza account.</p></div></div>
 {ig_primo}
 <section data-salvati hidden><h2 class="sec-t"></h2><ul class="rows"></ul></section>
 {f'<section><h2 class="sec-t">Dai post precedenti</h2><ul class="rows">' + ''.join(ig_li(x) for x in IGU[1:8]) + '</ul></section>' if len(IGU) > 1 else ''}
 {'<section><h2 class="sec-t">Sempre a portata di mano</h2><ul class="rows">' + ''.join(riga('~' + t[0], t[1], t[2], t[6], t[3]) for t in ig_altri) + '</ul></section>' if ig_altri else ''}
-<div class="row"><a class="btn btn-line" href="~/guide/">Tutte le guide</a><a class="btn btn-line" href="~/chi-e-serena/">Chi è Serena</a></div></section>{APP_JS}''', cls='p-ig', stile=IG_STILE, cerca=False))
+<div class="row"><a class="btn btn-line" href="~/guide/">Tutte le guide</a><a class="btn btn-line" href="~/chi-e-serena/">Chi è Serena</a></div></section>{CP_JS}''', cls='p-ig', stile=CP_STILE + IG_STILE, cerca=False))
 
 # ---------- note legali ----------
 pages.append(page('/note-legali/', 'Note legali', 'Chi cura serenainmente.it, come si possono usare i contenuti, informazioni sanitarie, link esterni e immagini.', f'''
