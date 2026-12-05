@@ -947,9 +947,9 @@ CP_FRECCIA = '<i aria-hidden="true">→</i>'
 # l'apertura della pagina dell'app e «Mettila sul telefono»: le stesse su /scopri/ e su /ig/ (5 dic 2026: chi arriva da
 # Instagram deve vedere l'app prima di toccare un pulsante). dove = etichetta del conteggio, da = provenienza (?da=ig).
 CP_LEAD = '<p class="lead">Impegni, visite da prenotare, medicine, scadenze, spesa e conti: Serena li tiene per tutta la casa, in un\'app sola. La apri e ti dice cosa c\'è adesso, e per chi.</p>'
-def cp_hero(dove, da='', secondo='', sempre=False, dentro='', lead=''):
+def cp_hero(dove, da='', secondo='', sempre=False, dentro='', lead='', titolo=''):
     return f'''<section class="wrap cp-hero">
-<div class="cp-testo"><h1>Una cosa in meno <em>da tenere a mente.</em></h1>
+<div class="cp-testo"><h1>{titolo or 'Una cosa in meno <em>da tenere a mente.</em>'}</h1>
 {lead or CP_LEAD}
 <ul class="cp-garanzie">{''.join(f'<li>{ic("check","ic-s")}{t}</li>' for t in ['Gratis', 'Senza account', 'Senza pubblicità', 'Anche senza rete'])}</ul>
 <div class="row">{b_app(dove, da=da, sempre=sempre)}{secondo}</div>{APP_SAMSUNG}{dentro}</div>
@@ -1314,21 +1314,24 @@ ig_altri = [t for t in TOOLS if t[0] not in visti and t[0] != '/scopri/']  # l'a
 # lo spot da 15 secondi dell'annuncio e «Mettila sul telefono» con i passi scritti qui, senza un altro clic. I post
 # restano sotto. Niente cartello fisso in cima dentro Instagram (CP_DENTRO_ALTO): coprirebbe le schermate; l'avviso
 # resta dentro «Mettila sul telefono» e, aprendo l'app, lo dà Serena stessa.
-IG_DENTRO = ('<p class="small" data-dentro hidden><span data-os-ios>Si apre anche qui. Per metterla sul telefono serve Safari: '
-             'Serena te lo spiega appena la apri.</span><span data-os-android hidden>Si apre in Chrome: da lì si mette sul telefono.</span></p>')
+# 5 dic 2026, sera (Umami: 53 visite a /ig/ dalla sponsorizzazione, 92% esce in pochi secondi, 4 tocchi sul pulsante):
+# il titolo riprende quello che la persona ha appena visto nel post («Tu decidi, io ricordo»), sotto il pulsante una
+# riga di fiducia al posto delle istruzioni tecniche (che restano in «Mettila sul telefono» e nell'app), e niente link
+# «Come si mette» in cima: così le schermate dell'app salgono nel primo schermo.
+IG_DENTRO = '<p class="small ig-fiducia">Non chiede email né carta: la apri e la usi.</p>'
 IG_SPOT = '' if not esiste('video', 'app', 'spot-15s.mp4') else f'''<section class="wrap cp-testo ig-spot" id="spot"><p class="eyebrow">Lo spot</p><h2>Un post-it in meno sul frigo.</h2>
 <video controls playsinline preload="none" poster="~/video/app/spot-15s.jpg" width="720" height="1280"><source src="~/video/app/spot-15s.mp4" type="video/mp4"></video>
 <p class="small">Immagini e voce dello spot sono generate al computer. Le schermate qui sopra sono dell'app vera, con la famiglia di prova: nessun dato di persone reali.</p></section>'''
 IG_APP = ('<div class="cp ig-cp">' + cp_hero('ig', da='ig', sempre=True, dentro=IG_DENTRO,
-                    lead='<p class="lead">Impegni, visite, medicine, scadenze, spesa e conti di tutta la casa, in un\'app sola.</p>',
-                    secondo=f'<a class="ig-app-come" href="#installa" data-umami-event="ig-come-si-mette">Come si mette sul telefono {ic("arrow","ic-s")}</a>')
+                    titolo='Tu decidi, <em>Serena ricorda.</em>',
+                    lead='<p class="lead">Impegni, visite, medicine, scadenze, spesa e conti di tutta la casa, in un\'app sola.</p>')
           + IG_SPOT + cp_installa('ig-installa', da='ig') + '</div>')
 IG_STILE = ('<style>.ig-app{display:flex;flex-direction:column;gap:12px;align-items:flex-start;padding:22px 20px;margin-top:22px;border-radius:var(--r2)}'
             '.ig-app h1{font-size:clamp(1.75rem,7.5vw,2.375rem);line-height:1.08}.ig-app h1 em{color:var(--marca-t)}.ig-app .eyebrow{margin:0}'
             '.ig-app .row{margin:0}.ig-app-come{display:inline-flex;align-items:center;gap:6px;min-height:44px;font:600 1rem var(--titoli);color:var(--marca-t)}'
             '.ig-hd h2{font:700 1.375rem/1.2 var(--titoli);letter-spacing:-.015em}'
             '.ig-spot video{width:min(100%,320px);height:auto;aspect-ratio:9/16;border-radius:var(--r2);background:#000}'
-            '.ig-cp{margin-top:18px}'
+            '.ig-cp{margin-top:18px}.ig-cp .cp-hero{gap:18px;padding-top:14px}.ig-cp .ig-fiducia{margin:10px 0 0}'
             '@media(min-width:960px){.p-ig .hd-act{margin-left:auto}}</style>')  # senza la casella Cerca i tasti restano a destra
 pages.append(page('/ig/', 'Da Instagram', 'Gli strumenti, i fogli e le guide dei post di @serenainmente, a portata di tocco.', f'''
 {IG_APP}<section class="wrap-t ig-page"><div class="ig-hd"><img src="~/assets/brand/avatar-160.png" alt="" width="56" height="56"><div><h2>Dai post di Serena</h2><p class="small">Tutto quello che hai visto su Instagram. Gratis, senza account.</p></div></div>
