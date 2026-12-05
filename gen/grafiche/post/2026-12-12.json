@@ -2,11 +2,11 @@
  {
   "tipo": "frase",
   "sfondo": "#FBF6F4",
-  "dim": 76,
   "frase": "a te che i regali\nli hai nascosti\nin un posto\nsicurissimo…",
   "freccia": true,
   "file": "2026-12-12-1.jpg",
-  "scorri": true
+  "scorri": true,
+  "stile": "riconoscimento"
  },
  {
   "tipo": "frase",

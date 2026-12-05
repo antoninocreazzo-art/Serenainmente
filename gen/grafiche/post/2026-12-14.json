@@ -2,11 +2,11 @@
  {
   "tipo": "frase",
   "sfondo": "#F9F5EA",
-  "dim": 76,
   "frase": "a te che la domenica\nsera metti in fila\nla settimana\ndi tutti…",
   "freccia": true,
   "file": "2026-12-14-1.jpg",
-  "scorri": true
+  "scorri": true,
+  "stile": "riconoscimento"
  },
  {
   "tipo": "frase",
