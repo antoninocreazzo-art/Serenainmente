@@ -175,7 +175,9 @@ def mini(nome):
     """miniatura quadrata da 160 px, se c'è"""
     return f'/assets/mini/{nome}.webp' if esiste('assets', 'mini', f'{nome}.webp') else None
 def riga(href, titolo, sotto, img=None, icona='arrow', attr='', li=''):
-    im = f'<img src="~{img}" alt="" width="64" height="64" loading="lazy" decoding="async">' if img else f'<span class="tic">{ic(icona)}</span>'
+    # icona=None: niente riquadro. Le schede «Da sapere» non hanno foto: il quadretto con l'icona
+    # sembrava un'immagine non caricata (5 dic 2026), e una card senza contenuto non si mostra.
+    im = f'<img src="~{img}" alt="" width="64" height="64" loading="lazy" decoding="async">' if img else (f'<span class="tic">{ic(icona)}</span>' if icona else '')
     return f'<li{li}><a class="rowl" href="{href}"{attr}>{im}<span class="t"><b>{e(titolo)}</b><small>{e(sotto)}</small></span></a></li>'
 def riga_guida(g, li=''):
     return riga(f"~/guide/{g['slug']}/", g['titolo'], f"Guida · {g['min']} min · {ARGN[g['arg']][1]}", mini(g['slug']), 'book', li=li)
@@ -206,7 +208,7 @@ def ds_parole(s):
 for s in DS:
     s['min'] = max(1, round(len(' '.join([r['t'] for r in s['righe']] + s.get('elenco', []) + ds_parole(s)).split()) / 200))
 def riga_scheda(s, li=''):
-    return riga(f"~/da-sapere/{s['slug']}/", s['titolo'], f"Scheda · {s['min']} min · {s['sotto']}", icona='info', li=li)
+    return riga(f"~/da-sapere/{s['slug']}/", s['titolo'], f"Scheda · {s['min']} min · {s['sotto']}", icona=None, li=li)
 def schede_di_guida(slug):
     return [s for s in DS if slug in s.get('guide', [])]
 exec(open(os.path.join(ROOT, 'gen', 'domande.py'), encoding='utf-8').read())  # domande: «Domande rapide» e «Il vocabolario di Serena» (gen/domande.py)
@@ -705,7 +707,7 @@ for s in DS:
 {share(sp, s['titolo'], 'Ti è utile? Mandala a chi ne ha bisogno.')}
 </div>
 <section class="related wrap-t noprint"><div class="sec-hd"><h2>Continua a leggere</h2><a class="more" href="~/da-sapere/">Tutte le schede {ic('arrow','ic-s')}</a></div>
-<ul class="rows">{''.join(riga_guida(x) for x in gc)}{''.join(riga_scheda(x) for x in altre)}</ul></section>
+<ul class="rows">{''.join(riga(f"~/guide/{x['slug']}/", x['titolo'], f"Guida · {x['min']} min · {ARGN[x['arg']][1]}", icona=None) for x in gc)}{''.join(riga_scheda(x) for x in altre)}</ul></section>
 </article>'''
     url = SITE + sp
     art = {"@type": "Article", "headline": s['titolo'], "description": s['sotto'], "mainEntityOfPage": url, "datePublished": s['aggiornata'], "dateModified": s['aggiornata'],
@@ -717,7 +719,7 @@ for s in DS:
     pages.append(page(sp, s['titolo'], s['sotto'], body, {"@context": "https://schema.org", "@graph": [art, crumbs]}, cls='p-ds'))
 if DS:
     gruppi_ds = ''.join(f'<section class="wrap-t ds-gruppo" id="{a[0]}" aria-labelledby="ds-{a[0]}"><h2 class="sec-t" id="ds-{a[0]}">{e(a[1])}</h2><ul class="rows">'
-                        + ''.join(riga(f"~/da-sapere/{s['slug']}/", s['titolo'], s['sotto'], icona='info') for s in DS if s['argomento'] == a[0]) + '</ul></section>'
+                        + ''.join(riga(f"~/da-sapere/{s['slug']}/", s['titolo'], s['sotto'], icona=None) for s in DS if s['argomento'] == a[0]) + '</ul></section>'
                         for a in ARG if any(s['argomento'] == a[0] for s in DS))
     pages.append(page('/da-sapere/', 'Da sapere', 'Schede brevi per la famiglia: si leggono in un minuto, ognuna con le sue fonti e la data dell\'ultimo controllo.', f'''
 <section class="ph-hd wrap-t"><h1>Da <em>sapere</em></h1><p class="lead">Schede brevi, da leggere in un minuto. Ognuna ha le sue fonti e la data dell'ultimo controllo.</p></section>
