@@ -1,0 +1,69 @@
+{
+ "nota": "Il buongiorno di Serena 23/12-29/12 (preparato dall'agente del buongiorno il 13/12).",
+ "storie": [
+  {
+   "data": "2026-12-23",
+   "tipo": "buongiorno",
+   "sfondo": "#F2EBE3",
+   "saluto": "Buongiorno",
+   "titolo": "Un piccolo ladro di impasto crudo in cucina, l'ultima pratica da chiudere, un regalo da ritirare entro sera. È il giorno in cui le feste si preparano davvero.",
+   "testo": "Al lavoro o ai fornelli, oggi le mani giuste sono le tue.",
+   "file": "2026-12-23-buongiorno.jpg"
+  },
+  {
+   "data": "2026-12-24",
+   "tipo": "buongiorno",
+   "sfondo": "#FBF6F4",
+   "saluto": "Buongiorno",
+   "titolo": "Il campanello che suona, una sedia recuperata in cantina, un posto in più aggiunto all'ultimo. Poi sistemi l'ultima forchetta, e la tavola è pronta.",
+   "testo": "Bella così, con la sedia spaiata.",
+   "file": "2026-12-24-buongiorno.jpg"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "buongiorno",
+   "sfondo": "#F4E9EC",
+   "saluto": "Buongiorno",
+   "titolo": "Un fiocco finito in testa a qualcuno, un messaggio di auguri che arriva da lontano, una fetta tenuta da parte per chi passa più tardi. Il Natale entra da tante porte.",
+   "testo": "Auguri, ovunque tu sia stamattina.",
+   "file": "2026-12-25-buongiorno.jpg"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "buongiorno",
+   "sfondo": "#EBD3D9",
+   "saluto": "Buongiorno",
+   "titolo": "Il lesso di ieri diventa polpette, il panettone si scalda un attimo in padella: a Santo Stefano in cucina non si inventa niente.",
+   "testo": "Gli avanzi sono un piccolo lusso.",
+   "file": "2026-12-26-buongiorno.jpg"
+  },
+  {
+   "data": "2026-12-27",
+   "tipo": "buongiorno",
+   "sfondo": "#F2EBE3",
+   "saluto": "Buongiorno",
+   "titolo": "Da mamma o papà, il tè sulla tovaglia di cerata, l'album di foto aperto e la storia di quando avevi tre anni, che a ogni racconto si arricchisce di un dettaglio.",
+   "testo": "Grazie a chi la sa raccontare così.",
+   "file": "2026-12-27-buongiorno.jpg"
+  },
+  {
+   "data": "2026-12-28",
+   "tipo": "buongiorno",
+   "sfondo": "#FBF6F4",
+   "saluto": "Buongiorno",
+   "titolo": "Le istruzioni del regalo da montare sono in sei lingue, e nessuna sembra l'italiano. Questa settimana corta è un po' così: la si prende in mano e ci si prova.",
+   "testo": "Cacciavite pronto, e via.",
+   "file": "2026-12-28-buongiorno.jpg"
+  },
+  {
+   "data": "2026-12-29",
+   "tipo": "buongiorno",
+   "sfondo": "#F4E9EC",
+   "saluto": "Buongiorno",
+   "titolo": "Tra Natale e Capodanno i giorni si mescolano: è martedì, giuro, anche se in frigo è ancora festa e l'agenda ha perso il filo.",
+   "testo": "Oggi il calendario lo tieni in pugno tu.",
+   "file": "2026-12-29-buongiorno.jpg"
+  }
+ ],
+ "reel": []
+}
