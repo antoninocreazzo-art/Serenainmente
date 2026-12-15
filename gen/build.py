@@ -1335,13 +1335,101 @@ IG_STILE = ('<style>.ig-app{display:flex;flex-direction:column;gap:12px;align-it
             '.ig-spot video{width:min(100%,320px);height:auto;aspect-ratio:9/16;border-radius:var(--r2);background:#000}'
             '.ig-cp{margin-top:18px}.ig-cp .cp-hero{gap:18px;padding-top:14px}.ig-cp .ig-fiducia{margin:10px 0 0}'
             '@media(min-width:960px){.p-ig .hd-act{margin-left:auto}}</style>')  # senza la casella Cerca i tasti restano a destra
+# 15 dic 2026: il link in bio porta qui; chi arriva dal reel del libro deve trovarlo subito (striscia sottile, sopra l'app).
+IG_LIBRO = '<a class="ig-libro vetro" href="~/il-libro/" data-umami-event="ig-libro"><img src="~/img/nascita/libro/nascita.jpg" alt="" width="96" height="59" decoding="async"><span><strong>Il libro «Nascita»</strong><span class="small">Il video, le pagine e dove si compra · 19,90 € su Amazon</span></span>' + ic('arrow','ic-s') + '</a>'
+IG_STILE += '<style>.ig-libro{display:flex;gap:12px;align-items:center;padding:10px 14px;margin:14px auto 0;max-width:720px;border-radius:var(--r2);text-decoration:none;color:inherit}.ig-libro img{width:96px;height:auto;border-radius:8px}.ig-libro>span{display:flex;flex-direction:column;flex:1}.ig-libro strong{font:700 1.0625rem var(--titoli)}</style>'
 pages.append(page('/ig/', 'Da Instagram', 'Gli strumenti, i fogli e le guide dei post di @serenainmente, a portata di tocco.', f'''
-{IG_APP}<section class="wrap-t ig-page"><div class="ig-hd"><img src="~/assets/brand/avatar-160.png" alt="" width="56" height="56"><div><h2>Dai post di Serena</h2><p class="small">Tutto quello che hai visto su Instagram. Gratis, senza account.</p></div></div>
+<div class="wrap">{IG_LIBRO}</div>{IG_APP}<section class="wrap-t ig-page"><div class="ig-hd"><img src="~/assets/brand/avatar-160.png" alt="" width="56" height="56"><div><h2>Dai post di Serena</h2><p class="small">Tutto quello che hai visto su Instagram. Gratis, senza account.</p></div></div>
 {ig_primo}
 <section data-salvati hidden><h2 class="sec-t"></h2><ul class="rows"></ul></section>
 {f'<section><h2 class="sec-t">Dai post precedenti</h2><ul class="rows">' + ''.join(ig_li(x) for x in IGU[1:8]) + '</ul></section>' if len(IGU) > 1 else ''}
 {'<section><h2 class="sec-t">Sempre a portata di mano</h2><ul class="rows">' + ''.join(riga('~' + t[0], t[1], t[2], t[6], t[3]) for t in ig_altri) + '</ul></section>' if ig_altri else ''}
 <div class="row"><a class="btn btn-line" href="~/guide/">Tutte le guide</a><a class="btn btn-line" href="~/chi-e-serena/">Chi è Serena</a></div></section>{CP_JS}''', cls='p-ig', stile=CP_STILE + IG_STILE, cerca=False))
+
+# ---------- il libro «Nascita», edizione speciale (/il-libro/) ----------
+# 15 dic 2026, richiesta del presidente: sul sito il video del libro, le pagine e la descrizione completa.
+# Testi presi dal video, dalla didascalia del reel e dal progetto A+ (claude/libro-nascita/aplus-v2-dal-video.md).
+# Le pagine mostrate sono quelle vere del PDF di stampa, compilate a penna a titolo di esempio.
+LIBRO_AMAZON = 'https://www.amazon.it/dp/B0HV5KMCW4'
+QUADERNO_AMAZON = 'https://www.amazon.it/dp/B0HSK8XNX5'
+LIBRO_PAGINE = [
+    ('nascita', 'Il giorno della tua nascita e la prima foto', 1200, 742),
+    ('mano', 'La mano, con il contorno a matita', 800, 800),
+    ('primo-mese', 'Un mese per pagina, con il posto per la foto', 800, 800),
+    ('prime-volte', 'Il primo dentino, la prima parola, i primi passi', 800, 800),
+    ('un-anno', 'Un anno: chi c\'era a festeggiare', 800, 800),
+    ('lettera', 'Una lettera per quando sarà grande', 800, 800),
+    ('pediatra', 'Le domande per il pediatra', 800, 800),
+    ('medicine', 'Le medicine date: quale, a che ora, chi l\'ha data', 800, 800),
+    ('cambio', 'Per chi dà il cambio: nonni e babysitter', 800, 800),
+    ('indice', 'Com\'è fatto il libro e l\'indice, una sezione per colore', 1200, 742),
+]
+LIBRO_STILE = ('<style>.lb2-hd{display:flex;flex-direction:column;gap:14px;padding-top:26px}'
+               '.lb2-hd h1{font-size:clamp(2rem,8vw,3rem);line-height:1.05}.lb2-hd h1 em{color:var(--marca-t)}'
+               '.lb2-dati{font:600 1rem var(--titoli)}.lb2-cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}'
+               '.lb2-video{display:flex;flex-direction:column;gap:10px;align-items:flex-start;margin-top:26px}'
+               '.lb2-video video{width:min(100%,360px);height:auto;aspect-ratio:9/16;border-radius:var(--r2);background:#000}'
+               '.lb2-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:14px 0 0;padding:0;list-style:none}'
+               '.lb2-gal li.largo{grid-column:1/-1}.lb2-gal figure{margin:0}.lb2-gal img{width:100%;height:auto;border-radius:var(--r1,12px);display:block}'
+               '.lb2-gal figcaption{font-size:.9375rem;margin-top:6px}.lb2-due{display:grid;gap:16px}'
+               '#pagine,#acquista{margin-top:30px}@media(min-width:760px){.lb2-due{grid-template-columns:1fr 1fr}}</style>')
+def libro_li(x):
+    n, cap, w, h = x
+    cl = ' class="largo"' if w > 1000 else ''
+    return (f'<li{cl}><figure><img src="~/img/nascita/libro/{n}.jpg" alt="{e(cap)}" width="{w}" height="{h}" loading="lazy" decoding="async">'
+            f'<figcaption>{e(cap)}</figcaption></figure></li>')
+LIBRO_LD = {"@context": "https://schema.org", "@type": "Book", "name": "Nascita. Il libro dei primi due anni, da scrivere e da ricordare (edizione speciale)",
+            "bookFormat": "https://schema.org/Paperback", "numberOfPages": 154, "inLanguage": "it", "url": SITE + "/il-libro/",
+            "image": SITE + "/img/nascita/libro/nascita.jpg",
+            "offers": {"@type": "Offer", "price": "19.90", "priceCurrency": "EUR", "url": LIBRO_AMAZON, "availability": "https://schema.org/InStock"}}
+pages.append(page('/il-libro/', '«Nascita», il libro dei primi due anni', 'Il libro dei primi due anni, da scrivere e da ricordare: davanti i ricordi, dietro le cose utili. Edizione speciale, 154 pagine a colori, su Amazon.', f"""
+<article class="lb2">
+<header class="wrap-t lb2-hd">
+<p class="eyebrow">Il libro di Serena · edizione speciale</p>
+<h1>«Nascita», <em>il libro dei primi due anni</em></h1>
+<p class="lead">Da scrivere e da ricordare. Un giorno vi chiederà com'erano i suoi primi giorni: la risposta potete scriverla adesso.</p>
+<p class="lb2-dati">154 pagine a colori · 21 × 21 cm · copertina flessibile · 19,90 €</p>
+<div class="lb2-cta"><a class="btn" href="{LIBRO_AMAZON}" rel="noopener" data-umami-event="libro-amazon">Lo trovi su Amazon {ic("esterno","ic-s")}</a></div>
+</header>
+<section class="wrap-t lb2-video" id="video"><h2 class="sec-t">Il libro, sfogliato</h2>
+<video controls playsinline preload="none" poster="~/video/2026-12-15-nascita-lungo-cover.jpg" width="1080" height="1920"><source src="~/video/2026-12-15-nascita-lungo.mp4" type="video/mp4"></video>
+<p class="small">Immagini e voce del video sono create con l'intelligenza artificiale. Le pagine sono quelle del libro stampato, compilate a titolo di esempio: il libro arriva vuoto, da scrivere.</p></section>
+<section class="wrap-t prose" id="com-e-fatto"><h2>Com'è fatto</h2>
+<p>Il libro ha due metà. Si scrive a penna, quando c'è un momento. Anche solo tre parole.</p>
+<div class="lb2-due">
+<section class="box box-rosa"><h3>Davanti, i ricordi</h3><ul>
+<li>la dedica, scritta da chi lo regala, e il nome sul cartellino in copertina</li>
+<li>la lettera scritta nell'attesa, prima di conoscersi</li>
+<li>il giorno della nascita, con la prima foto</li>
+<li>la mano e il piede, col contorno a matita</li>
+<li>un mese per pagina, con il posto per la foto</li>
+<li>le prime volte: il primo dentino, la prima parola, i primi passi</li>
+<li>il primo e il secondo compleanno: chi c'era, e com'è una giornata insieme</li>
+<li>le lettere per quando sarà grande</li>
+</ul></section>
+<section class="box box-salvia"><h3>Dietro, le cose utili</h3><ul>
+<li>le domande per il pediatra, e le sue risposte</li>
+<li>le visite, i vaccini e i bilanci di salute: le date si segnano qui</li>
+<li>le medicine date: quale, a che ora, chi l'ha data</li>
+<li>due pagine per chi dà il cambio: i nonni, la babysitter</li>
+<li>scadenze e pratiche, il nido, i documenti</li>
+<li>l'attesa e la nascita: i controlli, la borsa, le pratiche dei primi giorni</li>
+<li>«Da sapere», con le fonti ufficiali; e in fondo, a pagina 154, «Se succede…»: dove andare quando c'è fretta</li>
+</ul></section>
+</div>
+<p>Non serve riempirlo tutto: nessuna pagina ha una scadenza, e una pagina vuota non è una colpa. Il libro tiene a mente. Voi tenete in braccio.</p>
+<p class="small">Il libro ricorda, non decide: non dà consigli medici. Cosa fare e quando lo dicono il pediatra, il medico e l'ostetrica.</p>
+</section>
+<section class="wrap-t" id="pagine"><h2 class="sec-t">Le pagine, dentro</h2>
+<p class="small">Pagine vere del libro, scritte a penna come esempio.</p>
+<ul class="lb2-gal">{"".join(libro_li(x) for x in LIBRO_PAGINE)}</ul>
+</section>
+<section class="wrap-t prose" id="acquista"><h2>Dove si compra</h2>
+<p>Su Amazon, edizione speciale a colori: 154 pagine, 21 × 21 cm, 19,90 €.</p>
+<div class="lb2-cta"><a class="btn" href="{LIBRO_AMAZON}" rel="noopener" data-umami-event="libro-amazon">Vai su Amazon {ic("esterno","ic-s")}</a></div>
+<p class="small">C'è anche il quaderno in bianco e nero, formato A5, 140 pagine, a 9,90 €: <a href="{QUADERNO_AMAZON}" rel="noopener" data-umami-event="quaderno-amazon">lo trovi qui</a>. Le fonti aggiornate dei numeri citati nei libri sono nella <a href="~/libri/nascita/">pagina delle fonti</a>.</p>
+</section>
+</article>""", ld=LIBRO_LD, cls='p-libro2', stile=LIBRO_STILE))
 
 # ---------- note legali ----------
 pages.append(page('/note-legali/', 'Note legali', 'Chi cura serenainmente.it, come si possono usare i contenuti, informazioni sanitarie, link esterni e immagini.', f'''
