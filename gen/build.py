@@ -542,7 +542,7 @@ FATTA_AREA = "Scritta con il supporto dell'intelligenza artificiale a partire da
 FATTA_AREA_SENZA = "Scritta con il supporto dell'intelligenza artificiale; controllata prima di uscire da un revisore indipendente che usa anch'esso l'intelligenza artificiale."
 # le guide vicine al libro «Nascita»: una riga sola dopo le fonti, mai tra i passi
 GUIDE_LIBRO = {'neonato-documenti-primi-giorni', 'primi-giorni-a-casa-con-il-neonato', 'aiuti-per-la-nascita-2026', 'scegliere-dove-partorire'}
-LIBRO_RIGA = f'<p class="libro-riga noprint">{ic("book","ic-s")}<span>Per ricordare questi mesi c\'è <a href="~/il-libro/" data-umami-event="guida-libro"><em>Nascita</em></a>, il libro dei primi due anni da scrivere a mano.</span></p>'
+LIBRO_RIGA = '<a class="libro-riga vetro noprint" href="~/il-libro/" data-umami-event="guida-libro"><img src="~/assets/mini/il-libro.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span>Per ricordare questi mesi c\'è <em>Nascita</em>, il libro dei primi due anni da scrivere a mano.</span>' + ic('arrow', 'ic-s') + '</a>'
 for g in GUIDE:
     a = ARGN[g['arg']]
     if g.get('checklist'): checklist_xlsx(g)
@@ -1586,7 +1586,7 @@ ATTESA = ("<script>(function(){var d=document.documentElement,f=document.fonts;i
 # il libro e l'app: due tessere sotto l'apertura e una sezione a metà pagina (16/12/2026). Si compra solo da /il-libro/: qui niente prezzo né Amazon.
 LA_FASCIA = (f'<section class="wrap la-fascia" aria-label="Il libro e l\'app di Serena"><ul class="la-due">'
              f'<li><a class="la-t vetro" href="~/il-libro/" data-umami-event="home-libro-alto"><img src="~/assets/mini/il-libro.webp" alt="" width="64" height="64" decoding="async"><span><b>Il libro <em>Nascita</em></b><small>I primi due anni, da scrivere a mano</small><small class="la-p">19,90&nbsp;€ su Amazon</small></span>{ic("arrow","ic-s la-go")}</a></li>'
-             f'<li><a class="la-t vetro" href="~/scopri/" data-umami-event="home-app-alto"><img src="~/assets/mini/app.webp" alt="" width="64" height="64" decoding="async"><span><b>L\'app di Serena</b><small>Gratis, senza account</small></span>{ic("arrow","ic-s la-go")}</a></li></ul></section>')
+             f'<li><a class="la-t vetro" href="~/scopri/" data-umami-event="home-app-alto"><img src="~/assets/mini/app-tel.webp" alt="" width="64" height="64" decoding="async"><span><b>L\'app di Serena</b><small>Gratis, senza account</small></span>{ic("arrow","ic-s la-go")}</a></li></ul></section>')
 LA_SEZIONE = f'''<section class="wrap la-sez" id="libro-app" aria-labelledby="la-sez-t"><h2 class="sec-t" id="la-sez-t">Il libro e l'app <em>di Serena</em></h2>
 <ul class="la-schede">
 <li class="vetro"><div class="la-libro"><img src="~/img/nascita/libro/nascita.jpg" alt="Il libro «Nascita» aperto sulla pagina del giorno della nascita, compilata a penna" width="1200" height="742" loading="lazy" decoding="async"><img class="la-cop" src="~/img/nascita/libro/copertina.jpg" alt="La copertina del libro «Nascita», edizione speciale" width="600" height="600" loading="lazy" decoding="async"></div><div><h3>Il libro <em>Nascita</em></h3><p>Il libro dei primi due anni. Si scrive a penna, quando c'è un momento: davanti i ricordi, dietro le cose utili. 154 pagine a colori, 21 × 21 cm. 19,90&nbsp;€ su Amazon.</p><a class="btn" href="~/il-libro/" data-umami-event="home-libro">Guarda il libro {ic('arrow','ic-s')}</a></div></li>
@@ -1762,7 +1762,7 @@ IDX.append(voce('/scopri/', 'L\'app di Serena', 'Visite, scadenze, medicine, doc
                 'app serena applicazione gestionale di famiglia organizzare settimana scadenze calendario agenda promemoria medicine scaricare installare download', 'visite documenti impegni telefono', az='Scopri l\'app', i=mini('app'), ar='organizzazione'))
 IDX.append(voce('/il-libro/', '«Nascita», il libro dei primi due anni', 'Da scrivere a mano: davanti i ricordi, dietro le cose utili. 154 pagine a colori, 19,90 € su Amazon.', 'Il libro di Serena',
                 'libro libri il libro nascita diario album quaderno ricordi regalo regalare primi due anni amazon comprare acquistare', 'neonato bambino nato mesi foto lettera scrivere penna edizione speciale', az='Guarda il libro', i=mini('il-libro'), c='bambino', fa=['0-1', '1-3'], ar='attesa',
-                ri='nascit', rh='C\'è anche il libro'))  # ri: parole (inizio) che lo fanno comparire sotto la risposta, in un riquadro a parte (assets/sito.js, mostra)
+                ri='nascit', rh='C\'è anche il libro', rp='19,90 € su Amazon'))  # ri: parole (inizio) che lo fanno comparire sotto la risposta, in un riquadro a parte (assets/sito.js, mostra)
 if INSTALLA_APERTA:
     IDX.append(voce(INSTALLA, 'Installa Serena', 'Come mettere l\'app di Serena sulla schermata Home: iPhone e iPad con Safari, Android con Chrome.', 'App gratuita',
                     'installare installa app serena schermata home iphone ipad android chrome safari icona telefono', 'scaricare aggiungere samsung instagram facebook', az='Leggi i passi', i=mini('app'), ar='organizzazione'))
