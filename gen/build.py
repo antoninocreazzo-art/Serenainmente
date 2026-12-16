@@ -222,7 +222,7 @@ def logo_svg(uid, cls='logo-mark', lato=44):
     return t.replace('width="1080" height="1080"', f'width="{lato}" height="{lato}" class="{cls}" aria-hidden="true" focusable="false"', 1)
 LOGO = logo_svg('h') + '<span>serenainmente</span>'
 LOGO_PIEDE = logo_svg('f') + '<span>serenainmente</span>'
-NAV = [('/guide/', 'Guide'), ('/da-sapere/', 'Da sapere'), ('/risorse/', 'Strumenti'), ('/chi-e-serena/', 'Chi è Serena'), ('/metodo/', 'Il metodo'), ('/fonti/', 'Le fonti')]
+NAV = [('/guide/', 'Guide'), ('/da-sapere/', 'Da sapere'), ('/risorse/', 'Strumenti'), ('/#libro-app', 'Libro e app'), ('/chi-e-serena/', 'Chi è Serena'), ('/metodo/', 'Il metodo'), ('/fonti/', 'Le fonti')]
 ZONE = {'/risorse/': ('/risorse/', '/scopri/', '/gestionale/', '/stampabili/', '/strumenti/'), '/chi-e-serena/': ('/chi-e-serena/', '/metodo/', '/fonti/', '/privacy/', '/note-legali/', '/frasi/')}
 def qui(path, h):
     return path == h if h == '/' else any(path.startswith(z) for z in ZONE.get(h, (h,)))
@@ -309,7 +309,8 @@ def page(path, title, desc, body, ld=None, cls='', seo=None, og=None, pre='', ca
 <div class="ft-in">
 <div class="ft-brand"><a class="brand" href="~/">{LOGO_PIEDE}</a><p>Guide brevi con le loro fonti, strumenti gratuiti e parole in cui ritrovarsi, per chi si prende cura della famiglia.</p>
 <a class="ft-ig" href="{IG}" rel="noopener" data-umami-event="instagram">{ic('insta')} Segui @serenainmente</a></div>
-<nav aria-label="Esplora"><h2>Esplora</h2><ul><li><a href="~/guide/">Guide</a></li><li><a href="~/da-sapere/">Da sapere</a></li><li><a href="~/domande/">Domande rapide</a></li><li><a href="~/vocabolario/">Il vocabolario di Serena</a></li><li><a href="~/risorse/">Strumenti gratuiti</a></li><li><a href="~/scopri/">L'app di Serena</a></li>{FRASI_LI}</ul></nav>
+<nav aria-label="Esplora"><h2>Esplora</h2><ul><li><a href="~/guide/">Guide</a></li><li><a href="~/da-sapere/">Da sapere</a></li><li><a href="~/domande/">Domande rapide</a></li><li><a href="~/vocabolario/">Il vocabolario di Serena</a></li><li><a href="~/risorse/">Strumenti gratuiti</a></li>{FRASI_LI}</ul></nav>
+<nav aria-label="Il libro e l'app"><h2>Il libro e l'app</h2><ul><li><a href="~/il-libro/" data-umami-event="piede-libro"><span>Il libro <em>Nascita</em></span></a></li><li><a href="~/scopri/" data-umami-event="piede-app">L'app di Serena</a></li></ul></nav>
 <nav aria-label="Serena"><h2>Serena</h2><ul><li><a href="~/chi-e-serena/">Chi è Serena</a></li><li><a href="~/metodo/">Il metodo</a></li><li><a href="~/fonti/">Le fonti</a></li><li><a href="~/correzioni/">Correzioni</a></li><li><a href="~/salvati/">I tuoi salvati</a></li><li><a href="~/privacy/">Privacy</a></li><li><a href="~/note-legali/">Note legali</a></li><li><a href="mailto:{MAIL}?subject=Segnalazione">Scrivi o segnala un errore</a></li></ul></nav>
 </div>
 <div class="ft-low"><p>Serena è ideata e curata da una persona, con il supporto dell'intelligenza artificiale per testi, immagini e verifica delle fonti. Informazioni generali: non sostituiscono il parere del pediatra o del medico.</p>
@@ -466,7 +467,7 @@ def tools_fila():
     def c(h, t, d, i, k, per, im, et):
         top = f'<img class="thumb" src="~/assets/stampabili/{k}-sm.webp" alt="" width="560" height="350" loading="lazy" decoding="async">' if esiste('assets', 'stampabili', f'{k}-sm.webp') else (anteprima(k) or f'<span class="tic">{ic(i)}</span>')
         return f'<li><a class="tcard vetro" href="~{h}" data-umami-event="home-strumento" data-umami-event-tool="{k}">{top}<b>{e(t)}</b><small>{e(d)}</small><span class="chip">{et}</span></a></li>'
-    return '<ul class="fila">' + ''.join(c(*x) for x in TOOLS) + '</ul>'
+    return '<ul class="fila">' + ''.join(c(*x) for x in TOOLS if x[0] != '/scopri/') + '</ul>'  # in home l'app ha la sua sezione «Il libro e l'app di Serena»
 
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
@@ -539,6 +540,9 @@ def azioni_lista(g, cktext):
 FATTA_LETTA = "Scritta con il supporto dell'intelligenza artificiale; letta e approvata da una persona prima di uscire."
 FATTA_AREA = "Scritta con il supporto dell'intelligenza artificiale a partire dalle fonti ufficiali indicate; controllata fonte per fonte, prima di uscire, da un revisore indipendente che usa anch'esso l'intelligenza artificiale."
 FATTA_AREA_SENZA = "Scritta con il supporto dell'intelligenza artificiale; controllata prima di uscire da un revisore indipendente che usa anch'esso l'intelligenza artificiale."
+# le guide vicine al libro «Nascita»: una riga sola dopo le fonti, mai tra i passi
+GUIDE_LIBRO = {'neonato-documenti-primi-giorni', 'primi-giorni-a-casa-con-il-neonato', 'aiuti-per-la-nascita-2026', 'scegliere-dove-partorire'}
+LIBRO_RIGA = f'<p class="libro-riga noprint">{ic("book","ic-s")}<span>Per ricordare questi mesi c\'è <a href="~/il-libro/" data-umami-event="guida-libro"><em>Nascita</em></a>, il libro dei primi due anni da scrivere a mano.</span></p>'
 for g in GUIDE:
     a = ARGN[g['arg']]
     if g.get('checklist'): checklist_xlsx(g)
@@ -587,6 +591,7 @@ for g in GUIDE:
 {lista}
 {strumento_box(g.get('strumento')) if g.get('strumento') == 'gestionale' else ''}
 {f'<section id="fonti"><h2>Le fonti</h2><p class="small">Ogni dato di questa pagina viene da qui.</p><ul class="sources">{fonti}</ul></section>' if fonti else ''}
+{LIBRO_RIGA if g['slug'] in GUIDE_LIBRO else ''}
 <details class="piega fatta" id="come-e-fatta"><summary>Come è stata fatta questa guida</summary>
 <ul class="plain"><li>{f'{nf} {"fonte" if nf == 1 else "fonti"}, aperte e lette prima di scrivere' if nf else 'Consigli organizzativi: non cita dati sanitari'}.</li>{f'<li>Fonti controllate il {data_it(g["agg"])}. Prossimo controllo entro {prossimo}.</li>' if nf else ''}<li>{(FATTA_AREA if nf else FATTA_AREA_SENZA) if g.get('area') else FATTA_LETTA}</li></ul>
 <p class="small"><b>Cosa è cambiato.</b> {' '.join(f"{data_it(d)}: {e(t)}" for d, t in storia(g))}</p>
@@ -1578,6 +1583,15 @@ DS_HOME = dq_home(DS_HOME)  # domande
 # il titolo aspetta il suo carattere (al massimo 1,2 s): così le righe non saltano quando Fraunces arriva (CLS). Senza script si vede subito.
 ATTESA = ("<script>(function(){var d=document.documentElement,f=document.fonts;if(!f||!f.load)return;d.classList.add('attesa');"
           "function ok(){d.classList.remove('attesa')}setTimeout(ok,1200);Promise.all([f.load('400 1em Fraunces'),f.load('italic 400 1em Fraunces')]).then(ok,ok)})()</script>")
+# il libro e l'app: due tessere sotto l'apertura e una sezione a metà pagina (16/12/2026). Si compra solo da /il-libro/: qui niente prezzo né Amazon.
+LA_FASCIA = (f'<section class="wrap la-fascia" aria-label="Il libro e l\'app di Serena"><ul class="la-due">'
+             f'<li><a class="la-t vetro" href="~/il-libro/" data-umami-event="home-libro-alto"><img src="~/assets/mini/il-libro.webp" alt="" width="52" height="52" decoding="async"><span><b>Il libro <em>Nascita</em></b><small>I primi due anni, da scrivere a mano</small></span></a></li>'
+             f'<li><a class="la-t vetro" href="~/scopri/" data-umami-event="home-app-alto"><img src="~/assets/mini/app.webp" alt="" width="52" height="52" decoding="async"><span><b>L\'app di Serena</b><small>Gratis, senza account</small></span></a></li></ul></section>')
+LA_SEZIONE = f'''<section class="wrap la-sez" id="libro-app" aria-labelledby="la-sez-t"><h2 class="sec-t" id="la-sez-t">Il libro e l'app <em>di Serena</em></h2>
+<ul class="la-schede">
+<li class="vetro"><img src="~/img/nascita/libro/nascita.jpg" alt="Il libro «Nascita» aperto sulla pagina del giorno della nascita, compilata a penna" width="1200" height="742" loading="lazy" decoding="async"><div><h3>Il libro <em>Nascita</em></h3><p>Il libro dei primi due anni. Si scrive a penna, quando c'è un momento: davanti i ricordi, dietro le cose utili. 154 pagine a colori, 21 × 21 cm.</p><a class="btn" href="~/il-libro/" data-umami-event="home-libro">Guarda il libro {ic('arrow','ic-s')}</a></div></li>
+<li class="vetro"><div class="la-app"><img src="~/assets/app/home-sm.webp" alt="La schermata iniziale dell'app di Serena" width="390" height="844" loading="lazy" decoding="async"></div><div><h3>L'app di Serena</h3><p>Impegni, visite, medicine, scadenze e spesa di tutta la casa. Gratuita, senza account: quello che scrivi resta sul telefono.</p><a class="btn" href="~/scopri/" data-umami-event="home-app">Scopri l'app {ic('arrow','ic-s')}</a></div></li>
+</ul></section>'''
 pages.append(page('/', 'Serena', 'Parole e idee per chi si prende cura della famiglia: guide pratiche, dati con le loro fonti, strumenti gratuiti.', f'''
 {ATTESA}
 <section class="hero">
@@ -1587,6 +1601,7 @@ pages.append(page('/', 'Serena', 'Parole e idee per chi si prende cura della fam
 <p class="lead">{''.join(f'<span data-per="{k}">{e(v)}</span>' for k, v in INVITO.items())}</p>
 <a class="giro" href="#viaggio">{ic('chev','ic-s giu')}Quello che trovi qui, in quattro tappe</a></div>
 </section>
+{LA_FASCIA}
 <section class="wrap blocco-s" data-salvati hidden><h2 class="sec-t"></h2><ul class="rows"></ul><a class="more" href="~/salvati/">I tuoi salvati {ic('arrow','ic-s')}</a></section>
 <section class="wrap subito"><h2 class="sec-t">{''.join(f'<span data-per="{k}">{v}</span>' for k, v in DOMANDA.items())}</h2>
 <div class="per-voi" data-per-voi hidden></div>
@@ -1595,6 +1610,7 @@ pages.append(page('/', 'Serena', 'Parole e idee per chi si prende cura della fam
 </section>
 <section class="wrap"><h2 class="sec-t">Per <em>argomento</em></h2><ul class="argomenti">{argf}</ul></section>
 {DS_HOME}
+{LA_SEZIONE}
 {viaggio()}
 <section class="wrap blocco-s">
 <div class="per-te" hidden><h2>Di chi ti prendi cura?</h2><p class="lead-s">Scegli anche più di una persona: Serena mette in cima quello che vi serve, qui e nella ricerca.</p>
@@ -1743,7 +1759,9 @@ IDX.append(voce('/strumenti/preparo-la-visita/', 'Preparo la visita', 'Scrivi a 
 IDX.append(voce('/strumenti/medicine-di-casa/', 'Medicine di casa', 'La lista delle medicine di una persona: la stampi grande, la mandi a un familiare o al medico, e il calendario ti ricorda gli orari.', 'Strumento gratuito',
                 'medicine di casa lista medicine farmaci pastiglie pillole compresse terapia promemoria orari ricordare', 'anziano anziana nonna nonno mamma papà badante stampare grande', az='Apri lo strumento', c='anziano', fa=[], ar='organizzazione'))
 IDX.append(voce('/scopri/', 'L\'app di Serena', 'Visite, scadenze, medicine, documenti e la settimana di casa, sul telefono. Gratis, senza account.', 'App gratuita',
-                'app serena applicazione gestionale di famiglia organizzare settimana scadenze calendario agenda promemoria medicine', 'visite documenti impegni telefono installare scaricare', az='Scopri l\'app', i=mini('app'), ar='organizzazione'))
+                'app serena applicazione gestionale di famiglia organizzare settimana scadenze calendario agenda promemoria medicine scaricare installare download', 'visite documenti impegni telefono', az='Scopri l\'app', i=mini('app'), ar='organizzazione'))
+IDX.append(voce('/il-libro/', '«Nascita», il libro dei primi due anni', 'Da scrivere a mano: davanti i ricordi, dietro le cose utili. 154 pagine a colori, 19,90 € su Amazon.', 'Il libro di Serena',
+                'libro libri il libro nascita diario album quaderno ricordi regalo regalare primi due anni amazon comprare acquistare', 'neonato bambino nato mesi foto lettera scrivere penna edizione speciale', az='Guarda il libro', i=mini('il-libro'), c='bambino', fa=['0-1', '1-3'], ar='attesa'))
 if INSTALLA_APERTA:
     IDX.append(voce(INSTALLA, 'Installa Serena', 'Come mettere l\'app di Serena sulla schermata Home: iPhone e iPad con Safari, Android con Chrome.', 'App gratuita',
                     'installare installa app serena schermata home iphone ipad android chrome safari icona telefono', 'scaricare aggiungere samsung instagram facebook', az='Leggi i passi', i=mini('app'), ar='organizzazione'))
