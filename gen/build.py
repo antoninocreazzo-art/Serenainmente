@@ -581,6 +581,7 @@ for g in GUIDE:
 <dl class="facts"><div><dt>Tempo</dt><dd>{e(g['tempo'])}</dd></div><div><dt>Cosa serve</dt><dd>{e(g['serve'])}</dd></div></dl></section>
 <div class="sotto-breve"><p class="meta"><span>{ic('clock','ic-s')} {g['min']} min di lettura</span><span>Aggiornata il {data_it(g['agg'])}</span>{fonti_meta}</p>
 <div class="azioni noprint">{salva(gp, g['titolo'])}</div></div>
+{LIBRO_RIGA if g['slug'] in GUIDE_LIBRO else ''}
 <div class="lato noprint">{foto(g['slug'], '', 'art-img', sizes='(min-width:960px) 300px, 100vw')}<nav class="indice-p" aria-label="In questa pagina"><h2>In questa pagina</h2><ul>{indice}</ul></nav></div>
 {'' if per_eta(g.get('tabella')) else tabella(g.get('tabella'))}
 {calcolo(g)}
@@ -591,7 +592,6 @@ for g in GUIDE:
 {lista}
 {strumento_box(g.get('strumento')) if g.get('strumento') == 'gestionale' else ''}
 {f'<section id="fonti"><h2>Le fonti</h2><p class="small">Ogni dato di questa pagina viene da qui.</p><ul class="sources">{fonti}</ul></section>' if fonti else ''}
-{LIBRO_RIGA if g['slug'] in GUIDE_LIBRO else ''}
 <details class="piega fatta" id="come-e-fatta"><summary>Come è stata fatta questa guida</summary>
 <ul class="plain"><li>{f'{nf} {"fonte" if nf == 1 else "fonti"}, aperte e lette prima di scrivere' if nf else 'Consigli organizzativi: non cita dati sanitari'}.</li>{f'<li>Fonti controllate il {data_it(g["agg"])}. Prossimo controllo entro {prossimo}.</li>' if nf else ''}<li>{(FATTA_AREA if nf else FATTA_AREA_SENZA) if g.get('area') else FATTA_LETTA}</li></ul>
 <p class="small"><b>Cosa è cambiato.</b> {' '.join(f"{data_it(d)}: {e(t)}" for d, t in storia(g))}</p>
@@ -1369,7 +1369,9 @@ LIBRO_PAGINE = [
     ('cambio', 'Per chi dà il cambio: nonni e babysitter', 800, 800),
     ('indice', 'Com\'è fatto il libro e l\'indice, una sezione per colore', 1200, 742),
 ]
-LIBRO_STILE = ('<style>.lb2-hd{display:flex;flex-direction:column;gap:14px;padding-top:26px}'
+LIBRO_STILE = ('<style>.lb2-hd{display:grid;gap:20px;padding-top:26px}.lb2-hd-t{display:flex;flex-direction:column;gap:14px}'
+               '.lb2-cop{width:min(64vw,250px);height:auto;aspect-ratio:1;border-radius:4px;box-shadow:0 10px 26px rgba(50,25,30,.28)}'
+               '@media(min-width:760px){.lb2-hd{grid-template-columns:300px minmax(0,1fr);gap:40px;align-items:center}.lb2-cop{width:100%}}'
                '.lb2-hd h1{font-size:clamp(2rem,8vw,3rem);line-height:1.05}.lb2-hd h1 em{color:var(--marca-t)}'
                '.lb2-dati{font:600 1rem var(--titoli)}.lb2-cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}'
                '.lb2-video{display:flex;flex-direction:column;gap:10px;align-items:flex-start;margin-top:26px}'
@@ -1385,16 +1387,19 @@ def libro_li(x):
             f'<figcaption>{e(cap)}</figcaption></figure></li>')
 LIBRO_LD = {"@context": "https://schema.org", "@type": "Book", "name": "Nascita. Il libro dei primi due anni, da scrivere e da ricordare (edizione speciale)",
             "bookFormat": "https://schema.org/Paperback", "numberOfPages": 154, "inLanguage": "it", "url": SITE + "/il-libro/",
-            "image": SITE + "/img/nascita/libro/nascita.jpg",
+            "image": [SITE + "/img/nascita/libro/copertina.jpg", SITE + "/img/nascita/libro/nascita.jpg"],
             "offers": {"@type": "Offer", "price": "19.90", "priceCurrency": "EUR", "url": LIBRO_AMAZON, "availability": "https://schema.org/InStock"}}
 pages.append(page('/il-libro/', '«Nascita», il libro dei primi due anni', 'Il libro dei primi due anni, da scrivere e da ricordare: davanti i ricordi, dietro le cose utili. Edizione speciale, 154 pagine a colori, su Amazon.', f"""
 <article class="lb2">
 <header class="wrap-t lb2-hd">
+<img class="lb2-cop" src="~/img/nascita/libro/copertina.jpg" alt="La copertina del libro «Nascita», edizione speciale" width="600" height="600" decoding="async" fetchpriority="high">
+<div class="lb2-hd-t">
 <p class="eyebrow">Il libro di Serena · edizione speciale</p>
 <h1>«Nascita», <em>il libro dei primi due anni</em></h1>
 <p class="lead">Da scrivere e da ricordare. Un giorno vi chiederà com'erano i suoi primi giorni: la risposta potete scriverla adesso.</p>
 <p class="lb2-dati">154 pagine a colori · 21 × 21 cm · copertina flessibile · 19,90 €</p>
 <div class="lb2-cta"><a class="btn" href="{LIBRO_AMAZON}" rel="noopener" data-umami-event="libro-amazon">Lo trovi su Amazon {ic("esterno","ic-s")}</a></div>
+</div>
 </header>
 <section class="wrap-t lb2-video" id="video"><h2 class="sec-t">Il libro, sfogliato</h2>
 <video controls playsinline preload="none" poster="~/video/2026-12-15-nascita-lungo-cover.jpg" width="1080" height="1920"><source src="~/video/2026-12-15-nascita-lungo.mp4" type="video/mp4"></video>
@@ -1434,7 +1439,7 @@ pages.append(page('/il-libro/', '«Nascita», il libro dei primi due anni', 'Il 
 <div class="lb2-cta"><a class="btn" href="{LIBRO_AMAZON}" rel="noopener" data-umami-event="libro-amazon">Vai su Amazon {ic("esterno","ic-s")}</a></div>
 <p class="small">C'è anche il quaderno in bianco e nero, formato A5, 140 pagine, a 9,90 €: <a href="{QUADERNO_AMAZON}" rel="noopener" data-umami-event="quaderno-amazon">lo trovi qui</a>. Le fonti aggiornate dei numeri citati nei libri sono nella <a href="~/libri/nascita/">pagina delle fonti</a>.</p>
 </section>
-</article>""", ld=LIBRO_LD, cls='p-libro2', stile=LIBRO_STILE))
+</article>""", ld=LIBRO_LD, cls='p-libro2', stile=LIBRO_STILE, og='assets/og/il-libro.jpg'))
 
 # ---------- note legali ----------
 pages.append(page('/note-legali/', 'Note legali', 'Chi cura serenainmente.it, come si possono usare i contenuti, informazioni sanitarie, link esterni e immagini.', f'''
@@ -1586,7 +1591,7 @@ ATTESA = ("<script>(function(){var d=document.documentElement,f=document.fonts;i
 # il libro e l'app: due tessere sotto l'apertura e una sezione a metà pagina (16/12/2026). Si compra solo da /il-libro/: qui niente prezzo né Amazon.
 LA_FASCIA = (f'<section class="wrap la-fascia" aria-label="Il libro e l\'app di Serena"><ul class="la-due">'
              f'<li><a class="la-t vetro" href="~/il-libro/" data-umami-event="home-libro-alto"><img src="~/assets/mini/il-libro.webp" alt="" width="64" height="64" decoding="async"><span><b>Il libro <em>Nascita</em></b><small>I primi due anni, da scrivere a mano</small><small class="la-p">19,90&nbsp;€ su Amazon</small></span>{ic("arrow","ic-s la-go")}</a></li>'
-             f'<li><a class="la-t vetro" href="~/scopri/" data-umami-event="home-app-alto"><img src="~/assets/mini/app-tel.webp" alt="" width="64" height="64" decoding="async"><span><b>L\'app di Serena</b><small>Gratis, senza account</small></span>{ic("arrow","ic-s la-go")}</a></li></ul></section>')
+             f'<li><a class="la-t vetro" href="~/scopri/" data-umami-event="home-app-alto"><img src="~/assets/mini/app-tel.webp" alt="" width="64" height="64" decoding="async"><span><b>L\'app di Serena</b><small>Impegni, visite, medicine, spesa</small><small class="la-p">Gratis, senza account</small></span>{ic("arrow","ic-s la-go")}</a></li></ul></section>')
 LA_SEZIONE = f'''<section class="wrap la-sez" id="libro-app" aria-labelledby="la-sez-t"><h2 class="sec-t" id="la-sez-t">Il libro e l'app <em>di Serena</em></h2>
 <ul class="la-schede">
 <li class="vetro"><div class="la-libro"><img src="~/img/nascita/libro/nascita.jpg" alt="Il libro «Nascita» aperto sulla pagina del giorno della nascita, compilata a penna" width="1200" height="742" loading="lazy" decoding="async"><img class="la-cop" src="~/img/nascita/libro/copertina.jpg" alt="La copertina del libro «Nascita», edizione speciale" width="600" height="600" loading="lazy" decoding="async"></div><div><h3>Il libro <em>Nascita</em></h3><p>Il libro dei primi due anni. Si scrive a penna, quando c'è un momento: davanti i ricordi, dietro le cose utili. 154 pagine a colori, 21 × 21 cm. 19,90&nbsp;€ su Amazon.</p><a class="btn" href="~/il-libro/" data-umami-event="home-libro">Guarda il libro {ic('arrow','ic-s')}</a></div></li>
