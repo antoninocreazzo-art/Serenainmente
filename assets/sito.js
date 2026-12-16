@@ -313,6 +313,9 @@ function mostra(){var t=Q.value.trim();if(!IDX){return}
    (x.dq?domande(E):'')+'<a class="btn'+(x.dq?' btn-line':'')+'" href="'+esc(href(x.u)+(ps&&ps.i>0?'#passo-'+(ps.i+1):''))+'" data-umami-event="cerca-apri">'+esc(x.az||'Apri')+(x.m?' · '+x.m+' min':'')+'</a></article>';
   var altri=E.esiti.slice(1).filter(function(o){return (o.x.k==='Scheda'&&x.k!=='Scheda')||o.x.k==='Domanda'||x.k==='Domanda'||vicina(o.x,x,E)}); /* le domande e quello che sta sotto una domanda sono già scelti in cerca() */ /* le schede sotto una guida sono già scelte in cerca() */
   if(altri.length)h+='<h2>Può servirti anche</h2><ul class="rows">'+altri.map(function(o){return riga(o.x)}).join('')+'</ul>';
+  /* riquadro a parte (il libro con «nascita»): solo sotto una risposta sicura, mai con sintomi o urgenze; cerca() non cambia */
+  var nt=' '+norm(t)+' ',rim=IDX.filter(function(z){return z.ri&&!E.esiti.some(function(o){return o.x===z})&&z.ri.split(' ').some(function(w){return nt.indexOf(' '+w)>-1})});
+  rim.forEach(function(z){h+='<h2>'+esc(z.rh||'Può servirti anche')+'</h2><ul class="rows">'+riga(z)+'</ul>'});
  }else{
   if(E.fondo){h='<div class="avviso sicuro fondo"><p><b>Serena non ha ancora una guida su questo.</b></p><p><b>Se è urgente, chiama il 112.</b></p><a class="btn" href="tel:112" data-umami-event="cerca-manca-112">Chiama il 112</a><ul><li>Se non è urgente, chiedi al pediatra o al medico di famiglia.</li><li>Di notte e nei giorni festivi c\'è la guardia medica.</li></ul><p class="small">Se vuoi, scrivi a privacy@serenainmente.it cosa cercavi: le prossime guide nascono così.</p></div>';OUT.innerHTML=h;return}
   h='<p class="avviso">Serena non ha ancora una guida su questo. Se vuoi, scrivilo a privacy@serenainmente.it: le prossime guide nascono così. <b>Se è urgente, chiama il 112.</b></p>';
