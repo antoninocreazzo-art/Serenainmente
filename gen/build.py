@@ -1376,6 +1376,8 @@ LIBRO_STILE = ('<style>.lb2-hd{display:grid;gap:20px;padding-top:26px}.lb2-hd-t{
                '.lb2-dati{font:600 1rem var(--titoli)}.lb2-cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}'
                '.lb2-video{display:flex;flex-direction:column;gap:10px;align-items:flex-start;margin-top:26px}'
                '.lb2-video video{width:min(100%,360px);height:auto;aspect-ratio:9/16;border-radius:var(--r2);background:#000}'
+               '.lb2-video .lb2-v-pc{display:none;width:100%;max-width:960px;aspect-ratio:16/9}'
+               '@media(min-width:760px){.lb2-video .lb2-v-tel{display:none}.lb2-video .lb2-v-pc{display:block}}'  # sul computer il video orizzontale, sul telefono il verticale
                '.lb2-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:14px 0 0;padding:0;list-style:none}'
                '.lb2-gal li.largo{grid-column:1/-1}.lb2-gal figure{margin:0}.lb2-gal img{width:100%;height:auto;border-radius:var(--r1,12px);display:block}'
                '.lb2-gal figcaption{font-size:.9375rem;margin-top:6px}.lb2-due{display:grid;gap:16px}'
@@ -1402,7 +1404,8 @@ pages.append(page('/il-libro/', '«Nascita», il libro dei primi due anni', 'Il 
 </div>
 </header>
 <section class="wrap-t lb2-video" id="video"><h2 class="sec-t">Il libro, sfogliato</h2>
-<video controls playsinline preload="none" poster="~/video/2026-12-15-nascita-lungo-cover.jpg" width="1080" height="1920"><source src="~/video/2026-12-15-nascita-lungo.mp4" type="video/mp4"></video>
+<video class="lb2-v-tel" controls playsinline preload="none" poster="~/video/2026-12-15-nascita-lungo-cover.jpg" width="1080" height="1920"><source src="~/video/2026-12-15-nascita-lungo.mp4" type="video/mp4"></video>
+<video class="lb2-v-pc" controls playsinline preload="none" poster="~/video/2026-12-17-nascita-lungo-16x9-cover.jpg" width="1920" height="1080"><source src="~/video/2026-12-17-nascita-lungo-16x9.mp4" type="video/mp4"></video>
 <p class="small">Immagini e voce del video sono create con l'intelligenza artificiale. Le pagine sono quelle del libro stampato, compilate a titolo di esempio: il libro arriva vuoto, da scrivere.</p></section>
 <section class="wrap-t prose" id="com-e-fatto"><h2>Com'è fatto</h2>
 <p>Il libro ha due metà. Si scrive a penna, quando c'è un momento. Anche solo tre parole.</p>
