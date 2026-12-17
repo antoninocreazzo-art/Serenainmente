@@ -1357,6 +1357,8 @@ pages.append(page('/ig/', 'Da Instagram', 'Gli strumenti, i fogli e le guide dei
 # Le pagine mostrate sono quelle vere del PDF di stampa, compilate a penna a titolo di esempio.
 LIBRO_AMAZON = 'https://www.amazon.it/dp/B0HV5KMCW4'
 QUADERNO_AMAZON = 'https://www.amazon.it/dp/B0HSK8XNX5'
+# Amazon Attribution, gruppo «Sito serenainmente» (campagna «Nascita - Instagram e sito»): misura le vendite arrivate dal sito
+LIBRO_AMAZON_SITO = 'https://www.amazon.it/dp/B0HV5KMCW4?maas=maas_adg_45AE8293ECDE8BCCB54A9B7454FFF310_afap_abs&amp;ref_=aa_maas&amp;tag=maas'
 LIBRO_PAGINE = [
     ('nascita', 'Il giorno della tua nascita e la prima foto', 1200, 742),
     ('mano', 'La mano, con il contorno a matita', 800, 800),
@@ -1400,7 +1402,7 @@ pages.append(page('/il-libro/', '«Nascita», il libro dei primi due anni', 'Il 
 <h1>«Nascita», <em>il libro dei primi due anni</em></h1>
 <p class="lead">Da scrivere e da ricordare. Un giorno vi chiederà com'erano i suoi primi giorni: la risposta potete scriverla adesso.</p>
 <p class="lb2-dati">154 pagine a colori · 21 × 21 cm · copertina flessibile · 19,90 €</p>
-<div class="lb2-cta"><a class="btn" href="{LIBRO_AMAZON}" rel="noopener" data-umami-event="libro-amazon">Lo trovi su Amazon {ic("esterno","ic-s")}</a></div>
+<div class="lb2-cta"><a class="btn" href="{LIBRO_AMAZON_SITO}" rel="noopener" data-umami-event="libro-amazon">Lo trovi su Amazon {ic("esterno","ic-s")}</a></div>
 </div>
 </header>
 <section class="wrap-t lb2-video" id="video"><h2 class="sec-t">Il libro, sfogliato</h2>
@@ -1439,7 +1441,7 @@ pages.append(page('/il-libro/', '«Nascita», il libro dei primi due anni', 'Il 
 </section>
 <section class="wrap-t prose" id="acquista"><h2>Dove si compra</h2>
 <p>Su Amazon, edizione speciale a colori: 154 pagine, 21 × 21 cm, 19,90 €.</p>
-<div class="lb2-cta"><a class="btn" href="{LIBRO_AMAZON}" rel="noopener" data-umami-event="libro-amazon">Vai su Amazon {ic("esterno","ic-s")}</a></div>
+<div class="lb2-cta"><a class="btn" href="{LIBRO_AMAZON_SITO}" rel="noopener" data-umami-event="libro-amazon">Vai su Amazon {ic("esterno","ic-s")}</a></div>
 <p class="small">C'è anche il quaderno in bianco e nero, formato A5, 140 pagine, a 9,90 €: <a href="{QUADERNO_AMAZON}" rel="noopener" data-umami-event="quaderno-amazon">lo trovi qui</a>. Le fonti aggiornate dei numeri citati nei libri sono nella <a href="~/libri/nascita/">pagina delle fonti</a>.</p>
 </section>
 </article>""", ld=LIBRO_LD, cls='p-libro2', stile=LIBRO_STILE, og='assets/og/il-libro.jpg'))
