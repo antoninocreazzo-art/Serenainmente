@@ -1,0 +1,68 @@
+{
+ "nota": "Il buongiorno di Serena 30/12/2026-5/1/2027 (agente dedicato, 20/12).",
+ "storie": [
+  {
+   "data": "2026-12-30",
+   "tipo": "buongiorno",
+   "sfondo": "#F2EBE3",
+   "saluto": "Buongiorno",
+   "titolo": "Il maglione regalato a Natale esce oggi per la prima volta, con la piega del pacchetto ancora sulla manica. Un mercoledì qualunque, con una cosa nuova addosso.",
+   "testo": "Ti sta bene, sai?",
+   "file": "2026-12-30-buongiorno.jpg"
+  },
+  {
+   "data": "2026-12-31",
+   "tipo": "buongiorno",
+   "sfondo": "#FBF6F4",
+   "saluto": "Buongiorno",
+   "titolo": "Le lenticchie per stasera aspettano nella ciotola grande. A mezzanotte si brinda a un anno intero, anche ai giorni storti: sono passati lo stesso.",
+   "testo": "Un cucchiaio in più, per buon augurio.",
+   "file": "2026-12-31-buongiorno.jpg"
+  },
+  {
+   "data": "2027-01-01",
+   "tipo": "buongiorno",
+   "sfondo": "#F4E9EC",
+   "saluto": "Buongiorno",
+   "titolo": "Un tappo di spumante finito sotto il divano e la casa che apre gli occhi tardi. Il primo giorno dell'anno non chiede buoni propositi: chiede pantofole e voci basse.",
+   "testo": "Anno nuovo, accomodati pure.",
+   "file": "2027-01-01-buongiorno.jpg"
+  },
+  {
+   "data": "2027-01-02",
+   "tipo": "buongiorno",
+   "sfondo": "#EBD3D9",
+   "saluto": "Buongiorno",
+   "titolo": "Fuori il fiato diventa nuvoletta e i bambini giocano a fare i draghi. Un giro dell'isolato con le mani in tasca, poi di corsa al caldo.",
+   "testo": "Le guance rosse sono il premio.",
+   "file": "2027-01-02-buongiorno.jpg"
+  },
+  {
+   "data": "2027-01-03",
+   "tipo": "buongiorno",
+   "sfondo": "#F2EBE3",
+   "saluto": "Buongiorno",
+   "titolo": "La sfoglia tirata col mattarello, senza bilancia: certe cose i nostri genitori le sanno fare a occhio, meglio di ogni libro. La domenica è buona per farsele insegnare.",
+   "testo": "In cambio basta un grazie, e la farina sul naso.",
+   "file": "2027-01-03-buongiorno.jpg"
+  },
+  {
+   "data": "2027-01-04",
+   "tipo": "buongiorno",
+   "sfondo": "#FBF6F4",
+   "saluto": "Buongiorno",
+   "titolo": "Per chi oggi rientra al lavoro: la password non torna, il badge è sparito in fondo a una tasca, le dita sono arrugginite. Bastano un paio d'ore per ritrovare il ritmo.",
+   "testo": "Le mani ricordano prima della testa. Vai.",
+   "file": "2027-01-04-buongiorno.jpg"
+  },
+  {
+   "data": "2027-01-05",
+   "tipo": "buongiorno",
+   "sfondo": "#F4E9EC",
+   "saluto": "Buongiorno",
+   "titolo": "La calza aspetta appesa al camino, o alla maniglia della finestra se il camino non c'è. Stasera ci finisce dentro un pezzo di carbone di zucchero, per ridere.",
+   "testo": "Anche i grandi ci sbirciano dentro, di nascosto.",
+   "file": "2027-01-05-buongiorno.jpg"
+  }
+ ]
+}
