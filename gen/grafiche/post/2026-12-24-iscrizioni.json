@@ -1,0 +1,101 @@
+[
+ {
+  "file": "2026-12-24-iscrizioni-1.jpg",
+  "tipo": "copertina",
+  "etichetta": "dal 12 gennaio",
+  "titolo": "Iscrizioni a scuola:\nle date sono ufficiali.",
+  "sottotitolo": "Dal 12 gennaio al 16 febbraio 2027.\nCosa preparare già adesso.",
+  "sfondo": "#E8EEE6",
+  "rub": true,
+  "rubrica": "Notizie utili · n. 8",
+  "aggiornato": "Aggiornato al 24 dicembre 2026"
+ },
+ {
+  "file": "2026-12-24-iscrizioni-2.jpg",
+  "tipo": "passo",
+  "numero": "1",
+  "titolo": "Le date",
+  "testo": "Domande online dalle 8 del 12 gennaio alle 20 del 16 febbraio 2027, sulla Piattaforma Unica del Ministero.\n\nVale per la prima classe di elementari, medie e superiori. Non conta chi arriva prima: hai tempo fino all'ultimo giorno.",
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-24-iscrizioni-3.jpg",
+  "tipo": "passo",
+  "numero": "2",
+  "titolo": "Prima di tutto:\nl'accesso",
+  "testo": "Per entrare servono SPID, CIE (la carta d'identità elettronica) o CNS.\n\nSe non li hai ancora, è il momento di chiederli. Durante la domanda arrivano email e avvisi sull'app IO.",
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-24-iscrizioni-4.jpg",
+  "tipo": "passo",
+  "numero": "3",
+  "titolo": "Scuola dell'infanzia:\nsu carta",
+  "testo": "• Domanda di carta, da consegnare alla scuola, nelle stesse date\n• Bambini che compiono 3 anni entro il 31 dicembre 2027\n• Anche chi li compie entro il 30 aprile 2028, se la scuola ha posti e spazi adatti: se i posti non bastano, ha la precedenza chi li compie entro dicembre\n• Le vaccinazioni vanno messe in regola, altrimenti l'iscrizione decade",
+  "densa": true,
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-24-iscrizioni-5.jpg",
+  "tipo": "passo",
+  "numero": "4",
+  "titolo": "Prima elementare",
+  "testo": "Va iscritto chi compie 6 anni entro il 31 dicembre 2027. Chi li compie entro il 30 aprile 2028 può iscriversi in anticipo.\n\nNella domanda scegli il tempo scuola: 24, 27, fino a 30 o 40 ore. Le ultime due dipendono da insegnanti e servizi della scuola.",
+  "densa": true,
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-24-iscrizioni-6.jpg",
+  "tipo": "passo",
+  "numero": "5",
+  "titolo": "Fino a tre scuole",
+  "testo": "Indichi la scuola che preferisci e, se vuoi, fino a due alternative. Se la prima non ha posto, la domanda passa alla seconda e ti arriva un'email.\n\nQuando le domande sono più dei posti, contano i criteri della scuola (per esempio la vicinanza): li trovi sul suo sito e nel modulo.",
+  "densa": true,
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-24-iscrizioni-7.jpg",
+  "tipo": "passo",
+  "numero": "6",
+  "titolo": "Medie e superiori",
+  "testo": "• Medie: 30 ore, o tempo prolungato fino a 40 se la scuola lo offre\n• Superiori: il consiglio di orientamento della terza media è nell'area riservata della Piattaforma Unica\n• È un consiglio: non vincola la scelta e non blocca l'iscrizione",
+  "densa": true,
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-24-iscrizioni-8.jpg",
+  "tipo": "passo",
+  "numero": "7",
+  "titolo": "Disabilità e DSA",
+  "testo": "Con una disabilità, l'iscrizione si completa consegnando alla scuola la certificazione e il profilo di funzionamento. Dal 1° gennaio 2027 la certificazione può essere rilasciata anche dall'INPS (valutazione di base).\n\nCon un DSA, si consegna la diagnosi.",
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-24-iscrizioni-9.jpg",
+  "tipo": "passo",
+  "numero": "8",
+  "titolo": "Da fare entro l'11 gennaio",
+  "testo": "• Controlla che SPID o CIE funzionino\n• Guarda le scuole su «Scuola in Chiaro», nella Piattaforma Unica\n• Tieni a portata di mano il codice fiscale del bambino\n• Se ci sono due genitori, la scelta va condivisa: chi compila lo dichiara\n• Senza computer? La scuola scelta ti aiuta a fare la domanda",
+  "densa": true,
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-24-iscrizioni-10.jpg",
+  "tipo": "chiusura",
+  "etichetta": "salvalo",
+  "titolo": "Mandalo a chi a settembre\ncomincia una scuola nuova.",
+  "testo": "Valle d'Aosta, Trento e Bolzano hanno regole proprie. Le scuole paritarie possono usare la domanda online oppure no: chiedi alla scuola.",
+  "fonte": "Fonte: Ministero dell'Istruzione e del Merito, circolare sulle iscrizioni 2027/2028, prot. n. 222952 del 22 dicembre 2026.",
+  "nota": "Informazioni generali: per il tuo caso chiedi alla scuola o all'Ufficio scolastico.",
+  "sfondo": "#E8EEE6",
+  "rub": true
+ }
+]

@@ -850,6 +850,22 @@
    "titolo": "Messaggio n. 4115 del 9 dicembre 2026: il nuovo procedimento dal 1° gennaio 2027 (copia sul sito del Bollettino ADAPT)",
    "tipo": "Fonte istituzionale",
    "url": "https://www.bollettinoadapt.it/wp-content/uploads/2026/12/18097_Messaggio-numero-4115-del-09-12-2026.pdf"
+  },
+  {
+   "id": "OR-103",
+   "ente": "Ministero dell'Istruzione e del Merito",
+   "anno": 2026,
+   "titolo": "Circolare prot. n. 222952 del 22 dicembre 2026: iscrizioni alle scuole dell'infanzia e alle scuole del primo e del secondo ciclo per l'a.s. 2027/2028 (copia del PDF su Tecnica della Scuola)",
+   "tipo": "Fonte istituzionale",
+   "url": "https://www.tecnicadellascuola.it/wp-content/uploads/2026/12/m_pi.AOODGOSV.REGISTRO-UFFICIALEU.0222952.22-12-2026.pdf"
+  },
+  {
+   "id": "OR-104",
+   "ente": "Ufficio Scolastico Regionale per l'Emilia-Romagna",
+   "anno": 2026,
+   "titolo": "Iscrizioni a.s. 2027-28: circolare n. 222952 e nota n. 9124 del 22 dicembre 2026, domande dal 12 gennaio al 16 febbraio 2027",
+   "tipo": "Fonte istituzionale",
+   "url": "https://www.istruzioneer.gov.it/2026/12/24/iscrizioni-a-s-2027-28/"
   }
  ],
  "post": [
@@ -1085,6 +1101,23 @@
     "OR-97"
    ],
    "guida": "invalidita-civile-anziani"
+  },
+  {
+   "slug": "iscrizioni-scuola-2027-28",
+   "data": "2026-12-24",
+   "controllo": "2026-12-24",
+   "titolo": "Iscrizioni a scuola 2027/2028: le date sono ufficiali",
+   "affermazioni": [
+    "Le domande di iscrizione per l'anno scolastico 2027/2028 si presentano online dalle ore 8 del 12 gennaio alle ore 20 del 16 febbraio 2027 sulla Piattaforma Unica, con SPID, CIE o CNS, per le prime classi di primaria e secondaria di primo e secondo grado. La data di invio non dà precedenza.",
+    "Per la scuola dell'infanzia la domanda è cartacea, nelle stesse date. Si iscrivono i bambini che compiono 3 anni entro il 31 dicembre 2027; anche quelli che li compiono entro il 30 aprile 2028, se ci sono posti e locali idonei, con precedenza ai primi quando le domande superano i posti. La mancata regolarizzazione delle vaccinazioni comporta la decadenza dall'iscrizione.",
+    "Alla primaria va iscritto chi compie 6 anni entro il 31 dicembre 2027; può iscriversi in anticipo chi li compie entro il 30 aprile 2028. Oltre alla scuola scelta se ne possono indicare fino a due in subordine; se la prima non accoglie la domanda, passa alla successiva e la famiglia riceve un'email.",
+    "Il consiglio di orientamento della terza media non è vincolante. Per gli alunni con disabilità l'iscrizione si perfeziona con la certificazione (dal 1° gennaio 2027 anche dell'unità di valutazione di base INPS) e il profilo di funzionamento; per i DSA con la diagnosi. Valle d'Aosta, Trento e Bolzano hanno modalità proprie; per le paritarie la procedura online è facoltativa."
+   ],
+   "fonti": [
+    "OR-103",
+    "OR-104"
+   ],
+   "guida": "iscrizioni-nido-e-scuola"
   }
  ],
  "guide": [
@@ -3399,6 +3432,12 @@
    "data": "2027-01-04",
    "titolo": "Il tuo ISEE scade il 31 dicembre: le fonti",
    "link": "/fonti/isee-scade-31-dicembre/",
+   "tipo": "fonti"
+  },
+  {
+   "data": "2026-12-24",
+   "titolo": "Iscrizioni a scuola 2027/2028: le fonti",
+   "link": "/fonti/iscrizioni-scuola-2027-28/",
    "tipo": "fonti"
   }
  ],
