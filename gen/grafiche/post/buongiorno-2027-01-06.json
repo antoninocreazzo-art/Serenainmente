@@ -1,0 +1,68 @@
+{
+ "nota": "Il buongiorno di Serena 6/1-12/1/2027 (agente dedicato, 27/12).",
+ "storie": [
+  {
+   "data": "2027-01-06",
+   "tipo": "buongiorno",
+   "sfondo": "#EBD3D9",
+   "saluto": "Buongiorno",
+   "titolo": "I Re Magi, spostati di un palmo ogni sera, oggi arrivano alla capanna. È l'ultimo giorno di feste: tienilo stretto, come l'ultimo pezzo di torrone.",
+   "testo": "L'Epifania le feste se le porta via. Non tutte subito.",
+   "file": "2027-01-06-buongiorno.jpg"
+  },
+  {
+   "data": "2027-01-07",
+   "tipo": "buongiorno",
+   "sfondo": "#F2EBE3",
+   "saluto": "Buongiorno",
+   "titolo": "Dopo due settimane la sveglia torna all'ora di scuola, e in fondo all'astuccio ricompare una matita mozzicata di dicembre. Una temperata, ed è pronta a ricominciare.",
+   "testo": "Con la punta nuova si scrive meglio.",
+   "file": "2027-01-07-buongiorno.jpg"
+  },
+  {
+   "data": "2027-01-08",
+   "tipo": "buongiorno",
+   "sfondo": "#FBF6F4",
+   "saluto": "Buongiorno",
+   "titolo": "Stasera il film si sceglie in meno di mezz'ora, per una volta, e chi crolla a metà è perdonato in anticipo: il finale si recupera domani.",
+   "testo": "Cena pronta in dieci minuti, divano in undici.",
+   "file": "2027-01-08-buongiorno.jpg"
+  },
+  {
+   "data": "2027-01-09",
+   "tipo": "buongiorno",
+   "sfondo": "#F4E9EC",
+   "saluto": "Buongiorno",
+   "titolo": "Le palline tornano nella scatola, avvolte nel giornale, con la musica accesa e il pomeriggio davanti. Una sfugge sempre e riappare a primavera, in fondo a un cesto.",
+   "testo": "Quella è la mascotte dell'inverno.",
+   "file": "2027-01-09-buongiorno.jpg"
+  },
+  {
+   "data": "2027-01-10",
+   "tipo": "buongiorno",
+   "sfondo": "#EBD3D9",
+   "saluto": "Buongiorno",
+   "titolo": "Il ragù sobbolle dalle nove e il profumo arriva fino sul pianerottolo. Chi passa dalla cucina intinge un pezzo di pane, e poi giura di non averlo fatto.",
+   "testo": "Le domeniche buone si misurano in ore di ragù.",
+   "file": "2027-01-10-buongiorno.jpg"
+  },
+  {
+   "data": "2027-01-11",
+   "tipo": "buongiorno",
+   "sfondo": "#F2EBE3",
+   "saluto": "Buongiorno",
+   "titolo": "Prima settimana intera dell'anno. Rispetto a inizio dicembre il sole tramonta una ventina di minuti più tardi: stasera, verso le cinque, il cielo sarà ancora chiaro.",
+   "testo": "La luce fa il tifo per te. Avanti.",
+   "file": "2027-01-11-buongiorno.jpg"
+  },
+  {
+   "data": "2027-01-12",
+   "tipo": "buongiorno",
+   "sfondo": "#FBF6F4",
+   "saluto": "Buongiorno",
+   "titolo": "Se oggi accompagni un genitore al mercato, prenditela comoda: ci si ferma a ogni banco e ogni saluto ha la sua storia. È il giro più lento della settimana.",
+   "testo": "Anni fa erano loro a camminare al nostro passo.",
+   "file": "2027-01-12-buongiorno.jpg"
+  }
+ ]
+}
