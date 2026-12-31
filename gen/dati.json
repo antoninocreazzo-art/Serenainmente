@@ -866,6 +866,22 @@
    "titolo": "Iscrizioni a.s. 2027-28: circolare n. 222952 e nota n. 9124 del 22 dicembre 2026, domande dal 12 gennaio al 16 febbraio 2027",
    "tipo": "Fonte istituzionale",
    "url": "https://www.istruzioneer.gov.it/2026/12/24/iscrizioni-a-s-2027-28/"
+  },
+  {
+   "id": "OR-107",
+   "ente": "Gazzetta Ufficiale della Repubblica Italiana",
+   "anno": 2026,
+   "titolo": "Legge 29 dicembre 2026, n. 239: riconoscimento e tutela dei caregiver familiari (Gazzetta Ufficiale, Serie generale n. 301 del 29 dicembre 2026), articoli 2, 3, 4, 8, 14 e 18",
+   "tipo": "Fonte istituzionale",
+   "url": "https://www.gazzettaufficiale.it/do/gazzetta/downloadPdf?dataPubblicazioneGazzetta=20261229&edizione=0&estensione=pdf&numeroGazzetta=301&numeroSupplemento=0&progressivo=0&tipoSerie=SG&tipoSupplemento=GU"
+  },
+  {
+   "id": "OR-108",
+   "ente": "INPS",
+   "anno": 2026,
+   "titolo": "Nota stampa del 31 dicembre 2026 «Caregiver familiari, al via le domande di riconoscimento sulla piattaforma digitale» (circolare INPS n. 135 del 31/12/2026), riportata integralmente dall'Agenzia Opinione",
+   "tipo": "Fonte istituzionale",
+   "url": "https://www.agenziagiornalisticaopinione.it/opinionews/inps-istituto-nazionale-previdenza-sociale-caregiver-familiari-al-via-le-domande-di-riconoscimento-sulla-piattaforma-digitale/"
   }
  ],
  "post": [
@@ -1118,6 +1134,23 @@
     "OR-104"
    ],
    "guida": "iscrizioni-nido-e-scuola"
+  },
+  {
+   "slug": "caregiver-familiari-domande-inps",
+   "data": "2026-12-31",
+   "controllo": "2026-12-31",
+   "titolo": "Caregiver familiari: dal 4 gennaio 2027 la domanda di riconoscimento all'INPS",
+   "affermazioni": [
+    "La legge 29 dicembre 2026, n. 239 sui caregiver familiari è in vigore dal 30 dicembre 2026. Con la circolare n. 135 del 31 dicembre 2026 l'INPS ha annunciato che dal 4 gennaio 2027 si può chiedere il riconoscimento sulla piattaforma digitale del sito INPS; non è un click day.",
+    "Il caregiver è una persona maggiorenne che assiste il coniuge, l'unito civilmente o il convivente di fatto, un figlio, un parente o affine entro il secondo grado (terzo nei casi dell'art. 33, comma 3, della legge 104/1992). Se non convive deve risiedere nello stesso Comune, in un Comune limitrofo o entro 40 km. La persona assistita deve avere disabilità grave (art. 3, comma 3, legge 104/1992), indennità di accompagnamento o non autosufficienza certificata.",
+    "La domanda la presenta la persona assistita con la propria identità digitale, o il tutore o l'amministratore di sostegno; per i minori i genitori o il tutore. Si indicano fino a tre caregiver, che accettano entro 10 giorni. Profili: prevalente (convivente, almeno 91 ore settimanali, assistito non autosufficiente), convivente (da 30 a meno di 91 ore), non convivente (almeno 30 ore), altri (da 10 a meno di 30 ore). L'INPS conclude entro 30 giorni con un certificato online; contro il diniego si chiede il riesame entro 30 giorni.",
+    "Il riconoscimento non dà automaticamente il contributo. Dal 2027 il contributo spetta al solo caregiver prevalente che non lavora o ha redditi da lavoro fino a 3.000 euro lordi annui, con ISEE fino a 25.000 euro e non retribuito per assistere la stessa persona, per al massimo due assistiti: fino a 1.200 euro a trimestre, fissato ogni trimestre nei limiti delle risorse e ridotto tra 15.000 e 25.000 euro di ISEE, con decorrenza dalla domanda e pagamento a trimestre concluso; non concorre al reddito né alla componente reddituale dell'ISEE; le modalità sono rinviate a un decreto.",
+    "I caregiver dipendenti prevalenti o conviventi possono chiedere modifiche di orario e modalità di lavoro, anche lavoro agile se compatibile, con priorità nel passaggio al part-time. Dal 2027 il congedo parentale dei genitori di minori con disabilità è fruibile fino alla maggiore età del figlio."
+   ],
+   "fonti": [
+    "OR-107",
+    "OR-108"
+   ]
   }
  ],
  "guide": [
@@ -3438,6 +3471,12 @@
    "data": "2026-12-24",
    "titolo": "Iscrizioni a scuola 2027/2028: le fonti",
    "link": "/fonti/iscrizioni-scuola-2027-28/",
+   "tipo": "fonti"
+  },
+  {
+   "data": "2026-12-31",
+   "titolo": "Caregiver familiari: la domanda all'INPS dal 4 gennaio, le fonti",
+   "link": "/fonti/caregiver-familiari-domande-inps/",
    "tipo": "fonti"
   }
  ],

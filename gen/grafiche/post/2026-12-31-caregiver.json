@@ -1,0 +1,150 @@
+[
+ {
+  "file": "2026-12-31-caregiver-1.jpg",
+  "tipo": "copertina",
+  "etichetta": "dal 4 gennaio",
+  "titolo": "Assisti un familiare?\nOra puoi essere\nriconosciuto caregiver.",
+  "sottotitolo": "La domanda all'INPS si fa dal 4 gennaio 2027.\nChi può farla, cosa preparare, cosa cambia.",
+  "sfondo": "#E8EEE6",
+  "rub": true,
+  "rubrica": "Notizie utili · n. 11",
+  "aggiornato": "Aggiornato al 31 dicembre 2026"
+ },
+ {
+  "file": "2026-12-31-caregiver-2.jpg",
+  "tipo": "passo",
+  "numero": "1",
+  "titolo": "Cosa succede",
+  "testo": "È in vigore dal 30 dicembre la legge sui caregiver familiari (legge n. 239 del 29 dicembre 2026).\n\nDa lunedì 4 gennaio 2027, sul sito dell'INPS, si può chiedere il riconoscimento di chi assiste un familiare. Non è un click day: non conta chi arriva prima.",
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-31-caregiver-3.jpg",
+  "tipo": "passo",
+  "numero": "2",
+  "titolo": "Chi è il caregiver",
+  "testo": "Una persona maggiorenne che assiste:\n• il coniuge, chi è unito civilmente o il convivente di fatto\n• un figlio\n• un parente o un affine fino al secondo grado (per esempio un genitore, un nonno, un fratello, i suoceri); in alcuni casi della legge 104 anche al terzo\n\nSe non vivete insieme, deve abitare nello stesso Comune, in un Comune vicino o entro 40 km.",
+  "densa": true,
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-31-caregiver-4.jpg",
+  "tipo": "passo",
+  "numero": "3",
+  "titolo": "Chi riceve l'assistenza",
+  "testo": "Deve avere almeno una di queste condizioni:\n• disabilità grave (legge 104, articolo 3, comma 3)\n• indennità di accompagnamento\n• non autosufficienza certificata\n\nSenza una di queste, il riconoscimento non si può chiedere.",
+  "densa": true,
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-31-caregiver-5.jpg",
+  "tipo": "passo",
+  "numero": "4",
+  "titolo": "La domanda la fa\nchi è assistito",
+  "testo": "Non la fa il caregiver: la fa la persona assistita, con la sua identità digitale, oppure il tutore o l'amministratore di sostegno. Per un figlio minorenne, il genitore o il tutore.\n\nSi possono indicare fino a tre caregiver. Ognuno ha 10 giorni per accettare, sempre sulla piattaforma INPS.",
+  "densa": true,
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-31-caregiver-6.jpg",
+  "tipo": "tabella",
+  "etichetta": "i quattro profili",
+  "titolo": "Le ore di assistenza\na settimana",
+  "colonne": [
+   "Profilo",
+   "Vive insieme?",
+   "Ore"
+  ],
+  "righe": [
+   [
+    "Prevalente",
+    "sì",
+    "91 o più"
+   ],
+   [
+    "Convivente",
+    "sì",
+    "da 30 a meno di 91"
+   ],
+   [
+    "Non convivente",
+    "no",
+    "30 o più"
+   ],
+   [
+    "Altri casi",
+    "sì o no",
+    "da 10 a meno di 30"
+   ]
+  ],
+  "nota": "Per il profilo «prevalente» la persona assistita deve essere non autosufficiente e vivere con il caregiver. Le ore si dichiarano nella domanda.",
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-31-caregiver-7.jpg",
+  "tipo": "passo",
+  "numero": "5",
+  "titolo": "Il contributo:\nnon è automatico",
+  "testo": "Il riconoscimento non dà diritto, da solo, a soldi. Il contributo spetta solo al caregiver prevalente che:\n• non lavora, o guadagna al massimo 3.000 € lordi l'anno da lavoro\n• ha un ISEE fino a 25.000 €\n• non è pagato per assistere quella persona\n\nPuò riguardare fino a due persone assistite.",
+  "densa": true,
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-31-caregiver-8.jpg",
+  "tipo": "zoom",
+  "etichetta": "quanto e quando",
+  "titolo": "Il contributo:\nquanto",
+  "r1": "importo massimo",
+  "r2": "1.200 € a trimestre",
+  "testo": "La cifra si fissa ogni trimestre, secondo i fondi. Con ISEE oltre 15.000 € si riduce. Parte dalla data della domanda e si paga a trimestre finito. Non conta come reddito, né nei redditi dell'ISEE. Le modalità di pagamento le fisserà un decreto.",
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-31-caregiver-9.jpg",
+  "tipo": "passo",
+  "numero": "6",
+  "titolo": "Per chi lavora",
+  "testo": "Il caregiver dipendente riconosciuto prevalente o convivente (almeno 30 ore a settimana) può chiedere di cambiare orario e modo di lavorare, anche in lavoro agile se le mansioni lo permettono, e ha la priorità nel passaggio al part-time.\n\nDal 2027 i genitori di un figlio minorenne con disabilità possono usare il congedo parentale fino ai suoi 18 anni.",
+  "densa": true,
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-31-caregiver-10.jpg",
+  "tipo": "passo",
+  "numero": "7",
+  "titolo": "Cosa conviene\navere a portata di mano",
+  "testo": "• L'identità digitale di chi è assistito (quella che usa per entrare nel sito INPS), e che funzioni\n• Il verbale o il documento con la sua condizione (104 grave, accompagnamento o non autosufficienza)\n• Codice fiscale e indirizzo di ogni caregiver\n• Le ore di assistenza a settimana, contate con onestà\n• Per il contributo: un ISEE valido (quello del 2026 è scaduto il 31 dicembre)",
+  "densa": true,
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-31-caregiver-11.jpg",
+  "tipo": "passo",
+  "numero": "8",
+  "titolo": "Dopo la domanda",
+  "testo": "• L'INPS controlla i dati e rilascia il certificato entro 30 giorni\n• Se va bene, il certificato si scarica online\n• Se viene respinta, si può chiedere il riesame entro 30 giorni\n• Quello che si scrive nella domanda è una dichiarazione sotto la propria responsabilità: ore e convivenza devono essere vere",
+  "densa": true,
+  "sfondo": "#E8EEE6",
+  "rub": true
+ },
+ {
+  "file": "2026-12-31-caregiver-12.jpg",
+  "tipo": "chiusura",
+  "etichetta": "salvalo",
+  "titolo": "Mandalo a chi si prende\ncura di un familiare.",
+  "testo": "Se i tuoi genitori fanno fatica con l'identità digitale, sedetevi insieme e fate la domanda con calma: la domanda è loro, e decidono loro chi indicare.",
+  "fonte": "Fonti: legge 29 dicembre 2026, n. 239 (Gazzetta Ufficiale del 29/12/2026); INPS, circolare n. 135 del 31/12/2026 e nota stampa del 31/12/2026.",
+  "nota": "Informazioni generali: per il tuo caso chiedi all'INPS, al Comune o a un patronato/CAF.",
+  "sfondo": "#E8EEE6",
+  "rub": true
+ }
+]
