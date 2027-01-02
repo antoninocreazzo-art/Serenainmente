@@ -847,9 +847,9 @@
    "id": "OR-99",
    "ente": "INPS",
    "anno": 2026,
-   "titolo": "Messaggio n. 4115 del 9 dicembre 2026: il nuovo procedimento dal 1° gennaio 2027 (copia sul sito del Bollettino ADAPT)",
+   "titolo": "Messaggio n. 4115 del 9 dicembre 2026: il nuovo procedimento dal 1° gennaio 2027",
    "tipo": "Fonte istituzionale",
-   "url": "https://www.bollettinoadapt.it/wp-content/uploads/2026/12/18097_Messaggio-numero-4115-del-09-12-2026.pdf"
+   "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16436/Allegati/18097_Messaggio-numero-4115-del-09-12-2026.pdf"
   },
   {
    "id": "OR-103",
@@ -882,6 +882,30 @@
    "titolo": "Nota stampa del 31 dicembre 2026 «Caregiver familiari, al via le domande di riconoscimento sulla piattaforma digitale» (circolare INPS n. 135 del 31/12/2026), riportata integralmente dall'Agenzia Opinione",
    "tipo": "Fonte istituzionale",
    "url": "https://www.agenziagiornalisticaopinione.it/opinionews/inps-istituto-nazionale-previdenza-sociale-caregiver-familiari-al-via-le-domande-di-riconoscimento-sulla-piattaforma-digitale/"
+  },
+  {
+   "id": "OR-109",
+   "ente": "Ministero del Lavoro e delle Politiche Sociali",
+   "anno": 2026,
+   "titolo": "Manovra 2027: le principali misure per lavoratori, imprese e famiglie (notizia del 31 dicembre 2026 sulla legge 30 dicembre 2026, n. 242)",
+   "tipo": "Documento istituzionale",
+   "url": "https://www.lavoro.gov.it/notizie/pagine/manovra-2027-le-principali-misure-lavoratori-imprese-e-famiglie"
+  },
+  {
+   "id": "OR-110",
+   "ente": "INPS",
+   "anno": 2026,
+   "titolo": "Circolare n. 134 del 30 dicembre 2026, allegato n. 2: importi e limiti di reddito delle prestazioni per il 2027 (tabella M.3, invalidi civili)",
+   "tipo": "Documento istituzionale",
+   "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf"
+  },
+  {
+   "id": "OR-111",
+   "ente": "INPS",
+   "anno": 2026,
+   "titolo": "Comunicato stampa del 15 dicembre 2026: riforma della disabilità, dal 1° gennaio 2027 il nuovo procedimento in tutta Italia",
+   "tipo": "Documento istituzionale",
+   "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/comunicati-stampa/2026/12/15/Comunicato_53071/Allegati/62446_cs-riforma-disabilita.pdf"
   }
  ],
  "post": [
@@ -1048,7 +1072,7 @@
    "affermazioni": [
     "Nel 730 si detraggono le spese pagate nell'anno: quelle pagate dal 1° gennaio al 31 dicembre 2026 entrano nella dichiarazione del 2027. Per molte detrazioni del 19% i pagamenti in contanti non valgono: servono carta, bancomat o bonifico.",
     "La detrazione è del 19% della spesa, entro un tetto per ogni voce, per i figli fiscalmente a carico (reddito fino a 2.840,51 euro, o 4.000 euro fino a 24 anni), anche con l'assegno unico.",
-    "Tetti di spesa: sport dei ragazzi dai 5 ai 18 anni 210 euro per ragazzo; scuola dell'infanzia, primo ciclo e superiori 1.000 euro per alunno (dalla legge di bilancio 2025); asilo nido 632 euro per figlio, non cumulabile con il bonus nido INPS; abbonamenti al trasporto pubblico 250 euro; strumenti per i DSA senza tetto fissato; conservatorio e scuole di musica dai 5 ai 18 anni 1.000 euro se il reddito non supera 36.000 euro.",
+    "Tetti di spesa: sport dei ragazzi dai 5 ai 18 anni 210 euro per ragazzo; scuola dell'infanzia, primo ciclo e superiori 1.000 euro per alunno (dalla legge di bilancio 2025); asilo nido 632 euro per figlio, non cumulabile con il bonus nido INPS; abbonamenti al trasporto pubblico 250 euro in tutto; strumenti per i DSA senza tetto fissato; conservatorio e scuole di musica dai 5 ai 18 anni 1.000 euro se il reddito non supera 36.000 euro.",
     "Con un reddito oltre 75.000 euro c'è un tetto al totale delle spese detraibili, che cresce con il numero dei figli a carico; le spese sanitarie restano fuori da questo tetto."
    ],
    "fonti": [
@@ -1764,11 +1788,11 @@
    "serve": "SPID o CIE, codice fiscale del bambino, certificato vaccinale per nido e infanzia",
    "strumento": "gestionale",
    "perche": [
-    "Le iscrizioni arrivano tutte insieme e durano poco: per la scuola, nel 2026, la finestra è stata di poco più di un mese, dal 13 gennaio al 21 febbraio: la chiusura era prevista per il 14 febbraio, poi il Ministero l'ha prorogata di una settimana. Chi prepara i documenti prima non deve inseguirli l'ultimo giorno.",
+    "Le iscrizioni arrivano tutte insieme e durano poco: per la scuola, nel 2027, la finestra va dalle ore 8 del 12 gennaio alle ore 20 del 16 febbraio. Chi prepara i documenti prima non deve inseguirli l'ultimo giorno.",
     "Nido e scuola funzionano in modo diverso. Il nido (0-3 anni) è un servizio del Comune: ogni Comune pubblica il suo bando, con date e regole proprie, spesso in primavera. Dalla scuola dell'infanzia in su vale una nota del Ministero dell'Istruzione, che esce ogni anno, di solito a dicembre."
    ],
    "tabella": {
-    "titolo": "Chi si iscrive e come (regole dell'a.s. 2026/2027)",
+    "titolo": "Chi si iscrive e come (regole dell'a.s. 2027/2028)",
     "colonne": [
      "Scuola",
      "Chi si iscrive",
@@ -1782,25 +1806,25 @@
      ],
      [
       "Scuola dell'infanzia",
-      "Chi compie 3 anni entro il 31 dicembre; in anticipo chi li compie entro il 30 aprile dell'anno dopo, se ci sono posti",
-      "Domanda su carta alla scuola scelta (una sola domanda)"
+      "Chi compie 3 anni entro il 31 dicembre 2027; in anticipo chi li compie entro il 30 aprile 2028, se ci sono posti",
+      "Domanda su carta alla scuola scelta (una sola domanda), dal 12 gennaio al 16 febbraio 2027"
      ],
      [
       "Primaria (prima elementare)",
-      "Obbligo per chi compie 6 anni entro il 31 dicembre; facoltativo per chi li compie entro il 30 aprile dell'anno dopo",
-      "Online sulla Piattaforma Unica, con SPID, CIE, CNS o eIDAS"
+      "Obbligo per chi compie 6 anni entro il 31 dicembre 2027; facoltativo per chi li compie entro il 30 aprile 2028",
+      "Online sulla Piattaforma Unica, con SPID, CIE, CNS o eIDAS, dal 12 gennaio al 16 febbraio 2027"
      ],
      [
       "Secondaria di I e II grado",
       "Chi finisce la classe precedente",
-      "Online sulla Piattaforma Unica: una scuola scelta più due di riserva"
+      "Online sulla Piattaforma Unica, nelle stesse date: una scuola scelta più due di riserva"
      ]
     ]
    },
    "passi": [
     [
-     "Segna in calendario quando escono le date",
-     "Per la scuola le date arrivano con la nota del Ministero, di solito a dicembre. Per il nido guarda il sito del tuo Comune da febbraio: i bandi escono spesso tra marzo e aprile."
+     "Segna in calendario le date",
+     "Per la scuola, quest'anno, le domande vanno dal 12 gennaio al 16 febbraio 2027. Le date arrivano ogni anno con una nota del Ministero, di solito a dicembre. Per il nido guarda il sito del tuo Comune da febbraio: i bandi escono spesso tra marzo e aprile."
     ],
     [
      "Prepara l'accesso",
@@ -1840,14 +1864,15 @@
     "Ricevuta della domanda salvata"
    ],
    "fonti": [
-    "OR-14",
+    "OR-103",
+    "OR-104",
     "OR-15",
     "OR-13",
     "OR-05",
     "OR-16",
     "CR-40"
    ],
-   "avvertenza": "Informazioni generali aggiornate a ottobre 2026, con le regole dell'anno scolastico 2026/2027. Le date del 2027/2028 non sono ancora uscite: la nota del Ministero arriva di solito a dicembre e aggiorneremo questa pagina. Per il nido valgono il bando e le regole del tuo Comune. Esiste anche un contributo INPS per le rette del nido (bonus nido), che si chiede online sul sito INPS o tramite patronato: l'importo dipende dall'ISEE.",
+   "avvertenza": "Informazioni generali aggiornate a gennaio 2027, con le regole dell'anno scolastico 2027/2028 (circolare del Ministero dell'Istruzione e del Merito n. 222952 del 22 dicembre 2026). Per il nido valgono il bando e le regole del tuo Comune. Esiste anche un contributo INPS per le rette del nido (bonus nido), che si chiede online sul sito INPS o tramite patronato: l'importo dipende dall'ISEE.",
    "domanda": "Quando e come si fa l'iscrizione a nido e scuola",
    "correlate": [
     "iscrizione-scuola-primaria",
@@ -1858,8 +1883,13 @@
     [
      "2026-11-13",
      "corretta la chiusura delle iscrizioni scolastiche 2026: il 21 febbraio, non il 14, dopo la proroga del Ministero (avviso n. 33781 del 12 febbraio 2026), con la fonte del Comune di Firenze."
+    ],
+    [
+     "2027-01-02",
+     "aggiornate date ed età per l'anno scolastico 2027/2028: domande dal 12 gennaio al 16 febbraio 2027, con la circolare del Ministero n. 222952 del 22 dicembre 2026 e l'avviso dell'Ufficio scolastico regionale dell'Emilia-Romagna."
     ]
-   ]
+   ],
+   "aggiornata": "2027-01-02"
   },
   {
    "slug": "lista-medicine-genitore-anziano",
@@ -2179,7 +2209,7 @@
    "strumento": "preparo",
    "perche": [
     "L'indennità di accompagnamento è un aiuto economico dell'INPS per chi è invalido totale e non può camminare senza un accompagnatore, o non riesce a compiere da solo gli atti quotidiani della vita. Non dipende dal reddito né dall'età.",
-    "Per il 2026 l'INPS indica 551,53 euro al mese, per 12 mensilità. La strada passa sempre da una visita medico-legale: conviene conoscerla prima di cominciare."
+    "Per il 2027 l'INPS indica 556,76 euro al mese, per 12 mensilità. La strada passa sempre da una visita medico-legale: conviene conoscerla prima di cominciare."
    ],
    "passi": [
     [
@@ -2187,8 +2217,8 @@
      "Il medico di famiglia, o un altro medico certificatore, compila online il certificato medico introduttivo e lo invia all'INPS. Ti consegna una ricevuta con un numero: tienila."
     ],
     [
-     "Fai la domanda entro 90 giorni",
-     "Il certificato vale 90 giorni per presentare la domanda. Si fa online sul sito INPS con SPID, CIE o CNS della persona, oppure tramite un patronato o un'associazione di categoria."
+     "Dal 2027 di solito basta il certificato",
+     "Dal 1° gennaio 2027, in tutta Italia, la procedura parte dal certificato che il medico invia all'INPS: non serve più una domanda separata. Per le persone dai 70 anni in su restano ferme, per ora, le istruzioni dell'INPS del maggio 2026: in alcuni casi serve anche la domanda, entro 90 giorni dal certificato. Chiedi al medico o al patronato se è il vostro caso. Quando serve, la domanda si fa online sul sito INPS con SPID, CIE o CNS della persona, oppure tramite un patronato o un'associazione di categoria."
     ],
     [
      "Prepara la visita",
@@ -2204,36 +2234,42 @@
     ],
     [
      "Da quando si riceve",
-     "Di norma l'indennità parte dal primo giorno del mese successivo alla domanda. Viene sospesa se la persona è ricoverata a totale carico dello Stato per più di 29 giorni."
-    ],
-    [
-     "Dove vivi cambia la procedura",
-     "In alcune province è in corso una sperimentazione: lì la procedura parte dal medico, senza una domanda separata. Nel resto d'Italia la domanda resta obbligatoria fino al 31 dicembre 2026. Chiedi al medico o al patronato quale vale da te."
+     "Con le regole finora in vigore l'indennità partiva dal primo giorno del mese successivo alla domanda: con la procedura del 2027, chiedi al patronato da quale data spetta nel vostro caso. Viene sospesa se la persona è ricoverata a totale carico dello Stato per più di 29 giorni."
     ]
    ],
    "errori": [
-    "Lasciar passare i 90 giorni del certificato.",
+    "Dai 70 anni in su, quando serve anche la domanda, lasciar passare i 90 giorni del certificato.",
     "Andare alla visita senza la documentazione sanitaria.",
     "Saltare la convocazione: dopo la seconda, un'altra assenza vale come rinuncia."
    ],
    "checklist": [
     "Ho il certificato medico introduttivo e la ricevuta",
-    "Ho presentato la domanda entro 90 giorni",
+    "Ho chiesto al medico o al patronato se serve anche la domanda (dai 70 anni in su)",
     "Ho raccolto la documentazione sanitaria",
     "So la data della visita",
     "Ho letto il verbale e segnato l'eventuale revisione"
    ],
    "fonti": [
     "OR-29",
-    "OR-30"
+    "OR-30",
+    "OR-110",
+    "OR-111",
+    "OR-99"
    ],
-   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS, aggiornate a novembre 2026. Importi e procedure cambiano: prima di muoverti controlla il sito INPS o chiedi a un patronato o a un CAF. Non è una valutazione del singolo caso.",
+   "avvertenza": "Informazioni generali tratte dalle pagine e dalle circolari dell'INPS, aggiornate a gennaio 2027, con l'importo del 2027. Importi e procedure cambiano: prima di muoverti controlla il sito INPS o chiedi a un patronato o a un CAF. Non è una valutazione del singolo caso.",
    "domanda": "Come si chiede l'accompagnamento",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "invalidita-civile-anziani",
     "permessi-legge-104",
     "badante-in-regola"
+   ],
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "aggiornato l'importo 2027 (556,76 euro al mese) con la circolare INPS n. 134 del 30 dicembre 2026; dal 1° gennaio 2027 in tutta Italia basta il certificato del medico, senza domanda separata (messaggio INPS n. 4115 del 9 dicembre 2026), salvo alcuni casi dai 70 anni in su."
+    ]
    ]
   },
   {
@@ -2323,7 +2359,7 @@
    ],
    "avvertenza": "Informazioni generali sui codici nazionali, tratte dalla legge, dal decreto del 2009 e da documenti delle Regioni Emilia-Romagna e Lombardia, aggiornate a novembre 2026. Soglie e modalità possono cambiare, e ogni Regione ha regole proprie: prima di autocertificare chiedi all'ASL, al medico di famiglia o a un CAF.",
    "domanda": "Chi non paga il ticket",
-   "ricontrolla": "2027-01"
+   "ricontrolla": "2027-07"
   },
   {
    "slug": "bonus-asilo-nido",
@@ -2387,7 +2423,7 @@
     ],
     [
      "Fai la domanda online o con un patronato",
-     "Si fa solo online, sul sito dell'INPS (cerca «Bonus asilo nido»), con SPID, CIE o CNS del genitore che paga la retta, oppure tramite un patronato. Serve una domanda per ogni figlio. Per il 2026 il servizio è aperto dal 31 marzo."
+     "Si fa solo online, sul sito dell'INPS (cerca «Bonus asilo nido»), con SPID, CIE o CNS del genitore che paga la retta, oppure tramite un patronato. Serve una domanda per ogni figlio. Nel 2026 il servizio si è aperto il 31 marzo: per i nuovi bambini del 2027 guarda le date sul sito dell'INPS."
     ],
     [
      "Paga la retta in modo tracciabile",
@@ -2422,13 +2458,20 @@
     "OR-36",
     "OR-37"
    ],
-   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS, aggiornate a novembre 2026, con gli importi del 2026. Importi e regole possono cambiare ogni anno: ricontrolleremo questa pagina a gennaio. Per il tuo caso fa fede il sito dell'INPS; un patronato o un CAF possono aiutarti con la domanda.",
+   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS, con gli importi del 2026, ricontrollati a gennaio 2027 sulla pagina del bonus dell'INPS: per il 2027 l'INPS non ha ancora pubblicato le sue istruzioni. Importi e regole possono cambiare ogni anno. Per il tuo caso fa fede il sito dell'INPS; un patronato o un CAF possono aiutarti con la domanda.",
    "domanda": "Quanto spetta di bonus nido e come si chiede",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "iscrizioni-nido-e-scuola",
     "neonato-documenti-primi-giorni",
     "congedo-parentale"
+   ],
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "ricontrollati a gennaio 2027 gli importi sulla pagina INPS del bonus nido: nessun cambiamento; l'INPS non ha ancora dato le istruzioni per il 2027."
+    ]
    ]
   },
   {
@@ -2438,7 +2481,7 @@
    "data": "2026-11-13",
    "titolo": "Congedo parentale: quanti mesi, quanto si prende e come si chiede",
    "titolo_seo": "Congedo parentale 2026: mesi, 80% e 30%, domanda",
-   "sommario": "Per chi lavora come dipendente: fino a 9 mesi pagati tra mamma e papà, da usare entro i 14 anni del figlio, tre all'80% e gli altri al 30%. Come si dividono, come si chiedono, e cos'è invece il congedo di paternità.",
+   "sommario": "Per chi lavora come dipendente: fino a 9 mesi pagati tra mamma e papà, da usare entro i 14 anni del figlio, tre all'80% (dal 2027 fino a sei, secondo i figli) e gli altri al 30%. Come si dividono, come si chiedono, e cos'è invece il congedo di paternità.",
    "tempo": "15 minuti per la domanda",
    "serve": "SPID, CIE o CNS; le date del congedo concordate con il lavoro",
    "perche": [
@@ -2470,7 +2513,7 @@
      ],
      [
       "Pagati all'80% della retribuzione",
-      "3 mesi in tutto per la coppia, entro i 6 anni del figlio"
+      "3 mesi in tutto per la coppia, entro i 6 anni del figlio (dal 2027 di più: vedi sotto)"
      ],
      [
       "Pagati al 30% della retribuzione",
@@ -2479,6 +2522,10 @@
      [
       "Oltre i 9 mesi pagati",
       "Al 30% solo con un reddito basso (sotto 2,5 volte il trattamento minimo di pensione); altrimenti non sono pagati"
+     ],
+     [
+      "Novità della legge di bilancio 2027",
+      "Per chi finisce il congedo di maternità o di paternità dopo il 31 dicembre 2026, i mesi all'80% salgono a 4 per il primo figlio, 5 per il secondo e 6 dal terzo, entro i 6 anni del figlio"
      ]
     ]
    },
@@ -2489,7 +2536,7 @@
     ],
     [
      "Controlla quanti mesi all'80% ti spettano",
-     "Il terzo mese all'80% spetta a chi ha finito il congedo di maternità o di paternità dopo il 31 dicembre 2024. Se il congedo è finito prima, i mesi all'80% possono essere uno o due: la pagina dell'INPS spiega le date. Anche il genitore solo ha i mesi all'80%."
+     "Il terzo mese all'80% spetta a chi ha finito il congedo di maternità o di paternità dopo il 31 dicembre 2024. Se il congedo è finito prima, i mesi all'80% possono essere uno o due: la pagina dell'INPS spiega le date. Anche il genitore solo ha i mesi all'80%. Dal 2027 la legge di bilancio (legge 30 dicembre 2026, n. 242) porta i mesi all'80% a 4 per il primo figlio, 5 per il secondo e 6 dal terzo, sempre entro i 6 anni, per chi finisce il congedo di maternità o di paternità dopo il 31 dicembre 2026. Come si dividono tra i genitori e come si chiedono lo dirà l'INPS con le sue istruzioni, che non sono ancora uscite."
     ],
     [
      "Avvisa il datore di lavoro",
@@ -2526,16 +2573,24 @@
    "fonti": [
     "OR-38",
     "OR-39",
-    "OR-40"
+    "OR-40",
+    "OR-109"
    ],
-   "avvertenza": "Informazioni generali per chi lavora come dipendente, tratte dalle pagine dell'INPS e aggiornate a novembre 2026. Le percentuali sono quelle in vigore nel 2026 e la legge di bilancio può cambiarle: ricontrolleremo a gennaio. Per il tuo caso chiedi all'ufficio del personale, a un patronato o all'INPS.",
+   "avvertenza": "Informazioni generali per chi lavora come dipendente, tratte dalle pagine dell'INPS e del Ministero del Lavoro, aggiornate a gennaio 2027. La tabella riporta le regole del 2026 con la novità della legge di bilancio 2027 sui mesi all'80%: le istruzioni dell'INPS non sono ancora uscite, e aggiorneremo la pagina quando arrivano. Per il tuo caso chiedi all'ufficio del personale, a un patronato o all'INPS.",
    "domanda": "Come funziona il congedo parentale",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "congedo-di-paternita",
     "bonus-asilo-nido",
     "neonato-documenti-primi-giorni",
     "iscrizioni-nido-e-scuola"
+   ],
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "aggiunta la novità della legge di bilancio 2027 (legge 30 dicembre 2026, n. 242): più mesi pagati all'80%, da 4 a 6 secondo i figli, per chi finisce il congedo di maternità o di paternità dopo il 31 dicembre 2026, dalla notizia del Ministero del Lavoro del 31 dicembre 2026."
+    ]
    ]
   },
   {
@@ -2626,7 +2681,7 @@
     "Il percorso è sempre lo stesso: certificato del medico, domanda all'INPS, visita, verbale. I primi passi sono spiegati anche nella guida sull'indennità di accompagnamento; qui trovi soprattutto cosa succede dopo."
    ],
    "tabella": {
-    "titolo": "Gli aiuti economici dell'INPS legati al verbale (importi 2026)",
+    "titolo": "Gli aiuti economici dell'INPS legati al verbale (importi 2027)",
     "colonne": [
      "Esito del verbale",
      "Età",
@@ -2636,28 +2691,28 @@
      [
       "Invalidità dal 74% al 99%",
       "Da 18 a 67 anni",
-      "Assegno mensile: 340,71 euro per 13 mensilità, con un reddito personale fino a 5.852,21 euro l'anno"
+      "Assegno mensile: 351,62 euro per 13 mensilità, con un reddito personale fino a 6.039,54 euro l'anno"
      ],
      [
       "Invalidità al 100%",
       "Da 18 a 67 anni",
-      "Pensione di inabilità: 340,71 euro per 13 mensilità, con un reddito personale fino a 20.029,55 euro l'anno"
+      "Pensione di inabilità: 351,62 euro per 13 mensilità, con un reddito personale fino a 20.370,06 euro l'anno"
      ],
      [
       "Invalidità al 100% e bisogno di aiuto per camminare o per gli atti quotidiani",
       "Nessun limite di età",
-      "Indennità di accompagnamento: 551,53 euro al mese per 12 mensilità, senza limiti di reddito"
+      "Indennità di accompagnamento: 556,76 euro al mese per 12 mensilità, senza limiti di reddito"
      ]
     ]
    },
    "passi": [
     [
      "Ripassa i primi passi",
-     "Il medico compila online il certificato introduttivo e ti dà la ricevuta con il numero. Entro 90 giorni si presenta la domanda all'INPS, con SPID, CIE o CNS della persona, oppure tramite un patronato o un'associazione di categoria. Poi arriva la convocazione alla visita."
+     "Il medico compila online il certificato introduttivo, lo invia all'INPS e ti dà la ricevuta con il numero. Poi arriva la convocazione alla visita."
     ],
     [
-     "Controlla quale procedura vale nella tua provincia",
-     "Dal 1° marzo 2026, in 60 province (tra cui Roma, Milano, Torino e Bologna), vale una procedura nuova: basta il certificato del medico, senza una domanda separata. L'INPS prevede che dal 1° gennaio 2027 valga in tutta Italia. Chiedi al medico o al patronato quale procedura vale da voi, oppure cerca «riforma della disabilità» sul sito dell'INPS."
+     "Dal 2027 la procedura nuova vale in tutta Italia",
+     "Dal 1° gennaio 2027 la procedura già sperimentata in 60 province vale in tutta Italia: basta il certificato del medico, senza una domanda separata. Per chi ha 70 anni o più restano ferme, per ora, le istruzioni dell'INPS del maggio 2026: in alcuni casi serve anche la domanda, entro 90 giorni dal certificato, online con SPID, CIE o CNS della persona oppure tramite un patronato. Chiedi al medico o al patronato, oppure cerca «riforma della disabilità» sul sito dell'INPS."
     ],
     [
      "Alla visita, porta tutto",
@@ -2695,7 +2750,7 @@
    ],
    "checklist": [
     "Certificato del medico e ricevuta con il numero",
-    "Domanda presentata entro 90 giorni",
+    "Chiesto al medico o al patronato se serve anche la domanda (dai 70 anni in su)",
     "Documentazione sanitaria pronta per la visita",
     "Verbale salvato, nelle due copie",
     "Data della revisione in calendario (se c'è)",
@@ -2709,15 +2764,25 @@
     "OR-29",
     "OR-44",
     "OR-71",
-    "OR-72"
+    "OR-72",
+    "OR-110",
+    "OR-111",
+    "OR-99"
    ],
-   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS, aggiornate a novembre 2026, con gli importi e i limiti di reddito del 2026, che cambiano ogni anno: ricontrolleremo a gennaio. Nelle province dove si sperimenta la riforma della disabilità la procedura parte dal medico, senza una domanda separata. Non è una valutazione del singolo caso: per quella ci sono il patronato, le associazioni di categoria e il medico legale.",
+   "avvertenza": "Informazioni generali tratte dalle pagine e dalle circolari dell'INPS, aggiornate a gennaio 2027, con gli importi e i limiti di reddito del 2027, che cambiano ogni anno. Dal 1° gennaio 2027 in tutta Italia la procedura parte dal certificato del medico, senza una domanda separata, salvo alcuni casi dai 70 anni in su. Non è una valutazione del singolo caso: per quella ci sono il patronato, le associazioni di categoria e il medico legale.",
    "domanda": "Cosa dà l'invalidità civile a un anziano",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "indennita-di-accompagnamento",
     "permessi-legge-104",
     "esenzione-ticket"
+   ],
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "aggiornati gli importi e i limiti di reddito 2027 di assegno mensile, pensione di inabilità e indennità di accompagnamento con la circolare INPS n. 134 del 30 dicembre 2026 (allegato 2); la procedura nuova, senza domanda separata, vale in tutta Italia dal 1° gennaio 2027 (messaggio INPS n. 4115)."
+    ]
    ]
   },
   {
@@ -2742,7 +2807,7 @@
     ],
     [
      "Controlla la paga minima dell'anno",
-     "Le paghe minime cambiano ogni anno. Quelle del 2026 sono nella tabella pubblicata dal Ministero del Lavoro, in vigore dal 1° gennaio 2026 (accordo dell'11 febbraio 2026). Sono diverse se la persona vive in casa con voi o no."
+     "Le paghe minime cambiano ogni anno. Quelle del 2026 sono nella tabella pubblicata dal Ministero del Lavoro, in vigore dal 1° gennaio 2026 (accordo dell'11 febbraio 2026). La tabella del 2027 non è ancora uscita: di solito arriva a inizio anno. Sono diverse se la persona vive in casa con voi o no."
     ],
     [
      "Scrivete la lettera di assunzione",
@@ -2754,7 +2819,7 @@
     ],
     [
      "Paga i contributi ogni tre mesi",
-     "Si pagano dal 1° al 10 del mese che segue ogni trimestre: aprile, luglio, ottobre e gennaio. L'importo dipende dalle ore lavorate e dalla paga oraria: nel 2026, per esempio, 1,70 euro per ogni ora con una paga fino a 9,61 euro l'ora, e 2,34 euro con una paga oltre 11,70 euro l'ora. Se la persona lavora almeno 25 ore a settimana, come di solito una badante che vive in casa, il contributo orario è fisso per tutte le ore pagate, qualunque sia la paga: l'importo dell'anno è nella tabella dell'INPS. Si paga con pagoPA: online, con l'app IO o INPS Mobile, in banca o alla posta. Chi paga in ritardo ha delle sanzioni."
+     "Si pagano dal 1° al 10 del mese che segue ogni trimestre: aprile, luglio, ottobre e gennaio. L'importo dipende dalle ore lavorate e dalla paga oraria, e l'INPS lo aggiorna ogni anno: nel 2026, per esempio, era di 1,70 euro per ogni ora con una paga fino a 9,61 euro l'ora, e di 2,34 euro con una paga oltre 11,70 euro l'ora. Gli importi del 2027 l'INPS non li ha ancora pubblicati. Se la persona lavora almeno 25 ore a settimana, come di solito una badante che vive in casa, il contributo orario è fisso per tutte le ore pagate, qualunque sia la paga: l'importo dell'anno è nella tabella dell'INPS. Si paga con pagoPA: online, con l'app IO o INPS Mobile, in banca o alla posta. Chi paga in ritardo ha delle sanzioni."
     ],
     [
      "Tieni in ordine le carte",
@@ -2773,7 +2838,7 @@
    ],
    "checklist": [
     "Livello scelto (CS o DS per una persona non autosufficiente)",
-    "Paga minima del 2026 controllata",
+    "Paga minima dell'anno controllata",
     "Lettera di assunzione firmata da entrambi",
     "Assunzione comunicata all'INPS entro il giorno prima",
     "Scadenze dei contributi in calendario: 10 aprile, 10 luglio, 10 ottobre, 10 gennaio",
@@ -2788,13 +2853,20 @@
     "OR-47",
     "OR-48"
    ],
-   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS e del Ministero del Lavoro e dal testo del contratto collettivo, aggiornate a novembre 2026. Contributi e paghe minime cambiano ogni anno: ricontrolleremo a gennaio. Non è una consulenza del lavoro: per buste paga, contratti particolari e fine del rapporto rivolgiti a un patronato, a un CAF o a un'associazione dei datori di lavoro domestico.",
+   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS e del Ministero del Lavoro e dal testo del contratto collettivo, aggiornate a gennaio 2027. Contributi e paghe minime cambiano ogni anno: quelli del 2027 non sono ancora usciti, e aggiorneremo la pagina quando arrivano. Non è una consulenza del lavoro: per buste paga, contratti particolari e fine del rapporto rivolgiti a un patronato, a un CAF o a un'associazione dei datori di lavoro domestico.",
    "domanda": "Come si assume una badante in regola",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "lista-medicine-genitore-anziano",
     "invalidita-civile-anziani",
     "permessi-legge-104"
+   ],
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "ricontrollate a gennaio 2027 deduzione dei contributi e detrazione per l'assistenza sulla pagina INPS (invariate); segnalato che paghe minime e contributi del 2027 non sono ancora stati pubblicati."
+    ]
    ]
   },
   {
@@ -3168,7 +3240,7 @@
     ],
     [
      "Chiedi il bonus nuovi nati entro 120 giorni",
-     "Per i bambini nati dal 1° gennaio 2025 l'INPS paga 1.000 euro, una volta sola, se l'ISEE della famiglia non supera 40.000 euro (senza contare l'Assegno unico). La domanda la fa un genitore, online sul sito dell'INPS, con il Contact Center o con un patronato, entro 120 giorni dalla nascita: dopo non si può più."
+     "Per i bambini nati dal 1° gennaio 2025 l'INPS paga 1.000 euro, una volta sola, se l'ISEE della famiglia non supera 40.000 euro (senza contare l'Assegno unico). La domanda la fa un genitore, online sul sito dell'INPS, con il Contact Center o con un patronato, entro 120 giorni dalla nascita: dopo non si può più. Per i bambini nati dal 1° gennaio 2027 la legge di bilancio 2027 prevede anche una posizione presso l'INPS a nome del bambino, su cui lo Stato versa 100 euro l'anno fino ai 18 anni: come funziona lo dirà l'INPS."
     ],
     [
      "Poi l'Assegno unico",
@@ -3198,17 +3270,25 @@
     "OR-66",
     "OR-67",
     "OR-68",
-    "OR-69"
+    "OR-69",
+    "OR-109"
    ],
-   "avvertenza": "Informazioni generali aggiornate a novembre 2026, dal Ministero della Giustizia, dall'Agenzia delle Entrate, dall'INPS e da documenti di un ospedale e della Regione Toscana. Orari, appuntamenti e canali cambiano da Comune a Comune e da Regione a Regione: chiedi in ospedale prima di tornare a casa, o all'anagrafe del tuo Comune. Il bonus nuovi nati può cambiare con la legge di bilancio: ricontrolleremo a gennaio.",
+   "avvertenza": "Informazioni generali aggiornate a gennaio 2027, dal Ministero della Giustizia, dall'Agenzia delle Entrate, dall'INPS, dal Ministero del Lavoro e da documenti di un ospedale e della Regione Toscana. Orari, appuntamenti e canali cambiano da Comune a Comune e da Regione a Regione: chiedi in ospedale prima di tornare a casa, o all'anagrafe del tuo Comune. Il bonus nuovi nati è stato ricontrollato a gennaio 2027 sulla pagina dell'INPS.",
    "domanda": "Cosa fare per i documenti di un neonato",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "primi-giorni-a-casa-con-il-neonato",
     "aiuti-per-la-nascita-2026",
     "carta-identita-bambini",
     "pediatra-e-medico-di-base",
     "bonus-asilo-nido"
+   ],
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "ricontrollato il bonus nuovi nati sulla pagina INPS (invariato) e aggiunta la posizione presso l'INPS, con 100 euro l'anno, per i nati dal 2027 prevista dalla legge di bilancio 2027, dalla notizia del Ministero del Lavoro del 31 dicembre 2026."
+    ]
    ]
   }
  ],

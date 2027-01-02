@@ -352,6 +352,62 @@
    "titolo": "Avviso SPID n. 44 del 10 aprile 2024: chiarimenti sulle Linee guida operative per la fruizione dei servizi SPID da parte dei minori (consultato il 2 dicembre 2026)",
    "tipo": "Documento istituzionale",
    "url": "https://www.agid.gov.it/sites/default/files/repository_files/spid-avviso-n44-spid_minori_signed_0.pdf"
+  },
+  {
+   "id": "SO-45",
+   "ente": "Ministero del Lavoro e delle Politiche Sociali, di concerto con il Ministero dell'Economia e delle Finanze",
+   "anno": 2026,
+   "titolo": "Decreto n. 6 del 30 dicembre 2026: modello aggiornato della DSU per l'ISEE e istruzioni, in vigore dal 1° gennaio 2027 (redditi del 2025, patrimoni al 31 dicembre 2025)",
+   "tipo": "Norma",
+   "url": "https://www.lavoro.gov.it/sites/default/files/documenti-pubblicita-legale/m_lps.AC3ZTO2.RD_DIPSOC(R).0000006.30-12-2026.pdf"
+  },
+  {
+   "id": "SO-46",
+   "ente": "INPS",
+   "anno": 2026,
+   "titolo": "Messaggio n. 4399 del 30 dicembre 2026: approvato il modello aggiornato della DSU, che sostituisce i precedenti dal 1° gennaio 2027",
+   "tipo": "Documento istituzionale",
+   "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16464/Allegati/18156_Messaggio-numero-4399-del-30-12-2026.pdf"
+  },
+  {
+   "id": "SO-47",
+   "ente": "Ministero dell'Istruzione e del Merito – Ufficio scolastico regionale per l'Umbria",
+   "anno": 2026,
+   "titolo": "Iscrizioni alle scuole dell'infanzia e del primo e secondo ciclo per l'anno scolastico 2027/2028: nota prot. n. 222952 del 22 dicembre 2026, domande dal 12 gennaio al 16 febbraio 2027 (pagina del 23 dicembre 2026)",
+   "tipo": "Documento istituzionale",
+   "url": "https://istruzione.umbria.it/usr-umbria/iscrizioni-alle-scuole-dellinfanzia-e-alle-scuole-del-primo-e-del-secondo-ciclo-di-istruzione-per-lanno-scolastico-2027-2028/"
+  },
+  {
+   "id": "SO-48",
+   "ente": "Ministero del Lavoro e delle Politiche Sociali",
+   "anno": 2026,
+   "titolo": "Manovra 2027: le principali misure per lavoratori, imprese e famiglie (notizia del 31 dicembre 2026 sulla legge 30 dicembre 2026, n. 242)",
+   "tipo": "Documento istituzionale",
+   "url": "https://www.lavoro.gov.it/notizie/pagine/manovra-2027-le-principali-misure-lavoratori-imprese-e-famiglie"
+  },
+  {
+   "id": "SO-49",
+   "ente": "INPS",
+   "anno": 2026,
+   "titolo": "Messaggio n. 3343 del 20 ottobre 2026: Nuovo Bonus mamme 2026, domanda entro il 31 dicembre 2026 o entro il 31 gennaio 2027 se il requisito si perfeziona a dicembre",
+   "tipo": "Documento istituzionale",
+   "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/10/Circolare_16395/Allegati/18016_Messaggio-numero-3343-del-20-10-2026.pdf"
+  },
+  {
+   "id": "SO-50",
+   "ente": "Gazzetta Ufficiale",
+   "anno": 2026,
+   "titolo": "Legge 30 dicembre 2026, n. 242: bilancio di previsione dello Stato per il 2027 e bilancio pluriennale 2027-2029 (GU n. 302 del 30 dicembre 2026, S.O. n. 48)",
+   "tipo": "Norma",
+   "url": "https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
+  },
+  {
+   "id": "SO-51",
+   "ente": "ARERA",
+   "anno": 2027,
+   "titolo": "Bonus sociale per disagio economico: quali sono i requisiti (ISEE fino a 9.796 euro, 20.000 euro con almeno 4 figli a carico; pagina senza data, consultata il 2 gennaio 2027)",
+   "tipo": "Guida per i cittadini",
+   "url": "https://www.arera.it/consumatori/bonus-sociale/bonus-sociale-per-disagio-economico/quali-sono-i-requisiti"
   }
  ],
  "guide": [
@@ -450,9 +506,9 @@
     "SO-09",
     "SO-41"
    ],
-   "avvertenza": "Informazioni generali tratte dalla documentazione della Camera dei deputati, dalla Gazzetta Ufficiale e da un documento di INPS e Agenzia delle Entrate, controllate a novembre 2026. Il sito principale dell'Agenzia delle Entrate non era raggiungibile dai nostri controlli: per il tuo caso fanno fede le istruzioni del modello 730 dell'anno. Dal 1° gennaio 2027 si applica il nuovo testo unico delle imposte sui redditi: ricontrolleremo questa pagina a gennaio. Non è una consulenza fiscale: per il tuo caso rivolgiti a un CAF o a un professionista.",
+   "avvertenza": "Informazioni generali tratte dalla documentazione della Camera dei deputati, dalla Gazzetta Ufficiale e da un documento di INPS e Agenzia delle Entrate, controllate a novembre 2026 e ricontrollate il 2 gennaio 2027. Il sito principale dell'Agenzia delle Entrate non era raggiungibile dai nostri controlli: per il tuo caso fanno fede le istruzioni del modello 730 dell'anno. Dal 1° gennaio 2027 si applica il nuovo testo unico delle imposte sui redditi, che riordina le regole in articoli nuovi; nel 730 del 2027 si dichiarano i redditi del 2026. Ricontrolleremo questa pagina quando usciranno le istruzioni definitive del modello 730/2027. Non è una consulenza fiscale: per il tuo caso rivolgiti a un CAF o a un professionista.",
    "domanda": "Chi è a carico nel 730 e fino a che reddito",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "spese-figli-da-detrarre",
     "spese-genitore-anziano-detrazioni",
@@ -592,9 +648,9 @@
     "SO-05",
     "SO-43"
    ],
-   "avvertenza": "Informazioni generali tratte dalla documentazione della Camera dei deputati (marzo 2026), dalle pagine dell'INPS e dalle guide dell'Agenzia delle Entrate, controllate a novembre 2026. Il sito principale dell'Agenzia delle Entrate non era raggiungibile dai nostri controlli: per il tuo caso fanno fede le istruzioni del modello 730 dell'anno. Tetti e regole possono cambiare con la legge di bilancio: ricontrolleremo a gennaio. Non è una consulenza fiscale: per il tuo caso chiedi a un CAF.",
+   "avvertenza": "Informazioni generali tratte dalla documentazione della Camera dei deputati (marzo 2026), dalle pagine dell'INPS e dalle guide dell'Agenzia delle Entrate, controllate a novembre 2026 e ricontrollate il 2 gennaio 2027. Il sito principale dell'Agenzia delle Entrate non era raggiungibile dai nostri controlli: per il tuo caso fanno fede le istruzioni del modello 730 dell'anno. Tetti e regole possono cambiare ogni anno: li ricontrolleremo con le istruzioni definitive del modello 730/2027. Non è una consulenza fiscale: per il tuo caso chiedi a un CAF.",
    "domanda": "Cosa si può detrarre nel 730 per i figli",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "familiari-a-carico-730",
     "bonus-asilo-nido",
@@ -621,6 +677,13 @@
    "categoria": "Organizzarsi",
    "argomento": "soldi",
    "data": "2026-11-13",
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "aggiornati gli anni di riferimento della DSU del 2027 (redditi del 2025, patrimoni al 31 dicembre 2025) con il decreto n. 6 del 30 dicembre 2026 del Ministero del Lavoro e il messaggio INPS n. 4399 del 30 dicembre 2026."
+    ]
+   ],
    "titolo": "L'ISEE passo per passo: la precompilata, i documenti e i casi particolari",
    "titolo_seo": "ISEE precompilato: come si fa, documenti e casi particolari",
    "sommario": "Come si fa la DSU precompilata sul sito dell'INPS, cosa ti verrà chiesto di scrivere a mano, gli errori che fanno perdere tempo e due casi che spesso confondono: l'ISEE per un figlio con genitori che non vivono insieme e l'ISEE per una RSA.",
@@ -630,7 +693,7 @@
    "perche_titolo": "Da sapere prima",
    "perche": [
     "Che cos'è l'ISEE, a cosa serve e fino a quando vale è spiegato nella scheda «L'ISEE: cosa serve e quando rifarlo». Qui trovi il come: i passaggi della DSU precompilata, cioè la dichiarazione che serve per avere l'ISEE, con una parte dei dati già scritti dall'INPS e dall'Agenzia delle Entrate.",
-    "Nel 2026 si dichiarano i redditi del 2024 e i patrimoni al 31 dicembre 2024. Dal 2026, per alcune prestazioni, tra cui assegno unico, bonus nido e bonus nuovi nati, l'ISEE si calcola con regole più favorevoli per la casa in cui vivi e per le famiglie con figli: il calcolo lo fa il sistema, tu dichiari i dati."
+    "Nel 2027 si dichiarano i redditi del 2025 e i patrimoni al 31 dicembre 2025, con un modello di DSU aggiornato che vale dal 1° gennaio 2027. Dal 2026, per alcune prestazioni, tra cui assegno unico, bonus nido e bonus nuovi nati, l'ISEE si calcola con regole più favorevoli per la casa in cui vivi e per le famiglie con figli: il calcolo lo fa il sistema, tu dichiari i dati."
    ],
    "passi": [
     [
@@ -682,11 +745,13 @@
    "fonti": [
     "SO-10",
     "SO-11",
-    "SO-12"
+    "SO-12",
+    "SO-45",
+    "SO-46"
    ],
-   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS e dalle istruzioni della DSU del Ministero del Lavoro, controllate a novembre 2026. Regole e anni di riferimento cambiano ogni anno: ricontrolleremo a gennaio. Per il tuo caso fanno fede le istruzioni dell'INPS; un CAF può compilare la DSU con te.",
+   "avvertenza": "Informazioni generali tratte dalle pagine e dai messaggi dell'INPS e dalle istruzioni della DSU del Ministero del Lavoro, ricontrollate il 2 gennaio 2027. Regole e anni di riferimento cambiano ogni anno: ricontrolleremo a luglio 2027. Per il tuo caso fanno fede le istruzioni dell'INPS; un CAF può compilare la DSU con te.",
    "domanda": "Come si fa l'ISEE precompilato",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "bonus-asilo-nido",
     "bonus-famiglie-2026",
@@ -718,15 +783,22 @@
    "categoria": "Organizzarsi",
    "argomento": "soldi",
    "data": "2026-11-13",
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "aggiornata per il 2027 con la legge di bilancio 2027 (legge n. 242 del 30 dicembre 2026) e la notizia del Ministero del Lavoro del 31 dicembre 2026: nuovo contributo di 100 euro al mese per le madri lavoratrici e fondo «Valore nuovi nati»; chiuse le scadenze del 2026 di bonus mamme e carta «Dedicata a te» con il messaggio INPS n. 3343 e il messaggio n. 2906."
+    ]
+   ],
    "titolo": "Bonus e agevolazioni per le famiglie nel 2026: quelli che esistono davvero",
    "titolo_seo": "Bonus per le famiglie 2026: l'elenco con le fonti ufficiali",
-   "sommario": "Un elenco controllato, misura per misura, di ciò che una famiglia può chiedere nel 2026 o che arriva da solo: assegno unico, bonus nuovi nati, bonus nido, bonus mamme, bonus sociali per luce, gas e acqua, carta «Dedicata a te», carta acquisti. Per ognuno: a chi spetta e come si ottiene.",
+   "sommario": "Un elenco controllato, misura per misura, di ciò che una famiglia può chiedere oggi o che arriva da solo: assegno unico, bonus nuovi nati, bonus nido, bonus mamme, bonus sociali per luce, gas e acqua, carta «Dedicata a te», carta acquisti. Per ognuno: a chi spetta e come si ottiene.",
    "tempo": "10 minuti per capire cosa ti spetta",
-   "serve": "Un ISEE valido per il 2026: quasi tutte le misure lo usano",
+   "serve": "Un ISEE valido, rifatto dal 1° gennaio 2027: quasi tutte le misure lo usano",
    "strumento": "gestionale",
    "perche_titolo": "Da sapere prima",
    "perche": [
-    "In questa pagina ci sono solo le misure che a novembre 2026 hanno una pagina ufficiale aperta, indicata fra le fonti. Le misure scadute non ci sono. Importi e soglie sono quelli del 2026: a gennaio ricontrolleremo tutto.",
+    "In questa pagina ci sono solo le misure che hanno una pagina ufficiale aperta, indicata fra le fonti. Le misure scadute non ci sono. L'abbiamo ricontrollata il 2 gennaio 2027: dove l'importo del 2027 non è ancora pubblicato, lo scriviamo.",
     "Quasi tutto passa dall'ISEE. Farlo a gennaio, anche se non sai ancora cosa chiederai, ti fa arrivare in tempo: i bonus sociali per luce, gas e acqua, per esempio, arrivano da soli proprio a chi ha presentato la DSU."
    ],
    "tabella": {
@@ -754,9 +826,9 @@
       "Più basso è l'ISEE, più alto è il bonus"
      ],
      [
-      "Bonus mamme 2026",
-      "Sì, entro il 31 dicembre 2026",
-      "Reddito da lavoro fino a 40.000 euro"
+      "Bonus mamme",
+      "Sì, all'INPS: per il 2027 si aspettano le istruzioni",
+      "Reddito da lavoro fino a 40.000 euro; con più di due figli, dal 2027, non conta"
      ],
      [
       "Bonus sociali luce, gas, acqua, rifiuti",
@@ -778,27 +850,27 @@
    "passi": [
     [
      "Assegno unico per i figli",
-     "Spetta per ogni figlio a carico, dal settimo mese di gravidanza fino ai 21 anni alle condizioni dell'INPS, e senza limiti di età per i figli con disabilità. Si chiede una volta, poi l'INPS lo paga d'ufficio: ogni anno va rinnovato l'ISEE. Nel 2026, per un figlio minorenne, va da 58,3 a 203,8 euro al mese secondo l'ISEE. I dettagli sono nella scheda «L'assegno unico: domanda e rinnovo»."
+     "Spetta per ogni figlio a carico, dal settimo mese di gravidanza fino ai 21 anni alle condizioni dell'INPS, e senza limiti di età per i figli con disabilità. Si chiede una volta, poi l'INPS lo paga d'ufficio: ogni anno va rinnovato l'ISEE. Nel 2026, per un figlio minorenne, andava da 58,3 a 203,8 euro al mese secondo l'ISEE: gli importi del 2027 li pubblica l'INPS a inizio anno. I dettagli sono nella scheda «L'assegno unico: domanda e rinnovo»."
     ],
     [
      "Bonus nuovi nati: 1.000 euro",
-     "Per ogni figlio nato o adottato dal 1° gennaio 2025, se l'ISEE del minore non supera 40.000 euro, senza contare l'assegno unico. Lo chiede un genitore all'INPS, online, con il Contact Center o con un patronato, entro 120 giorni dalla nascita o dall'ingresso in famiglia: dopo, il diritto si perde. Serve una domanda per ogni figlio."
+     "Per ogni figlio nato o adottato dal 1° gennaio 2025, se l'ISEE del minore non supera 40.000 euro, senza contare l'assegno unico. Lo chiede un genitore all'INPS, online, con il Contact Center o con un patronato, entro 120 giorni dalla nascita o dall'ingresso in famiglia: dopo, il diritto si perde. Serve una domanda per ogni figlio. Per i nati dal 1° gennaio 2027 la legge di bilancio 2027 ha creato anche il fondo «Valore nuovi nati»: lo Stato versa 100 euro l'anno su una posizione intestata al bambino. Come funziona lo spiegherà l'INPS."
     ],
     [
      "Bonus asilo nido",
      "Un contributo dell'INPS per la retta del nido dei bambini sotto i 3 anni, più alto quando l'ISEE è più basso. Non si somma alla detrazione per le spese del nido. Importi, domanda e ricevute sono nella guida sul bonus asilo nido."
     ],
     [
-     "Bonus mamme 2026: 60 euro al mese",
-     "Per le lavoratrici, dipendenti o autonome, con due figli se il più piccolo ha meno di 10 anni, o con almeno tre figli se il più piccolo ha meno di 18 anni, e con un reddito da lavoro fino a 40.000 euro l'anno. Arriva fino a 720 euro, pagati in un'unica volta a dicembre. Sono escluse le lavoratrici domestiche; con tre o più figli non spetta nei mesi di contratto a tempo indeterminato. La domanda si fa all'INPS entro il 31 dicembre 2026, o entro il 31 gennaio 2027 se il requisito arriva a dicembre."
+     "Bonus mamme: 60 euro al mese nel 2026, 100 dal 2027",
+     "Nel 2026 valeva 60 euro al mese, fino a 720 euro, per le lavoratrici dipendenti o autonome con due figli, se il più piccolo ha meno di 10 anni, o con almeno tre figli, se il più piccolo ha meno di 18 anni, e con un reddito da lavoro fino a 40.000 euro l'anno. Sono escluse le lavoratrici domestiche. La domanda per il 2026 si è chiusa il 31 dicembre 2026: solo chi ha maturato il requisito a dicembre può farla entro il 31 gennaio 2027. Dal 2027 la legge di bilancio prevede un contributo di 100 euro al mese, pagato dall'INPS ogni tre mesi, per le madri lavoratrici dipendenti, escluse le domestiche, e autonome con due o più figli, con un reddito fino a 40.000 euro; il limite di reddito non vale per chi ha più di due figli. Come e da quando si chiede lo dirà l'INPS."
     ],
     [
      "Bonus sociali per luce, gas, acqua e rifiuti",
-     "Arrivano in automatico a chi presenta la DSU e ha un ISEE fino a 9.796 euro, la soglia del 2026, o fino a 20.000 euro con almeno quattro figli a carico: non serve un'altra domanda. Lo sconto è in bolletta: per la luce circa il 30% della spesa di un utente medio, per il gas il 15%, per l'acqua l'equivalente di 50 litri al giorno a persona, per i rifiuti il 25% della tariffa."
+     "Arrivano in automatico a chi presenta la DSU e ha un ISEE fino a 9.796 euro, la soglia in vigore dal 2026, o fino a 20.000 euro con almeno quattro figli a carico: non serve un'altra domanda. Lo sconto è in bolletta: per la luce circa il 30% della spesa di un utente medio, per il gas il 15%, per l'acqua l'equivalente di 50 litri al giorno a persona, per i rifiuti il 25% della tariffa."
     ],
     [
      "Carta «Dedicata a te»: 500 euro per la spesa",
-     "Per le famiglie residenti con un ISEE ordinario fino a 15.000 euro. Sono escluse le famiglie che hanno già l'assegno di inclusione, la carta acquisti o altri aiuti contro la povertà, e quelle in cui qualcuno prende NASpI, DIS-COLL o cassa integrazione. Non si fa domanda: le liste le preparano INPS e Comuni. Nel 2026 le carte sono attive dal 4 novembre e vanno usate la prima volta entro il 16 dicembre; vale anche per il 2027, con una ricarica da aprile. Serve per i beni alimentari di prima necessità. Se pensi di averne diritto, chiedi al tuo Comune."
+     "Per le famiglie residenti con un ISEE ordinario fino a 15.000 euro. Sono escluse le famiglie che hanno già l'assegno di inclusione, la carta acquisti o altri aiuti contro la povertà, e quelle in cui qualcuno prende NASpI, DIS-COLL o cassa integrazione. Non si fa domanda: le liste le preparano INPS e Comuni. Le carte sono state attivate dal 4 novembre 2026 e andavano usate la prima volta entro il 16 dicembre 2026; la lista vale anche per il 2027, con una ricarica di altri 500 euro da aprile 2027. Serve per i beni alimentari di prima necessità. Se pensi di averne diritto, chiedi al tuo Comune."
     ],
     [
      "Carta acquisti",
@@ -813,16 +885,16 @@
     "Fidarsi di elenchi di bonus senza fonte: molti parlano di misure già finite.",
     "Rimandare l'ISEE: senza, molte misure danno il minimo o non arrivano.",
     "Lasciar passare i 120 giorni dalla nascita senza chiedere il bonus nuovi nati.",
-    "Non usare la carta «Dedicata a te» entro il 16 dicembre 2026: si perde il contributo dell'anno."
+    "Non usare la carta «Dedicata a te» entro la data indicata dall'INPS: nel 2026 era il 16 dicembre, e chi non l'ha usata ha perso il contributo dell'anno."
    ],
    "checklist": [
-    "ISEE 2026 presentato",
+    "ISEE nuovo presentato dal 1° gennaio 2027",
     "Assegno unico attivo, con i dati aggiornati",
     "Bonus nuovi nati chiesto entro 120 giorni, se è nato un figlio",
     "Bonus nido chiesto, se un bambino sotto i 3 anni va al nido",
-    "Bonus mamme 2026 chiesto entro il 31 dicembre",
+    "Bonus mamme 2026 chiesto entro il 31 gennaio 2027, se il requisito è arrivato a dicembre",
     "Bonus sociale controllato in bolletta",
-    "Carta «Dedicata a te» usata entro il 16 dicembre, se è arrivata"
+    "Carta «Dedicata a te»: ricarica del 2027 controllata da aprile, se è arrivata"
    ],
    "fonti": [
     "SO-18",
@@ -832,11 +904,15 @@
     "SO-15",
     "SO-13",
     "SO-14",
-    "SO-17"
+    "SO-17",
+    "SO-48",
+    "SO-49",
+    "SO-50",
+    "SO-51"
    ],
-   "avvertenza": "Informazioni generali tratte dalle pagine di INPS, ARERA, Ministero dell'Economia e Camera dei deputati, controllate a novembre 2026. Importi e soglie sono quelli del 2026 e cambiano ogni anno: ricontrolleremo questa pagina a gennaio 2027. Per il tuo caso fa fede l'ente che paga la misura; un patronato o un CAF possono aiutarti con le domande.",
+   "avvertenza": "Informazioni generali tratte dalle pagine di INPS, ARERA, Ministero del Lavoro, Ministero dell'Economia e Camera dei deputati e dalla Gazzetta Ufficiale, ricontrollate il 2 gennaio 2027. Importi e soglie cambiano ogni anno e alcuni importi del 2027 non sono ancora pubblicati: ricontrolleremo questa pagina a luglio 2027. Per il tuo caso fa fede l'ente che paga la misura; un patronato o un CAF possono aiutarti con le domande.",
    "domanda": "Quali bonus esistono per le famiglie nel 2026",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "aiuti-per-la-nascita-2026",
     "bonus-asilo-nido",
@@ -931,9 +1007,9 @@
     "SO-03",
     "SO-31"
    ],
-   "avvertenza": "Informazioni generali tratte dalle guide dell'Agenzia delle Entrate sulle agevolazioni per le persone con disabilità (gennaio 2022) e sulle spese sanitarie (maggio 2021), dalla documentazione della Camera dei deputati e dalla Gazzetta Ufficiale, controllate a novembre 2026. Le guide dell'Agenzia sono le ultime pubblicate, ma alcuni importi possono essere cambiati: ricontrolleremo a gennaio. Non è una consulenza fiscale: per il tuo caso rivolgiti a un CAF.",
+   "avvertenza": "Informazioni generali tratte dalle guide dell'Agenzia delle Entrate sulle agevolazioni per le persone con disabilità (gennaio 2022) e sulle spese sanitarie (maggio 2021), dalla documentazione della Camera dei deputati e dalla Gazzetta Ufficiale, controllate a novembre 2026 e ricontrollate il 2 gennaio 2027. Le guide dell'Agenzia sono le ultime pubblicate, ma alcuni importi possono essere cambiati: li ricontrolleremo con le istruzioni definitive del modello 730/2027. Non è una consulenza fiscale: per il tuo caso rivolgiti a un CAF.",
    "domanda": "Cosa si può detrarre per un genitore anziano",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "badante-in-regola",
     "familiari-a-carico-730",
@@ -1260,6 +1336,13 @@
    "categoria": "Organizzarsi",
    "argomento": "organizzazione",
    "data": "2026-11-13",
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "aggiornate le date per il 2027: iscrizioni scolastiche 2027/2028 dal 12 gennaio al 16 febbraio (nota del Ministero dell'Istruzione del 22 dicembre 2026), nuovo modello DSU (messaggio INPS n. 4399), ultima scadenza del bonus mamme 2026 (messaggio INPS n. 3343) e ricarica di aprile della carta «Dedicata a te»."
+    ]
+   ],
    "titolo": "Le scadenze di famiglia dell'anno, mese per mese",
    "titolo_seo": "Scadenze di famiglia dell'anno: la lista mese per mese",
    "sommario": "Una lista da mettere in calendario: quando rifare l'ISEE, quando si iscrive a scuola, quando si presenta il 730, quando si pagano i contributi della badante e quando scadono i documenti. Date esatte solo dove sono ufficiali; per il resto, il periodo.",
@@ -1268,21 +1351,29 @@
    "strumento": "gestionale",
    "perche_titolo": "Come usare questa lista",
    "perche": [
-    "Le voci sono in ordine di mese. Accanto a ognuna c'è da dove viene la data: dove un ente fissa un giorno preciso lo scriviamo, altrimenti indichiamo il periodo. Le date del 2026 cambiano ogni anno: a gennaio ricontrolleremo la lista.",
+    "Le voci sono in ordine di mese. Accanto a ognuna c'è da dove viene la data: dove un ente fissa un giorno preciso lo scriviamo, altrimenti indichiamo il periodo. Molte date cambiano ogni anno: questa lista è stata ricontrollata il 2 gennaio 2027.",
     "Non tutte valgono per tutti: tieni quelle che ti riguardano e aggiungi le tue, come il rinnovo del certificato per lo sport o le prossime vaccinazioni."
    ],
    "passi": [
     [
      "Gennaio: rifai l'ISEE",
-     "L'ISEE vale fino al 31 dicembre dell'anno in cui hai presentato la DSU: dal 1° gennaio ne serve uno nuovo. Assegno unico, bonus nido e molte rette lo usano. Fonte: INPS, Portale unico ISEE."
+     "L'ISEE vale fino al 31 dicembre dell'anno in cui hai presentato la DSU: dal 1° gennaio ne serve uno nuovo. Assegno unico, bonus nido e molte rette lo usano. Dal 1° gennaio 2027 c'è un modello di DSU aggiornato. Fonti: INPS, Portale unico ISEE e messaggio n. 4399 del 30 dicembre 2026."
     ],
     [
      "Dal 1° al 10 gennaio, aprile, luglio e ottobre: contributi di colf e badante",
      "Si pagano ogni tre mesi: a gennaio quelli di ottobre-dicembre dell'anno prima, poi ad aprile, luglio e ottobre. Fonte: INPS, pagamento dei contributi al lavoratore domestico."
     ],
     [
-     "Gennaio-febbraio: iscrizioni a scuola",
-     "Per le prime classi, dalla scuola dell'infanzia alle superiori, le date le fissa ogni anno una nota del Ministero dell'Istruzione: per l'anno 2026/2027 la nota è del 17 dicembre 2025 e le domande si sono aperte il 13 gennaio 2026. Per il nido decide il Comune: vedi la guida sulle iscrizioni. Fonte: Comune di Lecco, lettera alle famiglie del 22 dicembre 2025."
+     "Dal 12 gennaio al 16 febbraio 2027: iscrizioni a scuola",
+     "Per le prime classi, dalla scuola dell'infanzia alle superiori, le date le fissa ogni anno una nota del Ministero dell'Istruzione: per l'anno 2027/2028 la nota è del 22 dicembre 2026 e le domande si fanno dal 12 gennaio al 16 febbraio 2027. Per il nido decide il Comune: vedi la guida sulle iscrizioni. Fonte: Ministero dell'Istruzione e del Merito, Ufficio scolastico regionale per l'Umbria, pagina del 23 dicembre 2026."
+    ],
+    [
+     "Entro il 31 gennaio 2027: bonus mamme 2026, solo in un caso",
+     "La domanda per il bonus mamme del 2026 si è chiusa il 31 dicembre 2026: chi ha maturato il requisito a dicembre può farla fino al 31 gennaio 2027. Per il contributo del 2027 le date le darà l'INPS. Fonte: INPS, messaggio n. 3343 del 20 ottobre 2026."
+    ],
+    [
+     "Da aprile 2027: la ricarica della carta «Dedicata a te»",
+     "La lista delle famiglie che hanno la carta vale per il 2026 e per il 2027: la ricarica del 2027, di 500 euro, arriva da aprile 2027. Fonte: INPS, messaggio n. 2906 del 22 settembre 2026."
     ],
     [
      "Entro il 30 giugno: ISEE per gli arretrati dell'assegno unico",
@@ -1295,14 +1386,6 @@
     [
      "Entro 120 giorni da una nascita: bonus nuovi nati",
      "Se nasce o arriva in famiglia un figlio, la domanda per il bonus da 1.000 euro va fatta entro 120 giorni, altrimenti si perde. Fonte: INPS, Bonus nuovi nati."
-    ],
-    [
-     "Entro il 16 dicembre 2026: carta «Dedicata a te»",
-     "Se l'hai ricevuta, va usata la prima volta entro il 16 dicembre 2026, altrimenti si perde il contributo dell'anno. Fonte: INPS, messaggio n. 2906 del 22 settembre 2026."
-    ],
-    [
-     "Entro il 31 dicembre 2026: bonus mamme",
-     "La domanda per il bonus mamme del 2026 si fa entro il 31 dicembre 2026, o entro il 31 gennaio 2027 se il requisito arriva a dicembre. Fonte: INPS, circolare n. 106 del 16 ottobre 2026."
     ],
     [
      "Tutto l'anno: i documenti in scadenza",
@@ -1321,17 +1404,16 @@
    "checklist": [
     "ISEE nuovo presentato a gennaio",
     "Contributi di colf e badante: 10 gennaio, 10 aprile, 10 luglio, 10 ottobre",
-    "Iscrizioni scolastiche fra gennaio e febbraio",
+    "Iscrizioni scolastiche dal 12 gennaio al 16 febbraio 2027",
     "DSU entro il 30 giugno per gli arretrati dell'assegno unico",
     "730 inviato entro il 30 settembre",
     "Bonus nuovi nati entro 120 giorni dalla nascita",
-    "Bonus mamme 2026 chiesto entro il 31 dicembre",
+    "Bonus mamme 2026 chiesto entro il 31 gennaio 2027, se il requisito è arrivato a dicembre",
     "Scadenze di carte d'identità e passaporti di tutti in calendario"
    ],
    "fonti": [
     "SO-10",
     "SO-31",
-    "SO-30",
     "SO-18",
     "SO-09",
     "SO-16",
@@ -1340,11 +1422,14 @@
     "SO-29",
     "SO-19",
     "SO-40",
-    "SO-08"
+    "SO-08",
+    "SO-46",
+    "SO-47",
+    "SO-49"
    ],
-   "avvertenza": "Le date sono quelle in vigore a novembre 2026, ognuna con la sua fonte ufficiale. Molte cambiano ogni anno: ricontrolleremo la lista a gennaio 2027. Per il tuo caso fa fede l'ente che gestisce la scadenza.",
+   "avvertenza": "Le date sono quelle in vigore al 2 gennaio 2027, ognuna con la sua fonte ufficiale. Molte cambiano ogni anno: ricontrolleremo la lista a luglio 2027. Per il tuo caso fa fede l'ente che gestisce la scadenza.",
    "domanda": "Quali sono le scadenze di famiglia dell'anno",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "cartellina-di-famiglia",
     "isee-passo-passo",
@@ -2304,14 +2389,15 @@
    "slug": "il-bonus-per-luce-e-gas-va-chiesto",
    "gruppo": "soldi",
    "domanda": "Il bonus per luce e gas va chiesto?",
-   "risposta": "No: arriva in automatico in bolletta a chi presenta la DSU per l'ISEE e ha un ISEE entro la soglia, che nel 2026 è di 9.796 euro.",
+   "risposta": "No: arriva in automatico in bolletta a chi presenta la DSU per l'ISEE e ha un ISEE entro la soglia, che dal 2026 è di 9.796 euro.",
    "righe": [
     {
      "t": "Per le famiglie con almeno quattro figli a carico la soglia resta di 20.000 euro. Quella generale è salita da 9.530 a 9.796 euro dal 1° gennaio 2026.",
      "f": [
-      0
+      0,
+      1
      ],
-     "p": "Nuova soglia ISEE 9.796 euro dal 1° gennaio 2026 (prima 9.530); per i nuclei con almeno 4 figli a carico resta 20.000 euro."
+     "p": "Nuova soglia ISEE 9.796 euro dal 1° gennaio 2026 (prima 9.530); per i nuclei con almeno 4 figli a carico resta 20.000 euro. ARERA, requisiti (consultati il 2 gennaio 2027): ISEE «non è superiore a 9.796 euro»; «non è superiore a 20.000 euro» per le famiglie con almeno 4 figli a carico."
     },
     {
      "t": "Con la stessa DSU arrivano, insieme, anche i bonus per l'acqua e per i rifiuti.",
@@ -2355,6 +2441,12 @@
      "pagina": "Comunicato: soglia ISEE a 9.796 euro per i bonus sociali",
      "url": "https://www.arera.it/comunicati-stampa/dettaglio/bonus-sociali-arera-alza-a-9796-euro-la-soglia-isee-per-laccesso-alle-agevolazioni-per-acqua-luce-gas-e-rifiuti",
      "data": "2026-01-23"
+    },
+    {
+     "ente": "ARERA",
+     "pagina": "Bonus sociale per disagio economico: quali sono i requisiti",
+     "url": "https://www.arera.it/consumatori/bonus-sociale/bonus-sociale-per-disagio-economico/quali-sono-i-requisiti",
+     "data": "2027-01-02"
     }
    ]
   },
@@ -2379,7 +2471,7 @@
      "p": "Tutti i componenti del nucleo devono essere iscritti nell'Anagrafe della popolazione residente."
     },
     {
-     "t": "Nel 2026 le carte di Poste Italiane sono attive dal 4 novembre. Il primo acquisto va fatto entro il 16 dicembre 2026, altrimenti si perde il contributo; la ricarica del 2027 arriva da aprile.",
+     "t": "Le carte di Poste Italiane sono state attivate dal 4 novembre 2026, e il primo acquisto andava fatto entro il 16 dicembre 2026. La lista vale anche per il 2027: la ricarica del 2027, di altri 500 euro, arriva da aprile 2027.",
      "f": [
       0
      ],
@@ -2443,11 +2535,11 @@
      "p": "Ogni componente maggiorenne deve autorizzare la precompilazione accedendo con SPID, CIE o CNS, o in alternativa fornire elementi di riscontro."
     },
     {
-     "t": "Nel 2026 si dichiarano i redditi del 2024 e i patrimoni al 31 dicembre 2024.",
+     "t": "Nel 2027 si dichiarano i redditi del 2025 e i patrimoni al 31 dicembre 2025, con il modello di DSU aggiornato dal 1° gennaio 2027.",
      "f": [
-      1
+      2
      ],
-     "p": "«nel 2026 indicare i redditi percepiti nel 2024»; patrimonio mobiliare «al 31 dicembre 2024»."
+     "p": "Decreto n. 6 del 30 dicembre 2026: «entra in vigore a decorrere dal 1° gennaio 2027»; patrimonio mobiliare: «indicare il valore al 31 dicembre 2025»; redditi: «i redditi percepiti nel 2025»."
     }
    ],
    "guide": [
@@ -2477,6 +2569,12 @@
      "pagina": "DSU ISEE 2026: modulo e istruzioni per la compilazione",
      "url": "https://www.lavoro.gov.it/strumenti-e-servizi/isee-dsu-2026",
      "data": "pagina senza data"
+    },
+    {
+     "ente": "Ministero del Lavoro e delle Politiche Sociali",
+     "pagina": "Decreto n. 6 del 30 dicembre 2026: modello aggiornato della DSU, dal 1° gennaio 2027",
+     "url": "https://www.lavoro.gov.it/sites/default/files/documenti-pubblicita-legale/m_lps.AC3ZTO2.RD_DIPSOC(R).0000006.30-12-2026.pdf",
+     "data": "2026-12-30"
     }
    ]
   },
@@ -2606,14 +2704,15 @@
    "slug": "entro-quando-si-chiede-il-bonus-mamme-2026",
    "gruppo": "soldi",
    "domanda": "Entro quando si chiede il bonus mamme 2026?",
-   "risposta": "Entro il 31 dicembre 2026, all'INPS. Se il requisito arriva a dicembre 2026, c'è tempo fino al 31 gennaio 2027.",
+   "risposta": "Per il 2026 la domanda si è chiusa il 31 dicembre 2026. Solo chi ha maturato il requisito a dicembre 2026 può presentarla all'INPS entro il 31 gennaio 2027.",
    "righe": [
     {
-     "t": "Vale 60 euro al mese, fino a 720 euro, pagati in un'unica volta a dicembre.",
+     "t": "Vale 60 euro al mese, fino a 720 euro. Se l'INPS ha finito in tempo l'esame della domanda, è stato pagato in un'unica volta a dicembre 2026; altrimenti il pagamento parte da gennaio 2027.",
      "f": [
-      0
+      0,
+      1
      ],
-     "p": "60 euro al mese (prima 40), fino a un massimo di 720 euro; mensilità del 2026 pagate in un'unica soluzione a dicembre."
+     "p": "60 euro al mese (prima 40), fino a un massimo di 720 euro. Messaggio n. 3343: «La domanda deve essere presentata entro il 31 dicembre 2026»; se il requisito si perfeziona a dicembre 2026, «entro il 31 gennaio 2027»; mensilità pagate «in unica soluzione nel mese di dicembre 2026» se l'istruttoria è conclusa in tempo, altrimenti «a decorrere dal mese di gennaio 2027»."
     },
     {
      "t": "Spetta alle lavoratrici dipendenti o autonome con due figli, se il più piccolo ha meno di 10 anni, o con almeno tre figli, se il più piccolo ha meno di 18 anni, con un reddito da lavoro fino a 40.000 euro l'anno.",
@@ -2635,6 +2734,13 @@
       0
      ],
      "p": "Domanda online dalla pagina «Nuovo Bonus mamme 2026», o tramite Contact Center multicanale o patronati (circolare n. 106 del 16 ottobre 2026)."
+    },
+    {
+     "t": "Dal 2027 la legge di bilancio prevede un contributo nuovo, di 100 euro al mese pagati ogni tre mesi, per le madri lavoratrici dipendenti, escluse le domestiche, e autonome con due o più figli. Come e da quando si chiede lo dirà l'INPS.",
+     "f": [
+      2
+     ],
+     "p": "Ministero del Lavoro, 31 dicembre 2026: «Introduce, dal 2027, un contributo di 100 euro mensili, erogato trimestralmente dall'INPS»; madri lavoratrici dipendenti (escluse le domestiche) e autonome con due o più figli; limite di reddito di 40.000 euro, che non si applica con più di due figli."
     }
    ],
    "guide": [
@@ -2656,6 +2762,18 @@
      "pagina": "Nuovo Bonus mamme 2026: presentazione della domanda (circolare n. 106)",
      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.10.nuovo-bonus-mamme-2026-aggiornamenti.html",
      "data": "2026-10-19"
+    },
+    {
+     "ente": "INPS",
+     "pagina": "Messaggio n. 3343 del 20 ottobre 2026: Nuovo Bonus mamme 2026",
+     "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/10/Circolare_16395/Allegati/18016_Messaggio-numero-3343-del-20-10-2026.pdf",
+     "data": "2026-10-20"
+    },
+    {
+     "ente": "Ministero del Lavoro e delle Politiche Sociali",
+     "pagina": "Manovra 2027: le principali misure per lavoratori, imprese e famiglie",
+     "url": "https://www.lavoro.gov.it/notizie/pagine/manovra-2027-le-principali-misure-lavoratori-imprese-e-famiglie",
+     "data": "2026-12-31"
     }
    ]
   },

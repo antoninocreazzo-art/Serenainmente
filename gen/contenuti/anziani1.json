@@ -202,7 +202,7 @@
    "titolo": "A.C. 2789-A: testo del disegno di legge sui caregiver familiari proposto dalla Commissione Affari sociali",
    "tipo": "Documento istituzionale",
    "url": "https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.2789_A.19PDL0203840.pdf",
-   "nota": "È il testo esaminato dall'Aula: la Camera lo ha approvato con modifiche il 14 ottobre 2026 e ora è all'esame del Senato."
+   "nota": "È il testo esaminato dall'Aula: la Camera lo ha approvato con modifiche il 14 ottobre 2026 e il Senato in via definitiva il 23 dicembre 2026 (A.S. 2063). Oggi è la legge 29 dicembre 2026, n. 239: fa fede il testo in Gazzetta Ufficiale."
   },
   {
    "id": "AN-26",
@@ -251,6 +251,30 @@
    "titolo": "Intesa del 18 marzo 2026 (Rep. atti n. 29/CSR), che richiama la proroga di un anno del Piano nazionale della prevenzione vaccinale 2023-2025 (intesa del 18 dicembre 2025)",
    "tipo": "Documento istituzionale",
    "url": "https://www.statoregioni.it/media/eqpdiws2/p-3-csr-atto-rep-n29-18marzo2026.pdf"
+  },
+  {
+   "id": "AN-32",
+   "ente": "Conferenza Stato-Regioni",
+   "anno": 2026,
+   "titolo": "Intesa del 17 dicembre 2026 (Rep. atti n. 240/CSR) sul nuovo Calendario nazionale di vaccinazione e immunizzazione passiva 2026-2030; il Piano nazionale di prevenzione vaccinale 2023-2025 resta in vigore fino al nuovo piano",
+   "tipo": "Documento istituzionale",
+   "url": "https://www.statoregioni.it/it/conferenza-stato-regioni/sedute-2026/seduta-del-17-dicembre-2026/atti-del-17-dicembre-2026/rep-atti-n-240csr/"
+  },
+  {
+   "id": "AN-33",
+   "ente": "Gazzetta Ufficiale – Normattiva",
+   "anno": 2026,
+   "titolo": "Legge 29 dicembre 2026, n. 239, «Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari» (GU n. 301 del 29 dicembre 2026, in vigore dal 30 dicembre 2026; A.C. 2789, A.S. 2063)",
+   "tipo": "Norma",
+   "url": "https://www.normattiva.it/eli/id/2026/12/29/26G00255/ORIGINAL"
+  },
+  {
+   "id": "AN-34",
+   "ente": "INPS",
+   "anno": 2026,
+   "titolo": "Caregiver familiari: da lunedì 4 gennaio al via le domande (notizia del 31 dicembre 2026, circolare n. 135 del 31 dicembre 2026)",
+   "tipo": "Documento istituzionale",
+   "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.caregiver-familiari-da-luned-4-gennaio-al-via-le-domande.html"
   }
  ],
  "guide": [
@@ -363,6 +387,13 @@
     []
    ],
    "data": "2026-11-13",
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "aggiunto che il 17 dicembre 2026 Stato e Regioni hanno approvato il nuovo calendario nazionale delle vaccinazioni 2026-2030 (intesa Rep. atti n. 240/CSR); tolto l'anno di nascita del 2026 per lo pneumococco in Lombardia."
+    ]
+   ],
    "titolo": "Antinfluenzale, pneumococco, herpes zoster e tetano dai 65 anni: cosa è gratis e dove farli",
    "titolo_seo": "Vaccini per gli over 65: quali sono gratis e dove farli",
    "sommario": "Influenza, pneumococco, herpes zoster, il richiamo del tetano, il COVID-19: cosa prevede il calendario nazionale per chi ha compiuto 65 anni, cosa offrono gratis alcune Regioni e dove si fanno. Quali fare, e quando, lo decidete con il medico di famiglia.",
@@ -370,7 +401,7 @@
    "serve": "La tessera sanitaria; le vaccinazioni già fatte, se le avete annotate",
    "perche_titolo": "Da sapere prima",
    "perche": [
-    "Il calendario nazionale delle vaccinazioni è quello del 2023-2025, prorogato di un anno con un'intesa tra Stato e Regioni. Per le persone anziane prevede la vaccinazione contro lo pneumococco e quella contro l'herpes zoster (il «fuoco di Sant'Antonio») a partire dall'anno in cui si compiono 65 anni, e un richiamo contro difterite, tetano e pertosse ogni 10 anni. Per l'influenza vale la circolare che il Ministero della Salute pubblica ogni anno: quella per la stagione 2026-2027 è del 23 giugno 2026.",
+    "Il calendario nazionale delle vaccinazioni in uso nel 2026 è quello del 2023-2025, prorogato di un anno con un'intesa tra Stato e Regioni. Il 17 dicembre 2026 Stato e Regioni hanno approvato un nuovo calendario, per gli anni 2026-2030: le Regioni aggiorneranno la loro offerta, e cosa cambia nella vostra ve lo dicono la ASL o il medico di famiglia. Il calendario 2023-2025, per le persone anziane, prevede la vaccinazione contro lo pneumococco e quella contro l'herpes zoster (il «fuoco di Sant'Antonio») a partire dall'anno in cui si compiono 65 anni, e un richiamo contro difterite, tetano e pertosse ogni 10 anni. Per l'influenza vale la circolare che il Ministero della Salute pubblica ogni anno: quella per la stagione 2026-2027 è del 23 giugno 2026.",
     "Le Regioni organizzano l'offerta e qualche dettaglio cambia da una all'altra. Qui trovi le regole comuni e, come esempi, quelle di Lombardia, Toscana, Sicilia e Piemonte. Quali vaccinazioni fare, in che ordine, e se c'è un motivo per rimandarne una, lo decide il medico di famiglia, che conosce la storia di tuo padre o di tua madre."
    ],
    "tabella": {
@@ -419,7 +450,7 @@
     ],
     [
      "Pneumococco",
-     "Il calendario la offre a partire dall'anno in cui si compiono 65 anni. In Lombardia è gratuita per chi ha 65 anni o più: nel 2026, per chi è nato entro il 31 dicembre 1961. Il medico vi dice se è già stata fatta e se serve."
+     "Il calendario la offre a partire dall'anno in cui si compiono 65 anni. In Lombardia è gratuita per chi ha 65 anni o più, a partire dall'anno in cui li compie. Il medico vi dice se è già stata fatta e se serve."
     ],
     [
      "Herpes zoster",
@@ -467,11 +498,12 @@
     "AN-06",
     "AN-07",
     "AN-08",
-    "AN-09"
+    "AN-09",
+    "AN-32"
    ],
-   "avvertenza": "Informazioni generali tratte dal calendario nazionale delle vaccinazioni e dalle pagine delle Regioni Lombardia, Toscana, Sicilia e Piemonte, aggiornate a novembre 2026. Offerta, età e date cambiano da Regione a Regione e da una stagione all'altra: ricontrolleremo a gennaio 2027 e prima della prossima campagna antinfluenzale. Quali vaccinazioni fare, e quando, lo decide il medico di famiglia.",
+   "avvertenza": "Informazioni generali tratte dal calendario nazionale delle vaccinazioni e dalle pagine delle Regioni Lombardia, Toscana, Sicilia e Piemonte, aggiornate a novembre 2026 e ricontrollate il 2 gennaio 2027. Offerta, età e date cambiano da Regione a Regione e da una stagione all'altra, e il nuovo calendario 2026-2030 porterà altre novità: ricontrolleremo a luglio 2027, prima della prossima campagna antinfluenzale. Quali vaccinazioni fare, e quando, lo decide il medico di famiglia.",
    "domanda": "Quali vaccini sono gratis per chi ha 65 anni",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "strumento": "preparo",
    "chiavi_ricerca": "vaccino vaccini vaccinazione vaccinazioni over 65 sessantacinque anni anziani influenza antinfluenzale antinfluenza pneumococco antipneumococco herpes zoster fuoco di sant'antonio tetano covid gratis gratuito gratuita nonno nonna mamma papà",
    "correlate": [
@@ -1006,15 +1038,22 @@
     []
    ],
    "data": "2026-11-13",
-   "titolo": "Il caregiver familiare: chi è per la legge, i diritti di oggi e la legge in discussione",
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "aggiornata con la legge 29 dicembre 2026, n. 239 sui caregiver familiari (Gazzetta Ufficiale n. 301 del 29 dicembre 2026) e con la notizia INPS del 31 dicembre 2026 sulle domande di riconoscimento dal 4 gennaio 2027; il tetto del congedo straordinario indicato come dato del 2026."
+    ]
+   ],
+   "titolo": "Il caregiver familiare: chi è per la legge, i diritti di oggi e la legge nuova",
    "titolo_seo": "Caregiver familiare: diritti, congedo straordinario e nuova legge",
-   "sommario": "Chi si prende cura di un genitore con una disabilità grave ha già alcuni diritti sul lavoro: i permessi della legge 104 e il congedo straordinario pagato, fino a due anni. Una legge nuova sui caregiver è in Parlamento: cosa prevede e perché, oggi, non vale ancora.",
+   "sommario": "Chi si prende cura di un genitore con una disabilità grave ha già alcuni diritti sul lavoro: i permessi della legge 104 e il congedo straordinario pagato, fino a due anni. Dal 30 dicembre 2026 c'è anche una legge sui caregiver: dal 4 gennaio 2027 il riconoscimento si chiede all'INPS, e per chi assiste di più è previsto un contributo.",
    "tempo": "15 minuti per orientarsi; le domande si fanno all'INPS o con un patronato",
    "serve": "Il verbale di disabilità grave del genitore; SPID, CIE o CNS, oppure un patronato",
    "perche_titolo": "Da sapere prima",
    "perche": [
-    "Per la legge di oggi il caregiver familiare è chi assiste e si prende cura del coniuge, della persona unita civilmente o del convivente di fatto, di un familiare o di un affine entro il secondo grado, e in alcuni casi entro il terzo. La persona assistita, per malattia, infermità o disabilità, non è autosufficiente e ha una disabilità grave riconosciuta con la legge 104, oppure riceve l'indennità di accompagnamento. La definizione è nella legge 205 del 2017, articolo 1, comma 255.",
-    "I diritti concreti oggi in vigore, per chi lavora come dipendente, sono soprattutto i permessi della legge 104 e il congedo straordinario. Una legge che riconosce e tutela i caregiver è stata approvata dalla Camera il 14 ottobre 2026 ed è all'esame del Senato: finché non sarà approvata anche lì e pubblicata in Gazzetta Ufficiale, non è in vigore."
+    "Per la legge il caregiver familiare è una persona maggiorenne che assiste e si prende cura del coniuge, della persona unita civilmente o del convivente di fatto, di un figlio, di un parente o di un affine entro il secondo grado, e in alcuni casi entro il terzo. La persona assistita ha una disabilità grave riconosciuta con la legge 104, oppure riceve l'indennità di accompagnamento, oppure è riconosciuta non autosufficiente. La definizione è nella legge 239 del 29 dicembre 2026, articolo 2, che ha preso il posto di quella del 2017.",
+    "I diritti concreti sul lavoro, per chi è dipendente, restano soprattutto i permessi della legge 104 e il congedo straordinario. La legge sui caregiver è in vigore dal 30 dicembre 2026: dal 4 gennaio 2027, sul sito dell'INPS, si chiede il riconoscimento di caregiver. Il riconoscimento da solo non dà diritto al contributo economico."
    ],
    "passi": [
     [
@@ -1039,7 +1078,7 @@
     ],
     [
      "Quanto si prende",
-     "L'indennità è pari all'ultima retribuzione, calcolata sulle voci fisse e continuative, entro un tetto che cambia ogni anno: per il 2026 l'indennità massima è di 43.486 euro all'anno, cioè 119,14 euro al giorno. Il periodo è coperto da contributi figurativi, validi per la pensione, ma non fa maturare ferie, tredicesima e TFR. Di norma la paga il datore di lavoro, che poi la recupera dall'INPS."
+     "L'indennità è pari all'ultima retribuzione, calcolata sulle voci fisse e continuative, entro un tetto che cambia ogni anno: per il 2026 l'indennità massima era di 43.486 euro all'anno, cioè 119,14 euro al giorno; il tetto del 2027 lo pubblica l'INPS a inizio anno. Il periodo è coperto da contributi figurativi, validi per la pensione, ma non fa maturare ferie, tredicesima e TFR. Di norma la paga il datore di lavoro, che poi la recupera dall'INPS."
     ],
     [
      "Chi non può averlo",
@@ -1050,8 +1089,16 @@
      "Online sul sito dell'INPS, con un patronato, oppure chiamando il Contact Center: 803 164 da rete fissa, 06 164 164 da cellulare. Il congedo decorre dalla data della domanda. Ogni variazione va comunicata subito all'INPS e al datore di lavoro."
     ],
     [
-     "La legge in discussione: cosa prevede",
-     "Il testo approvato dalla Camera, con modifiche, il 14 ottobre 2026 (A.C. 2789, ora al Senato come A.S. 2163) prevede, tra l'altro: il riconoscimento del caregiver attraverso una piattaforma dell'INPS; fino a tre caregiver per ogni persona assistita; un contributo per il caregiver «prevalente», con un ISEE fino a 25.000 euro e un reddito da lavoro non oltre 3.000 euro lordi all'anno, fino a 1.200 euro a trimestre nei limiti delle risorse; più flessibilità di orario e di lavoro agile. Nel testo della Commissione, prima delle modifiche dell'Aula, il caregiver «prevalente» è chi convive con la persona e la assiste per almeno 91 ore a settimana, e il contributo parte dal 2027. Il Senato può ancora cambiare il testo: fino all'approvazione definitiva, niente di questo si può chiedere."
+     "Il riconoscimento di caregiver, dal 4 gennaio 2027",
+     "La domanda si fa online, sulla piattaforma dell'INPS, con l'identità digitale. La presenta la persona assistita, oppure il tutore o l'amministratore di sostegno; per un figlio minorenne, un genitore. Si possono indicare fino a tre caregiver, che devono accettare. Chi non vive con la persona assistita deve abitare nello stesso Comune, in un Comune vicino o entro 40 chilometri. Il riconoscimento si conclude entro 30 giorni."
+    ],
+    [
+     "Il contributo per il caregiver «prevalente»",
+     "È previsto dal 2027 per il caregiver che vive con la persona non autosufficiente e la assiste per almeno 91 ore a settimana, se non lavora o ha un reddito da lavoro non oltre 3.000 euro lordi all'anno, e ha un ISEE fino a 25.000 euro. Arriva fino a 1.200 euro a trimestre, nei limiti delle risorse, ed è più basso con un ISEE sopra 15.000 euro. L'importo di ogni trimestre e il modo di pagarlo li fissano decreti che devono ancora uscire: segui le notizie dell'INPS."
+    ],
+    [
+     "Sul lavoro",
+     "La legge prevede anche che il caregiver che lavora come dipendente, vive con la persona e la assiste per almeno 30 ore a settimana possa chiedere al datore di lavoro orari più flessibili, il lavoro agile e la precedenza per il part-time. I colleghi dello stesso datore di lavoro possono cedergli giorni di riposo e di ferie."
     ],
     [
      "Dove farsi aiutare",
@@ -1059,7 +1106,7 @@
     ]
    ],
    "errori": [
-    "Credere che il contributo per i caregiver si possa già chiedere: la legge è ancora in Parlamento.",
+    "Pensare che il riconoscimento di caregiver dia subito il contributo: servono altri requisiti, e mancano i decreti che fissano l'importo.",
     "Chiedere il congedo straordinario senza convivere: per figli e fratelli la convivenza è un requisito.",
     "Pensare di avere due anni per ogni familiare: il limite vale per tutta la vita lavorativa.",
     "Dimenticare di comunicare le variazioni all'INPS e al datore di lavoro."
@@ -1072,19 +1119,18 @@
     "Domanda di congedo presentata",
     "Datore di lavoro avvisato",
     "Aiuti del Comune chiesti ai servizi sociali",
-    "Esame della legge sui caregiver da seguire"
+    "Riconoscimento di caregiver chiesto all'INPS, se serve"
    ],
    "fonti": [
-    "AN-23",
+    "AN-33",
+    "AN-34",
     "AN-26",
     "AN-22",
-    "AN-24",
-    "AN-25",
     "AN-21"
    ],
-   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS, dai documenti della Camera dei deputati e dalla guida ai servizi del Comune di Livorno, aggiornate al 13 novembre 2026. Gli importi del congedo cambiano ogni anno: ricontrolleremo a gennaio 2027, e prima se la legge sui caregiver verrà approvata. Non è una consulenza: per il vostro caso rivolgetevi a un patronato, all'ufficio del personale o all'INPS.",
+   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS, dalla legge 29 dicembre 2026, n. 239, pubblicata in Gazzetta Ufficiale, e dalla guida ai servizi del Comune di Livorno, ricontrollate il 2 gennaio 2027. Gli importi del congedo cambiano ogni anno e per il contributo ai caregiver mancano ancora i decreti: ricontrolleremo a luglio 2027, e prima se l'INPS pubblica le regole del contributo. Non è una consulenza: per il vostro caso rivolgetevi a un patronato, all'ufficio del personale o all'INPS.",
    "domanda": "Quali diritti ha chi assiste un genitore",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "strumento": "gestionale",
    "chiavi_ricerca": "caregiver familiare familiari assistere genitore che assiste congedo straordinario due anni 2 anni retribuito pagato aspettativa lavoro convivenza contributo bonus caregiver 400 euro legge ddl senato camera diritti figlio figlia",
    "correlate": [
@@ -1351,7 +1397,7 @@
      "p": "Nota 12: offrire la vaccinazione con priorità ai soggetti a rischio dai 18 anni e ogni anno alla coorte dei 65enni."
     },
     {
-     "t": "In Lombardia, per esempio, nel 2026 è gratuita per chi è nato entro il 31 dicembre 1961, cioè per chi ha 65 anni o più. Si fa in due volte, a due mesi di distanza.",
+     "t": "In Lombardia, per esempio, è gratuita per chi ha 65 anni o più. Si fa in due volte, a due mesi di distanza.",
      "f": [
       1
      ],
@@ -1407,7 +1453,7 @@
      "p": "Nota 2: vaccino coniugato (PCV) «a partire dalla coorte dei 65enni»."
     },
     {
-     "t": "In Lombardia nel 2026 è gratuito per chi è nato entro il 31 dicembre 1961. Chi in passato ha ricevuto un vaccino diverso contro lo pneumococco verifica con il medico di famiglia o con il centro vaccinale.",
+     "t": "In Lombardia è gratuito per chi ha 65 anni o più. Chi in passato ha ricevuto un vaccino diverso contro lo pneumococco verifica con il medico di famiglia o con il centro vaccinale.",
      "f": [
       1
      ],
@@ -1880,7 +1926,7 @@
    "risposta": "Sì. Chi lavora come dipendente, ha diritto al congedo e assiste un familiare con disabilità grave riconosciuta riceve un'indennità pari all'ultima retribuzione, entro un tetto che cambia ogni anno.",
    "righe": [
     {
-     "t": "Per il 2026 l'indennità massima è di 43.486 euro all'anno, cioè 119,14 euro al giorno. Il periodo è coperto da contributi figurativi, validi per la pensione; non fa maturare ferie, tredicesima e TFR.",
+     "t": "Per il 2026 l'indennità massima era di 43.486 euro all'anno, cioè 119,14 euro al giorno; il tetto del 2027 lo pubblica l'INPS a inizio anno. Il periodo è coperto da contributi figurativi, validi per la pensione; non fa maturare ferie, tredicesima e TFR.",
      "f": [
       0
      ],
@@ -1987,14 +2033,14 @@
    "slug": "caregiver-familiare-chi-e",
    "gruppo": "anziani",
    "domanda": "Chi è il caregiver familiare per la legge?",
-   "risposta": "È chi assiste e si prende cura di un familiare non autosufficiente: il coniuge, la persona unita civilmente o il convivente di fatto, un parente o un affine entro il secondo grado, e in alcuni casi entro il terzo.",
+   "risposta": "È una persona maggiorenne che assiste e si prende cura di un familiare con disabilità grave, con l'indennità di accompagnamento o non autosufficiente: il coniuge, la persona unita civilmente o il convivente di fatto, un figlio, un parente o un affine entro il secondo grado, e in alcuni casi entro il terzo.",
    "righe": [
     {
-     "t": "La definizione oggi in vigore è nella legge 205 del 2017, articolo 1, comma 255. La persona assistita, per malattia, infermità o disabilità, anche croniche o degenerative, non è autosufficiente e ha una disabilità grave riconosciuta con la legge 104, oppure riceve l'indennità di accompagnamento.",
+     "t": "La definizione è nella legge 239 del 29 dicembre 2026, articolo 2, che ha preso il posto di quella della legge 205 del 2017. La persona assistita ha una disabilità grave riconosciuta con la legge 104, oppure riceve l'indennità di accompagnamento, oppure è riconosciuta non autosufficiente.",
      "f": [
       0
      ],
-     "p": "«Si definisce caregiver familiare la persona che assiste e si prende cura del coniuge, dell'altra parte dell'unione civile… o del convivente di fatto… di un familiare o di un affine entro il secondo grado ovvero, nei soli casi indicati dall'articolo 33, comma 3, della legge 104… di un familiare entro il terzo grado che… non sia autosufficiente… sia riconosciuto invalido… ai sensi dell'articolo 3, comma 3, della legge 104 o sia titolare di indennità di accompagnamento»."
+     "p": "Legge 239/2026, art. 2: caregiver familiare è «la persona maggiore di età che assiste e si prende cura del figlio o di un altro parente entro il secondo grado», del coniuge, della parte dell'unione civile, del convivente di fatto o di un affine entro il secondo grado (entro il terzo nei casi dell'art. 33, c. 3, legge 104); persona assistita con disabilità grave (art. 3, c. 3, legge 104), indennità di accompagnamento o non autosufficienza certificata. Art. 17: abrogato l'art. 1, comma 255, della legge 205/2017."
     },
     {
      "t": "Per chi lavora come dipendente, i diritti di oggi sono soprattutto i tre giorni di permesso al mese della legge 104 e il congedo straordinario pagato, fino a due anni.",
@@ -2005,11 +2051,12 @@
      "p": "INPS: tre giorni di permesso retribuito al mese; congedo straordinario fino a due anni nella vita lavorativa."
     },
     {
-     "t": "Una nuova legge sui caregiver è stata approvata dalla Camera il 14 ottobre 2026 ed è all'esame del Senato: non è ancora in vigore.",
+     "t": "La legge è in vigore dal 30 dicembre 2026: dal 4 gennaio 2027 il riconoscimento di caregiver si chiede online all'INPS. Il riconoscimento da solo non dà il contributo economico.",
      "f": [
+      0,
       3
      ],
-     "p": "A.S. 2163 (A.C. 2789) approvato dalla Camera in prima lettura, con modifiche, il 14 ottobre 2026; all'esame del Senato."
+     "p": "Legge 29 dicembre 2026, n. 239, GU n. 301 del 29 dicembre 2026, in vigore dal 30 dicembre 2026. INPS, 31 dicembre 2026: domande di riconoscimento dal 4 gennaio 2027; il riconoscimento «non comporta automaticamente il diritto al contributo economico»."
     }
    ],
    "guide": [
@@ -2019,10 +2066,10 @@
    "chiavi": "caregiver familiare chi è definizione legge 205 comma 255",
    "fonti": [
     {
-     "ente": "Camera dei deputati · Servizio Studi",
-     "pagina": "Dossier sull'A.C. 2789-A, con la definizione in vigore (legge 205/2017, art. 1, comma 255)",
-     "url": "https://documenti.camera.it/leg19/dossier/testi/AS0489a.htm",
-     "data": "2026-10-01"
+     "ente": "Gazzetta Ufficiale · Normattiva",
+     "pagina": "Legge 29 dicembre 2026, n. 239: riconoscimento e tutela dei caregiver familiari",
+     "url": "https://www.normattiva.it/eli/id/2026/12/29/26G00255/ORIGINAL",
+     "data": "2026-12-29"
     },
     {
      "ente": "INPS",
@@ -2037,10 +2084,10 @@
      "data": "2026-10-21"
     },
     {
-     "ente": "Camera dei deputati",
-     "pagina": "Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari",
-     "url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
-     "data": "2026-10-30"
+     "ente": "INPS",
+     "pagina": "Caregiver familiari: da lunedì 4 gennaio al via le domande",
+     "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.caregiver-familiari-da-luned-4-gennaio-al-via-le-domande.html",
+     "data": "2026-12-31"
     }
    ],
    "c": "anziano",
@@ -2050,25 +2097,24 @@
    "slug": "contributo-caregiver-si-puo-chiedere",
    "gruppo": "anziani",
    "domanda": "Il contributo per i caregiver si può già chiedere?",
-   "risposta": "No, non ancora. La legge che lo prevede è stata approvata dalla Camera il 14 ottobre 2026 ed è all'esame del Senato: entrerà in vigore solo dopo l'approvazione definitiva e la pubblicazione in Gazzetta Ufficiale.",
+   "risposta": "Non ancora del tutto. Dal 4 gennaio 2027 all'INPS si chiede il riconoscimento di caregiver, ma il riconoscimento da solo non dà il contributo: l'importo di ogni trimestre e il modo di pagarlo li fissano decreti che devono ancora uscire.",
    "righe": [
     {
-     "t": "Nel testo esaminato dalla Camera il contributo è per il caregiver «prevalente», che convive con la persona e la assiste per almeno 91 ore a settimana, con un ISEE fino a 25.000 euro e un reddito da lavoro non oltre 3.000 euro lordi all'anno. L'importo arriva fino a 1.200 euro a trimestre, dal 2027, nei limiti delle risorse.",
+     "t": "Il contributo è per il caregiver «prevalente», che vive con la persona non autosufficiente e la assiste per almeno 91 ore a settimana, con un ISEE fino a 25.000 euro e senza lavoro, o con un reddito da lavoro non oltre 3.000 euro lordi all'anno. L'importo arriva fino a 1.200 euro a trimestre, dal 2027, nei limiti delle risorse, ed è più basso con un ISEE sopra 15.000 euro.",
      "f": [
-      0,
-      1
+      0
      ],
-     "p": "Caregiver prevalente: 91 ore o più, convivente. Contributo dal 2027 con ISEE non superiore a 25.000 euro e reddito da lavoro non oltre 3.000 euro lordi annui; limite di 1.200 euro trimestrali pro capite e tetto annuo di spesa."
+     "p": "Legge 239/2026: caregiver prevalente convivente, con carico di assistenza pari o superiore a 91 ore settimanali (art. 2, c. 5); contributo dal 2027 con ISEE non superiore a 25.000 euro e reddito da lavoro non superiore a 3.000 euro lordi annui; importo trimestrale fissato con decreto, fino a 1.200 euro; ridotto in proporzione per ISEE fra 15.000 e 25.000 euro (art. 14); modalità di erogazione con decreto del Ministro del lavoro (art. 14)."
     },
     {
-     "t": "Il riconoscimento passerebbe da una piattaforma dell'INPS che, secondo il testo, dovrebbe essere pronta entro il 2 gennaio 2027.",
+     "t": "La domanda di riconoscimento si fa online, sulla piattaforma dell'INPS: la presenta la persona assistita, o chi la rappresenta, e indica fino a tre caregiver.",
      "f": [
       1
      ],
-     "p": "L'INPS riconosce la qualifica tramite una piattaforma informatica da rendere disponibile entro il 2 gennaio 2027."
+     "p": "INPS, 31 dicembre 2026: dal 4 gennaio 2027 domanda telematica di riconoscimento, presentata dalla persona assistita o da chi la rappresenta; designazione di fino a tre caregiver; circolare n. 135 del 31 dicembre 2026."
     },
     {
-     "t": "Il Senato può ancora cambiare il testo. Oggi, per chi lavora come dipendente, restano i permessi della legge 104 e il congedo straordinario.",
+     "t": "Intanto, per chi lavora come dipendente, restano i permessi della legge 104 e il congedo straordinario.",
      "f": [],
      "p": ""
     }
@@ -2080,16 +2126,16 @@
    "chiavi": "contributo caregiver bonus caregiver 400 euro 1200 euro legge ddl senato quando domanda inps",
    "fonti": [
     {
-     "ente": "Camera dei deputati",
-     "pagina": "A.C. 2789-A: testo del disegno di legge sui caregiver familiari",
-     "url": "https://documenti.camera.it/leg19/pdl/pdf/leg.19.pdl.camera.2789_A.19PDL0203840.pdf",
-     "data": "2026-10-01"
+     "ente": "Gazzetta Ufficiale · Normattiva",
+     "pagina": "Legge 29 dicembre 2026, n. 239: riconoscimento e tutela dei caregiver familiari",
+     "url": "https://www.normattiva.it/eli/id/2026/12/29/26G00255/ORIGINAL",
+     "data": "2026-12-29"
     },
     {
-     "ente": "Camera dei deputati",
-     "pagina": "Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari",
-     "url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
-     "data": "2026-10-30"
+     "ente": "INPS",
+     "pagina": "Caregiver familiari: da lunedì 4 gennaio al via le domande",
+     "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.caregiver-familiari-da-luned-4-gennaio-al-via-le-domande.html",
+     "data": "2026-12-31"
     }
    ],
    "c": "anziano",

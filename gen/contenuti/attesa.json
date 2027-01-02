@@ -316,9 +316,17 @@
    "id": "AT-40",
    "ente": "Ministero della Salute – Gazzetta Ufficiale",
    "anno": 2026,
-   "titolo": "DPCM 7 agosto 2026 e DM 3 agosto 2026: aggiornamento dei Livelli essenziali di assistenza, anche per il controllo della gravidanza (Gazzetta Ufficiale n. 227 del 30 settembre 2026)",
+   "titolo": "DPCM 7 agosto 2026 (art. 6 e allegato E) e DM 3 agosto 2026 (art. 10 e allegato T): aggiornamento dei Livelli essenziali di assistenza, anche per il controllo della gravidanza (Gazzetta Ufficiale n. 227 del 30 settembre 2026)",
    "tipo": "Norma",
    "url": "https://www.gazzettaufficiale.it/eli/gu/2026/09/30/227/sg/pdf"
+  },
+  {
+   "id": "AT-41",
+   "ente": "Ministero del Lavoro e delle Politiche Sociali",
+   "anno": 2026,
+   "titolo": "Manovra 2027: le principali misure per lavoratori, imprese e famiglie (notizia del 31 dicembre 2026 sulla legge 30 dicembre 2026, n. 242)",
+   "tipo": "Documento istituzionale",
+   "url": "https://www.lavoro.gov.it/notizie/pagine/manovra-2027-le-principali-misure-lavoratori-imprese-e-famiglie"
   }
  ],
  "guide": [
@@ -388,9 +396,9 @@
     "AT-12",
     "AT-40"
    ],
-   "avvertenza": "Informazioni generali aggiornate a novembre 2026, tratte da un opuscolo dell'Istituto Superiore di Sanità sui Livelli essenziali di assistenza, dalle pagine delle Regioni Lombardia e Toscana e dalla carta dei servizi di un ospedale pubblico. L'elenco nazionale degli esami gratuiti è stato aggiornato con decreti pubblicati nella Gazzetta Ufficiale del 30 settembre 2026 e ogni Regione lo organizza a modo suo: ricontrolleremo a gennaio le novità per la gravidanza. Per il tuo caso chiedi al consultorio o a chi ti segue. Quali esami fare, e quando, lo decide con te il medico o l'ostetrica.",
+   "avvertenza": "Informazioni generali aggiornate a novembre 2026 e ricontrollate a gennaio 2027, tratte da un opuscolo dell'Istituto Superiore di Sanità sui Livelli essenziali di assistenza, dalle pagine delle Regioni Lombardia e Toscana e dalla carta dei servizi di un ospedale pubblico. L'elenco nazionale degli esami gratuiti è stato aggiornato con decreti pubblicati nella Gazzetta Ufficiale del 30 settembre 2026 e ogni Regione lo organizza a modo suo: le novità per la gravidanza sono negli allegati dei decreti, che ricontrolleremo entro luglio 2027. Per il tuo caso chiedi al consultorio o a chi ti segue. Quali esami fare, e quando, lo decide con te il medico o l'ostetrica.",
    "domanda": "Quali esami in gravidanza sono gratis",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "per": [
     "bambino",
     [
@@ -1143,16 +1151,23 @@
    "categoria": "Organizzarsi",
    "argomento": "attesa",
    "data": "2026-11-13",
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "aggiunte le novità della legge di bilancio 2027 (legge n. 242 del 30 dicembre 2026), dalla notizia del Ministero del Lavoro del 31 dicembre 2026: bonus per le lavoratrici madri da 100 euro al mese e fondo «Valore nuovi nati»; aggiornata la scadenza del bonus mamme 2026 (pagina INPS)."
+    ]
+   ],
    "titolo": "Bonus e aiuti per la nascita nel 2026: quali sono e a chi si chiedono",
    "titolo_seo": "Bonus nascita 2026: nuovi nati, assegni, aiuti",
-   "sommario": "Gli aiuti per chi ha un figlio nel 2026, solo quelli confermati dall'INPS: il bonus nuovi nati da 1.000 euro, l'Assegno unico, l'assegno di maternità dei Comuni e quello dello Stato, il bonus mamme. Per ognuno, chi lo chiede ed entro quando.",
+   "sommario": "Gli aiuti per chi ha un figlio, solo quelli confermati dall'INPS e dal Ministero del Lavoro: il bonus nuovi nati da 1.000 euro, l'Assegno unico, l'assegno di maternità dei Comuni e quello dello Stato, il bonus mamme. Per ognuno, chi lo chiede ed entro quando. E le novità della legge di bilancio 2027.",
    "tempo": "Mezz'ora per capire quali ti spettano, poi una domanda per ciascuno",
    "serve": "ISEE per i minorenni; SPID, CIE o CNS; il codice fiscale del bambino",
    "strumento": "gestionale",
    "perche_titolo": "Chi ne ha diritto",
    "tabella": {
     "pila": true,
-    "titolo": "Gli aiuti per la nascita nel 2026",
+    "titolo": "Gli aiuti per la nascita: le regole del 2026 e le novità del 2027",
     "colonne": [
      "Aiuto",
      "Per chi",
@@ -1182,7 +1197,12 @@
      [
       "Bonus mamme 2026",
       "Madri che lavorano con due figli (il più piccolo sotto i 10 anni) o con tre o più (il più piccolo sotto i 18), con un reddito da lavoro fino a 40.000 euro",
-      "31 dicembre 2026"
+      "31 dicembre 2026; 31 gennaio 2027 se il diritto è nato a dicembre 2026"
+     ],
+     [
+      "Bonus lavoratrici madri dal 2027: 100 euro al mese",
+      "Madri che lavorano, dipendenti (non domestiche) o autonome, con due figli (il più piccolo sotto i 10 anni) e un reddito fino a 40.000 euro, o con tre o più (il più piccolo sotto i 18), senza limite di reddito",
+      "Le istruzioni le pubblica l'INPS"
      ]
     ]
    },
@@ -1193,7 +1213,7 @@
    "passi": [
     [
      "Bonus nuovi nati: 1.000 euro",
-     "Per i bambini nati, adottati o in affido preadottivo dal 1° gennaio 2025 l'INPS paga 1.000 euro una volta sola, se l'ISEE riferito al bambino non supera 40.000 euro; nel calcolo non si conta l'Assegno unico. La domanda la fa un genitore, una per ogni figlio, entro 120 giorni dalla nascita: online, con il Contact Center o con un patronato. Dopo i 120 giorni non si può più chiedere."
+     "Per i bambini nati, adottati o in affido preadottivo dal 1° gennaio 2025 l'INPS paga 1.000 euro una volta sola, se l'ISEE riferito al bambino non supera 40.000 euro; nel calcolo non si conta l'Assegno unico. La domanda la fa un genitore, una per ogni figlio, entro 120 giorni dalla nascita: online, con il Contact Center o con un patronato. Dopo i 120 giorni non si può più chiedere. Nel 2026 il servizio online è partito ad aprile, e per chi era nato prima l'INPS ha fissato un termine apposito: se all'inizio dell'anno il servizio non è ancora aperto, controlla la pagina dell'INPS."
     ],
     [
      "Assegno unico",
@@ -1201,7 +1221,7 @@
     ],
     [
      "Assegno di maternità dei Comuni",
-     "È per le madri che non hanno una tutela previdenziale per la maternità, o ne hanno una bassa, entro limiti di reddito fissati ogni anno. Serve la residenza nel Comune e, per chi è straniera, un titolo di soggiorno. Si chiede al Comune di residenza entro sei mesi dalla nascita, e lo paga l'INPS. Per i figli nati nel 2026, se spetta per intero, vale 413,10 euro al mese per cinque mesi, cioè 2.065,50 euro, con un ISEE fino a 20.668,26 euro. Importo e soglia cambiano ogni anno: per il tuo caso chiedi al Comune."
+     "È per le madri che non hanno una tutela previdenziale per la maternità, o ne hanno una bassa, entro limiti di reddito fissati ogni anno. Serve la residenza nel Comune e, per chi è straniera, un titolo di soggiorno. Si chiede al Comune di residenza entro sei mesi dalla nascita, e lo paga l'INPS. Per i figli nati nel 2026, se spetta per intero, vale 413,10 euro al mese per cinque mesi, cioè 2.065,50 euro, con un ISEE fino a 20.668,26 euro. Importo e soglia cambiano ogni anno: quelli per i nati nel 2027 vengono pubblicati in Gazzetta Ufficiale a inizio anno. Per il tuo caso chiedi al Comune."
     ],
     [
      "Assegno di maternità dello Stato",
@@ -1209,7 +1229,15 @@
     ],
     [
      "Bonus mamme 2026",
-     "Se lavori, come dipendente o in proprio, e hai due figli con il più piccolo sotto i 10 anni, oppure tre o più figli con il più piccolo sotto i 18, e il tuo reddito da lavoro non supera 40.000 euro l'anno, per il 2026 l'INPS paga 60 euro per ogni mese di lavoro, fino a 12 mesi, in una sola volta. Sono escluse le lavoratrici domestiche. Le madri di tre o più figli non lo ricevono nei mesi in cui hanno un contratto a tempo indeterminato: conta il contratto, non l'aver chiesto l'esonero dai contributi. La domanda va fatta entro il 31 dicembre 2026, oppure entro il 31 gennaio 2027 se il diritto nasce a dicembre. Le altre condizioni sono sulla pagina dell'INPS."
+     "Se lavori, come dipendente o in proprio, e hai due figli con il più piccolo sotto i 10 anni, oppure tre o più figli con il più piccolo sotto i 18, e il tuo reddito da lavoro non supera 40.000 euro l'anno, per il 2026 l'INPS paga 60 euro per ogni mese di lavoro, fino a 12 mesi, in una sola volta. Sono escluse le lavoratrici domestiche. Le madri di tre o più figli non lo ricevono nei mesi in cui hanno un contratto a tempo indeterminato: conta il contratto, non l'aver chiesto l'esonero dai contributi. La domanda andava fatta entro il 31 dicembre 2026; se il diritto è nato a dicembre 2026, c'è tempo fino al 31 gennaio 2027. Le altre condizioni sono sulla pagina dell'INPS."
+    ],
+    [
+     "Dal 2027, il nuovo bonus per le lavoratrici madri",
+     "La legge di bilancio 2027 prevede 100 euro al mese per le madri che lavorano, come dipendenti o in proprio, con due figli, fino ai 10 anni del più piccolo, e un reddito fino a 40.000 euro; con tre o più figli vale fino ai 18 anni del più piccolo, e il limite di reddito non c'è. Sono escluse le lavoratrici domestiche. Lo paga l'INPS ogni tre mesi, e non conta per l'ISEE. Come e quando chiederlo lo spiegherà l'INPS: controlla il suo sito."
+    ],
+    [
+     "Dal 2027, il fondo «Valore nuovi nati»",
+     "Per ogni bambino nato dal 1° gennaio 2027 la legge di bilancio prevede un fondo presso l'INPS, in cui lo Stato versa 100 euro l'anno fino ai 18 anni. Anche la famiglia potrà versare, con una detrazione del 19% fino a 1.000 euro l'anno. Come si attiva lo spiegheranno le istruzioni che devono ancora uscire."
     ],
     [
      "Più avanti, il bonus asilo nido",
@@ -1228,6 +1256,7 @@
     "Assegno unico chiesto, o nascita comunicata",
     "Chiesto al Comune dell'assegno di maternità",
     "Controllato se mi spetta l'assegno di maternità dello Stato",
+    "Controllato sul sito dell'INPS come chiedere il bonus per le lavoratrici madri 2027",
     "Scadenze in calendario"
    ],
    "fonti": [
@@ -1239,11 +1268,12 @@
     "AT-23",
     "SO-15",
     "AT-37",
-    "AT-38"
+    "AT-38",
+    "AT-41"
    ],
-   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS, aggiornate a novembre 2026, con le regole del 2026. Importi, soglie e scadenze cambiano con la legge di bilancio: ricontrolleremo questa pagina a gennaio 2027. Per il tuo caso fa fede il sito dell'INPS o il tuo Comune; un patronato o un CAF possono aiutarti con le domande.",
+   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS e del Ministero del Lavoro, controllate a gennaio 2027. Per il 2027 la legge di bilancio (legge 30 dicembre 2026, n. 242) ha introdotto il nuovo bonus per le lavoratrici madri e il fondo «Valore nuovi nati»; importi e soglie 2027 degli assegni di maternità, e le istruzioni dell'INPS per le misure nuove, escono nelle prossime settimane. Per il tuo caso fa fede il sito dell'INPS o il tuo Comune; un patronato o un CAF possono aiutarti con le domande.",
    "domanda": "Quali bonus ci sono per la nascita di un figlio",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "per": [
     "bambino",
     [
@@ -1271,6 +1301,13 @@
    "categoria": "Organizzarsi",
    "argomento": "attesa",
    "data": "2026-11-13",
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "ricontrollata sulla pagina INPS dell'Assegno unico: le regole per i nuovi nati non cambiano; gli importi 2027 non sono ancora pubblicati."
+    ]
+   ],
    "titolo": "Assegno unico per un figlio appena nato: da quando spetta e come si chiede",
    "titolo_seo": "Assegno unico per il neonato: domanda e decorrenza",
    "sommario": "L'Assegno unico per un nuovo figlio spetta dal settimo mese di gravidanza, se la domanda arriva entro 120 giorni dalla nascita. Se lo ricevi già per un altro figlio, basta comunicare la nascita. I passi, in ordine.",
@@ -1323,9 +1360,9 @@
     "AT-26",
     "AT-27"
    ],
-   "avvertenza": "Informazioni generali tratte dalla pagina dell'INPS sull'Assegno unico (aggiornata il 10 settembre 2026) e da una guida dell'INPS per i genitori, controllate a novembre 2026. Importi e regole possono cambiare ogni anno: ricontrolleremo a gennaio 2027. Per il tuo caso fa fede l'INPS; un patronato o un CAF possono aiutarti.",
+   "avvertenza": "Informazioni generali tratte dalla pagina dell'INPS sull'Assegno unico (aggiornata il 10 settembre 2026) e da una guida dell'INPS per i genitori, controllate a gennaio 2027. Gli importi e le soglie ISEE del 2027 li pubblica l'INPS a inizio anno: finché non escono, la pagina riporta quelli del 2026. Per il tuo caso fa fede l'INPS; un patronato o un CAF possono aiutarti.",
    "domanda": "Da quando spetta l'assegno unico per un neonato",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "per": [
     "bambino",
     [
@@ -1510,6 +1547,13 @@
    "categoria": "Organizzarsi",
    "argomento": "attesa",
    "data": "2026-11-13",
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "ricontrollata a gennaio 2027: il congedo di paternità resta di 10 giorni (pagina INPS); aggiunto il cenno al congedo parentale all'80% della legge di bilancio 2027 (notizia del Ministero del Lavoro del 31 dicembre 2026)."
+    ]
+   ],
    "titolo": "Congedo di paternità obbligatorio: dieci giorni, quando e come",
    "titolo_seo": "Congedo di paternità: 10 giorni pagati al 100%",
    "sommario": "I papà che lavorano come dipendenti hanno 10 giorni lavorativi di congedo pagati al 100%, 20 se nascono gemelli. Si prendono tra due mesi prima del parto e cinque mesi dopo, e di solito basta avvisare il datore di lavoro.",
@@ -1547,7 +1591,7 @@
    },
    "perche": [
     "Spetta ai padri lavoratori dipendenti, nel privato e nel pubblico, anche adottivi e affidatari. Spetta anche alla madre intenzionale, in una coppia di donne registrate come genitori nello stato civile. Non spetta ai lavoratori autonomi e agli iscritti alla Gestione separata. Il papà che prende il congedo di paternità non può essere licenziato per la durata del congedo e fino al primo compleanno del bambino, salvo gli stessi pochi casi previsti per le madri.",
-    "È un'altra cosa rispetto al congedo parentale, che è facoltativo e ha regole diverse: lo trovi nella guida collegata."
+    "È un'altra cosa rispetto al congedo parentale, che è facoltativo e ha regole diverse: lo trovi nella guida collegata. Per chi finisce il congedo di maternità o di paternità dopo il 31 dicembre 2026, la legge di bilancio 2027 aumenta i mesi di congedo parentale pagati all'80%."
    ],
    "passi": [
     [
@@ -1593,11 +1637,12 @@
    "fonti": [
     "AT-33",
     "AT-04",
-    "AT-10"
+    "AT-10",
+    "AT-41"
    ],
-   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS, controllate a novembre 2026. La durata è fissata dalla legge e può cambiare: ricontrolleremo a gennaio 2027. Per il tuo caso chiedi all'ufficio del personale, a un patronato o all'INPS.",
+   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS (congedo di paternità, pagina aggiornata il 13 novembre 2025) e dal Ministero del Lavoro, controllate a gennaio 2027. Per il tuo caso chiedi all'ufficio del personale, a un patronato o all'INPS.",
    "domanda": "Quanti giorni di permesso ha il papà alla nascita",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "per": [
     "bambino",
     [
@@ -1930,7 +1975,7 @@
      "ente": "INPS",
      "pagina": "Congedo di paternità obbligatorio (pagina aggiornata il 13 novembre 2025)",
      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.congedo-di-paternit-obbligatorio-58988.congedo-di-paternit-obbligatorio.html",
-     "data": "2026-11-13"
+     "data": "2027-01-02"
     }
    ],
    "fa": [
@@ -2651,7 +2696,7 @@
      "ente": "INPS",
      "pagina": "Assegno unico e universale per i figli a carico (pagina aggiornata il 10 settembre 2026)",
      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-unico-e-universale-per-i-figli-a-carico-55984.assegno-unico-e-universale-per-i-figli-a-carico.html",
-     "data": "2026-11-13"
+     "data": "2027-01-02"
     },
     {
      "ente": "INPS – Direzione regionale Puglia",
@@ -2699,12 +2744,12 @@
      "p": "Online con «Utilizza il servizio», Contact Center Multicanale o patronati; una domanda per ciascun figlio."
     },
     {
-     "t": "Gli altri aiuti per la nascita, come gli assegni di maternità, sono nella guida sui bonus del 2026.",
+     "t": "Gli altri aiuti per la nascita, come gli assegni di maternità e le novità del 2027, sono nella guida sui bonus per la nascita.",
      "f": [],
      "p": ""
     },
     {
-     "t": "Sono le regole del 2026: con la legge di bilancio possono cambiare, e le ricontrolleremo a gennaio.",
+     "t": "Abbiamo ricontrollato la pagina dell'INPS a gennaio 2027: le regole sono ancora queste.",
      "f": [],
      "p": ""
     }
@@ -2720,7 +2765,7 @@
      "ente": "INPS",
      "pagina": "Bonus nuovi nati (pagina aggiornata il 27 aprile 2026)",
      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.bonus-nuovi-nati.html",
-     "data": "2026-11-13"
+     "data": "2027-01-02"
     }
    ],
    "fa": [
@@ -2786,7 +2831,7 @@
      "ente": "INPS",
      "pagina": "Congedo di paternità obbligatorio (pagina aggiornata il 13 novembre 2025)",
      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.congedo-di-paternit-obbligatorio-58988.congedo-di-paternit-obbligatorio.html",
-     "data": "2026-11-13"
+     "data": "2027-01-02"
     }
    ],
    "fa": [
