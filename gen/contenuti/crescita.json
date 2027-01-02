@@ -179,11 +179,11 @@
   },
   {
    "id": "CR-23",
-   "ente": "Ministero dell'Istruzione e del Merito (copia pubblicata dall'Istituto comprensivo Lucca Centro storico)",
-   "anno": 2025,
-   "titolo": "Nota prot. 100847 del 17 dicembre 2025: iscrizioni alle scuole dell'infanzia e alle scuole di ogni ordine e grado per l'a.s. 2026/2027",
+   "ente": "Ministero dell'Istruzione e del Merito (copia pubblicata dall'Ufficio scolastico regionale per l'Umbria)",
+   "anno": 2026,
+   "titolo": "Nota prot. 222952 del 22 dicembre 2026: iscrizioni alle scuole dell'infanzia e alle scuole di ogni ordine e grado per l'a.s. 2027/2028",
    "tipo": "Documento istituzionale",
-   "url": "https://www.icluccacentrostorico.edu.it/wp-content/uploads/2026/01/m_pi.AOODGOSV.REGISTRO-UFFICIALEU.0100847.17-12-2025.pdf"
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/12/Nota-MIM-prot.-n.-222952-del-22.12.2026.pdf"
   },
   {
    "id": "CR-24",
@@ -336,6 +336,14 @@
    "titolo": "Legge 27 novembre 2026, n. 219: conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170 (Gazzetta Ufficiale n. 277 del 27 novembre 2026, in vigore dal 28 novembre 2026)",
    "tipo": "Norma",
    "url": "https://www.normattiva.it/eli/id/2026/11/27/26G00242/ORIGINAL"
+  },
+  {
+   "id": "CR-43",
+   "ente": "INPS",
+   "anno": 2026,
+   "titolo": "Riforma della disabilità: prime istruzioni operative per il 2027 (notizia del 10 dicembre 2026, aggiornata il 15 dicembre 2026; messaggio n. 4115 del 9 dicembre 2026)",
+   "tipo": "Documento istituzionale",
+   "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.riforma-della-disabilit-prime-istruzioni-operative-per-il-2027.html"
   }
  ],
  "guide": [
@@ -841,9 +849,9 @@
     "CR-10",
     "CR-14"
    ],
-   "avvertenza": "Informazioni generali tratte dalle regole dei Comuni di Genova, Firenze e Prato e dalle indicazioni delle Aziende USL di Bologna e della Romagna, aggiornate a novembre 2026, con le tariffe dell'anno scolastico 2026/2027. Tariffe e moduli cambiano ogni anno e da Comune a Comune: ricontrolleremo questa pagina a gennaio. Per il tuo caso valgono le regole del tuo Comune.",
+   "avvertenza": "Informazioni generali tratte dalle regole dei Comuni di Genova, Firenze e Prato e dalle indicazioni delle Aziende USL di Bologna e della Romagna, aggiornate a novembre 2026, con le tariffe dell'anno scolastico 2026/2027. Tariffe e moduli cambiano ogni anno e da Comune a Comune: ricontrolleremo questa pagina in estate, con le tariffe del 2027/2028. Per il tuo caso valgono le regole del tuo Comune.",
    "domanda": "Come si chiede una dieta speciale a mensa e quanto costa",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "primo-giorno-nido-materna-cosa-serve",
     "iscrizione-scuola-primaria",
@@ -870,11 +878,15 @@
    "categoria": "Organizzarsi",
    "argomento": "documenti",
    "data": "2026-11-13",
-   "aggiornata": "2026-12-02",
+   "aggiornata": "2027-01-02",
    "storia": [
     [
      "2026-12-02",
      "il decreto-legge 170/2026 è stato convertito dalla legge 27 novembre 2026, n. 219 (Gazzetta Ufficiale n. 277): ora il PEI già scritto a giugno si aggiorna entro il 15 ottobre, da un anno all'altro si cerca di mantenere le ore di sostegno, e le riunioni del GLO si possono seguire anche a distanza."
+    ],
+    [
+     "2027-01-02",
+     "dal 1° gennaio 2027 la nuova procedura di certificazione della disabilità vale in tutta Italia (notizia INPS del 10 dicembre 2026, messaggio n. 4115), e la nota del Ministero per le iscrizioni 2027/2028 indica che la certificazione la rilascia l'INPS."
     ]
    ],
    "titolo": "Bambini con disabilità a scuola: certificazione, sostegno e PEI",
@@ -886,16 +898,16 @@
    "perche_titolo": "Da sapere prima",
    "perche": [
     "Le regole per l'inclusione scolastica degli alunni con disabilità stanno nella legge 104 del 1992 e nel decreto legislativo 66 del 2017. Al centro c'è il PEI, il Piano educativo individualizzato: lo scrive ogni anno il GLO, il gruppo di lavoro che riunisce gli insegnanti della classe e i genitori.",
-    "Per cominciare servono due documenti: il verbale che accerta la disabilità e il Profilo di funzionamento, scritto dagli specialisti. In questi anni la procedura per la certificazione sta cambiando: dal 1° marzo 2026 in 60 province vale già la riforma della disabilità, che secondo l'INPS dal 1° gennaio 2027 varrà in tutta Italia."
+    "Per cominciare servono due documenti: il verbale che accerta la disabilità e il Profilo di funzionamento, scritto dagli specialisti. In questi anni la procedura per la certificazione sta cambiando: dal 1° marzo 2026 in 60 province valeva già la riforma della disabilità, che dal 1° gennaio 2027 vale in tutta Italia."
    ],
    "passi": [
     [
      "Parti dal pediatra",
-     "Il primo passo è il certificato medico introduttivo, che avvia l'accertamento della disabilità all'INPS. Lo può compilare anche il pediatra di libera scelta. Chiedigli quale procedura vale nella tua provincia."
+     "Il primo passo è il certificato medico introduttivo, che avvia l'accertamento della disabilità all'INPS. Lo può compilare anche il pediatra di libera scelta."
     ],
     [
-     "Controlla quale procedura vale da voi",
-     "Nelle 60 province dove è attiva la riforma basta il certificato del medico, senza una domanda separata, e la valutazione la fa l'INPS. Nelle altre resta la procedura di prima: il certificato del medico e poi, entro 90 giorni, la domanda all'INPS. Un patronato può aiutarti."
+     "Dal 2027 la stessa procedura in tutta Italia",
+     "Dal 1° gennaio 2027 la riforma vale in tutte le province: basta il certificato medico introduttivo, che il medico invia online all'INPS, senza una domanda separata, e la valutazione la fa l'INPS. Prima, nelle province fuori dalla sperimentazione, dopo il certificato serviva anche la domanda all'INPS. Un patronato può aiutarti."
     ],
     [
      "Il Profilo di funzionamento",
@@ -903,7 +915,7 @@
     ],
     [
      "Consegna i documenti alla scuola",
-     "All'iscrizione, la domanda si completa consegnando alla scuola la certificazione e la Diagnosi funzionale; il Profilo di funzionamento si porta appena è pronto. In alcune zone, con il tuo consenso scritto, li manda direttamente l'Azienda sanitaria."
+     "All'iscrizione, la domanda si completa consegnando alla scuola la certificazione, insieme al Profilo di funzionamento. Dal 1° gennaio 2027 la certificazione la rilascia l'INPS; se il Profilo non è ancora pronto, si usa la Diagnosi funzionale. In alcune zone, con il tuo consenso scritto, i documenti li manda direttamente l'Azienda sanitaria."
     ],
     [
      "Partecipa al GLO",
@@ -948,11 +960,12 @@
     "CR-28",
     "CR-15",
     "CR-41",
-    "CR-42"
+    "CR-42",
+    "CR-43"
    ],
-   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS, del Ministero dell'Istruzione e del Merito e di un suo ufficio territoriale, aggiornate a novembre 2026. La procedura di certificazione sta cambiando, le date del PEI sono quelle del decreto-legge 170 del 2026 come convertito dalla legge 219 del 27 novembre 2026, ricontrollate il 2 dicembre 2026, e tempi e uffici variano da Regione a Regione: ricontrolleremo questa pagina a gennaio, quando la riforma della disabilità dovrebbe valere in tutta Italia. Per il tuo caso chiedi al pediatra, all'Azienda sanitaria, alla scuola o a un patronato.",
+   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS, del Ministero dell'Istruzione e del Merito e di un suo ufficio territoriale, controllate a gennaio 2027. Dal 1° gennaio 2027 la nuova procedura di certificazione vale in tutta Italia; le date del PEI sono quelle del decreto-legge 170 del 2026 come convertito dalla legge 219 del 27 novembre 2026. Tempi e uffici variano da Regione a Regione. Per il tuo caso chiedi al pediatra, all'Azienda sanitaria, alla scuola o a un patronato.",
    "domanda": "Come funzionano certificazione, sostegno e PEI a scuola",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "dsa-certificazione-e-pdp",
     "permessi-legge-104",
@@ -1163,9 +1176,9 @@
     "CR-37",
     "CR-39"
    ],
-   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS e dagli avvisi 2026 dei Comuni di Bologna e di Taranto, aggiornate a novembre 2026. Per l'estate 2027 bandi e avvisi non sono ancora usciti: ricontrolleremo questa pagina a gennaio e in primavera. Requisiti e importi li decide ogni ente, ogni anno.",
+   "avvertenza": "Informazioni generali tratte dalle pagine dell'INPS e dagli avvisi 2026 dei Comuni di Bologna e di Taranto, aggiornate a novembre 2026. A gennaio 2027 i bandi e gli avvisi per l'estate 2027 non sono ancora usciti: escono di solito in primavera. Requisiti e importi li decide ogni ente, ogni anno.",
    "domanda": "Quali aiuti ci sono per i centri estivi",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "bonus-asilo-nido",
     "mensa-scolastica-diete-e-costi",
@@ -1191,6 +1204,13 @@
    "categoria": "Organizzarsi",
    "argomento": "documenti",
    "data": "2026-11-13",
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "aggiornate date e regole con la nota del Ministero dell'Istruzione e del Merito n. 222952 del 22 dicembre 2026 per le iscrizioni 2027/2028 (domande dal 12 gennaio al 16 febbraio 2027; attività alternative dal 24 maggio al 30 giugno 2027; certificazione della disabilità dall'INPS dal 1° gennaio 2027)."
+    ]
+   ],
    "titolo": "Primaria: scegliere l'orario e la religione, i documenti da preparare",
    "titolo_seo": "Primaria: tempo pieno o 27 ore, religione e documenti",
    "sommario": "Date ed età sono nella guida sulle iscrizioni. Qui il resto: come scegliere fra 24, 27, 30 o 40 ore, la scelta sulla religione cattolica, i documenti da consegnare e cosa c'entrano i vaccini con la primaria.",
@@ -1199,7 +1219,7 @@
    "strumento": "gestionale",
    "perche_titolo": "Le regole, in breve",
    "perche": [
-    "La domanda per la primaria statale si fa online sulla Piattaforma Unica del Ministero. Per l'anno 2026/2027 la finestra è stata dal 13 gennaio al 21 febbraio 2026: la nota del Ministero indicava il 14 febbraio, poi il Ministero ha concesso una settimana in più; le date per il 2027/2028 arrivano con la nota del Ministero, di solito a dicembre. Età, anticipo e date sono spiegati nella guida sulle iscrizioni a nido e scuola.",
+    "La domanda per la primaria statale si fa online sulla Piattaforma Unica del Ministero. Per l'anno 2027/2028 la finestra va dalle 8 del 12 gennaio alle 20 del 16 febbraio 2027. Età, anticipo e date sono spiegati nella guida sulle iscrizioni a nido e scuola.",
     "Nella domanda si scelgono la scuola, fino a due scuole di riserva, l'orario settimanale e se avvalersi dell'insegnamento della religione cattolica. Sono scelte da fare con calma, prima che le iscrizioni si aprano."
    ],
    "passi": [
@@ -1217,7 +1237,7 @@
     ],
     [
      "Se non vi avvalete della religione, l'alternativa",
-     "L'alternativa si sceglie online più avanti: nel 2026 dal 25 maggio al 30 giugno. Si può scegliere fra attività didattiche e formative, studio o ricerca individuale con un insegnante, oppure non frequentare la scuola in quelle ore."
+     "L'alternativa si sceglie online più avanti: nel 2027 dal 24 maggio al 30 giugno. Si può scegliere fra attività didattiche e formative, studio o ricerca individuale con un insegnante, oppure non frequentare la scuola in quelle ore."
     ],
     [
      "Indica tre scuole",
@@ -1225,11 +1245,11 @@
     ],
     [
      "Disabilità: consegna la certificazione",
-     "Per un bambino con disabilità, l'iscrizione si completa consegnando alla scuola la certificazione dell'Azienda sanitaria con la Diagnosi funzionale; il Profilo di funzionamento si porta appena è pronto."
+     "Per un bambino con disabilità, l'iscrizione si completa consegnando alla scuola la certificazione, insieme al Profilo di funzionamento. Dal 1° gennaio 2027 la certificazione la rilascia l'INPS, prima la rilasciava l'Azienda sanitaria. Se il Profilo non è ancora pronto, si usa la Diagnosi funzionale."
     ],
     [
      "I vaccini e la primaria",
-     "Per la primaria il certificato vaccinale non è un requisito per iscriversi, come invece per nido e scuola dell'infanzia. Le vaccinazioni obbligatorie però restano tali: entro il 10 marzo le scuole mandano all'Azienda sanitaria l'elenco degli iscritti fino a 16 anni."
+     "Per la primaria il certificato vaccinale non è un requisito per iscriversi, come invece per nido e scuola dell'infanzia. Le vaccinazioni obbligatorie però restano tali: entro il 10 marzo 2027 le scuole mandano all'Azienda sanitaria l'elenco degli iscritti fino a 16 anni."
     ],
     [
      "Senza SPID o senza computer, chiedi alla scuola",
@@ -1256,12 +1276,11 @@
    "fonti": [
     "CR-23",
     "CR-24",
-    "CR-13",
-    "CR-40"
+    "CR-13"
    ],
-   "avvertenza": "Informazioni generali tratte dalla nota del Ministero dell'Istruzione e del Merito per le iscrizioni all'anno scolastico 2026/2027, aggiornate a novembre 2026. Le regole del 2027/2028 non sono ancora uscite: la nota arriva di solito a dicembre e aggiorneremo questa pagina a gennaio. Per le scuole paritarie e per l'istruzione parentale valgono modalità diverse: chiedi alla scuola.",
+   "avvertenza": "Informazioni generali tratte dalla nota del Ministero dell'Istruzione e del Merito per le iscrizioni all'anno scolastico 2027/2028, del 22 dicembre 2026, controllate a gennaio 2027. Per le scuole paritarie e per l'istruzione parentale valgono modalità diverse: chiedi alla scuola.",
    "domanda": "Come scegliere orario e religione alla primaria",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "iscrizioni-nido-e-scuola",
     "certificato-vaccinale",
@@ -1353,9 +1372,9 @@
     "CR-16",
     "CR-17"
    ],
-   "avvertenza": "Informazioni generali tratte dagli avvisi 2026/2027 dei Comuni di Teramo, Firenze e Matera e da una nota dell'Ufficio scolastico regionale per l'Emilia-Romagna, aggiornate a novembre 2026. Ogni Comune ha regole, date e tariffe sue, che cambiano ogni anno: ricontrolleremo questa pagina a gennaio. Per il tuo caso vale l'avviso del tuo Comune.",
+   "avvertenza": "Informazioni generali tratte dagli avvisi 2026/2027 dei Comuni di Teramo, Firenze e Matera e da una nota dell'Ufficio scolastico regionale per l'Emilia-Romagna, aggiornate a novembre 2026. Ogni Comune ha regole, date e tariffe sue, che cambiano ogni anno: ricontrolleremo questa pagina in estate, con gli avvisi del 2027/2028. Per il tuo caso vale l'avviso del tuo Comune.",
    "domanda": "Come si chiede lo scuolabus e quanto costa",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "correlate": [
     "mensa-scolastica-diete-e-costi",
     "iscrizione-scuola-primaria",
@@ -1800,18 +1819,18 @@
    "risposta": "A 6 anni: l'iscrizione è obbligatoria per chi li compie entro il 31 dicembre. Si può anticipare se li compie entro il 30 aprile dell'anno dopo.",
    "righe": [
     {
-     "t": "Sono le regole della nota del Ministero per l'anno scolastico 2026/2027: obbligo per i bambini che compiono 6 anni entro il 31 dicembre 2026, anticipo possibile per chi li compie tra il 1° gennaio e il 30 aprile 2027.",
+     "t": "Sono le regole della nota del Ministero per l'anno scolastico 2027/2028: obbligo per i bambini che compiono 6 anni entro il 31 dicembre 2027, anticipo possibile per chi li compie tra il 1° gennaio e il 30 aprile 2028.",
      "f": [
       0
      ],
-     "p": "Iscrizione obbligatoria per i bambini che compiono sei anni entro il 31 dicembre 2026; anticipo per chi li compie tra il 1° gennaio e il 30 aprile 2027."
+     "p": "Iscrizione obbligatoria per i bambini che compiono sei anni entro il 31 dicembre 2027; anticipo per chi li compie tra il 1° gennaio e il 30 aprile 2028."
     },
     {
      "t": "Dopo il 30 aprile l'iscrizione non è consentita, nemmeno se ci sono posti liberi.",
      "f": [
       0
      ],
-     "p": "Oltre quella data l'iscrizione non è consentita, nemmeno con posti disponibili."
+     "p": "Non è ammessa l'iscrizione di chi compie sei anni dopo il 30 aprile 2028."
     },
     {
      "t": "Per decidere sull'anticipo, il Ministero invita a tenere conto delle indicazioni delle insegnanti della scuola dell'infanzia.",
@@ -1821,11 +1840,11 @@
      "p": "Per gli anticipatari la Nota invita a considerare le indicazioni dei docenti della scuola dell'infanzia."
     },
     {
-     "t": "La domanda si fa online sulla Piattaforma Unica, di solito tra gennaio e febbraio. Le date per il 2027/2028 arrivano con la nuova nota del Ministero.",
+     "t": "La domanda si fa online sulla Piattaforma Unica: per il 2027/2028 dalle 8 del 12 gennaio alle 20 del 16 febbraio 2027.",
      "f": [
       0
      ],
-     "p": "Domanda online sulla Piattaforma Unica; per il 2026/2027 dal 13 gennaio al 14 febbraio 2026."
+     "p": "Domande online «dalle ore 8:00 del giorno 12 gennaio 2027 alle ore 20:00 del giorno 16 febbraio 2027»."
     }
    ],
    "guide": [
@@ -1839,10 +1858,10 @@
    ],
    "fonti": [
     {
-     "ente": "Ministero dell'Istruzione e del Merito (copia pubblicata dall'IC Lucca Centro storico)",
-     "pagina": "Nota prot. 100847 del 17 dicembre 2025: iscrizioni per l'a.s. 2026/2027",
-     "url": "https://www.icluccacentrostorico.edu.it/wp-content/uploads/2026/01/m_pi.AOODGOSV.REGISTRO-UFFICIALEU.0100847.17-12-2025.pdf",
-     "data": "2025-12-17"
+     "ente": "Ministero dell'Istruzione e del Merito (copia pubblicata dall'Ufficio scolastico regionale per l'Umbria)",
+     "pagina": "Nota prot. 222952 del 22 dicembre 2026: iscrizioni per l'a.s. 2027/2028",
+     "url": "https://istruzione.umbria.it/wp-content/uploads/2026/12/Nota-MIM-prot.-n.-222952-del-22.12.2026.pdf",
+     "data": "2026-12-22"
     }
    ]
   },
@@ -1874,12 +1893,11 @@
      "p": "Dalla classe quarta, l'educazione motoria con docenti specialisti aggiunge fino a due ore settimanali; non incide sul tempo pieno, perché rientra nelle 40 ore."
     },
     {
-     "t": "L'orario si sceglie nella domanda online sulla Piattaforma Unica: per il 2026/2027 dal 13 gennaio al 21 febbraio 2026, dopo la proroga di una settimana decisa dal Ministero.",
+     "t": "L'orario si sceglie nella domanda online sulla Piattaforma Unica: per il 2027/2028 dalle 8 del 12 gennaio alle 20 del 16 febbraio 2027.",
      "f": [
-      0,
-      1
+      0
      ],
-     "p": "Nota: domanda online sulla Piattaforma Unica, dalle 8:00 del 13 gennaio 2026 alle 20:00 del 14 febbraio 2026. Comune di Firenze: il Ministero, con l'avviso n. 33781 del 12 febbraio 2026, ha prorogato le iscrizioni al 21 febbraio 2026."
+     "p": "Domande online «dalle ore 8:00 del giorno 12 gennaio 2027 alle ore 20:00 del giorno 16 febbraio 2027»."
     },
     {
      "t": "Agli open day chiedi quali orari la scuola riesce davvero ad attivare.",
@@ -1898,16 +1916,10 @@
    ],
    "fonti": [
     {
-     "ente": "Ministero dell'Istruzione e del Merito (copia pubblicata dall'IC Lucca Centro storico)",
-     "pagina": "Nota prot. 100847 del 17 dicembre 2025: iscrizioni per l'a.s. 2026/2027",
-     "url": "https://www.icluccacentrostorico.edu.it/wp-content/uploads/2026/01/m_pi.AOODGOSV.REGISTRO-UFFICIALEU.0100847.17-12-2025.pdf",
-     "data": "2025-12-17"
-    },
-    {
-     "ente": "Comune di Firenze",
-     "pagina": "Determinazione n. 999 del 13 febbraio 2026: proroga delle iscrizioni al 21 febbraio 2026 (avviso del Ministero n. 33781 del 12 febbraio 2026)",
-     "url": "https://www.comune.firenze.it/istruzione/system/files/2026-02/dd-999-del-13.2.26-proroga-iscrizioni.pdf",
-     "data": "2026-02-13"
+     "ente": "Ministero dell'Istruzione e del Merito (copia pubblicata dall'Ufficio scolastico regionale per l'Umbria)",
+     "pagina": "Nota prot. 222952 del 22 dicembre 2026: iscrizioni per l'a.s. 2027/2028",
+     "url": "https://istruzione.umbria.it/wp-content/uploads/2026/12/Nota-MIM-prot.-n.-222952-del-22.12.2026.pdf",
+     "data": "2026-12-22"
     }
    ]
   },
@@ -1922,7 +1934,7 @@
      "f": [
       0
      ],
-     "p": "La scelta si esprime online al momento dell'iscrizione alla prima classe; vale per l'intero ciclo di studi."
+     "p": "La scelta si esprime online al momento dell'iscrizione; «La scelta ha valore per l'intero corso di studi»."
     },
     {
      "t": "Si può modificare per l'anno successivo entro il termine delle iscrizioni, su iniziativa della famiglia. Non si cambia a metà anno.",
@@ -1932,11 +1944,11 @@
      "p": "Può essere modificata per l'anno successivo entro il termine delle iscrizioni, ma solo su iniziativa dell'interessato."
     },
     {
-     "t": "Chi non se ne avvale sceglie l'alternativa più avanti, online: nel 2026 dal 25 maggio al 30 giugno. Alla primaria si può scegliere fra attività didattiche e formative, studio o ricerca individuale con un insegnante, oppure non frequentare la scuola in quelle ore.",
+     "t": "Chi non se ne avvale sceglie l'alternativa più avanti, online: nel 2027 dal 24 maggio al 30 giugno. Alla primaria si può scegliere fra attività didattiche e formative, studio o ricerca individuale con un insegnante, oppure non frequentare la scuola in quelle ore.",
      "f": [
       0
      ],
-     "p": "Attività alternative: si scelgono online dal 25 maggio al 30 giugno 2026; opzioni: attività didattiche e formative; studio o ricerca individuale con assistenza docente; non frequenza nelle ore di IRC."
+     "p": "Attività alternative: si scelgono online sulla Piattaforma Unica «tra il 24 maggio e il 30 giugno 2027»; opzioni alla primaria: attività didattiche e formative; studio o ricerca individuale con assistenza di personale docente; non frequenza nelle ore di IRC."
     },
     {
      "t": "Le attività alternative proposte possono cambiare con gli aggiornamenti del piano dell'offerta formativa della scuola: chiedi quali sono.",
@@ -1958,10 +1970,10 @@
    ],
    "fonti": [
     {
-     "ente": "Ministero dell'Istruzione e del Merito (copia pubblicata dall'IC Lucca Centro storico)",
-     "pagina": "Nota prot. 100847 del 17 dicembre 2025: iscrizioni per l'a.s. 2026/2027",
-     "url": "https://www.icluccacentrostorico.edu.it/wp-content/uploads/2026/01/m_pi.AOODGOSV.REGISTRO-UFFICIALEU.0100847.17-12-2025.pdf",
-     "data": "2025-12-17"
+     "ente": "Ministero dell'Istruzione e del Merito (copia pubblicata dall'Ufficio scolastico regionale per l'Umbria)",
+     "pagina": "Nota prot. 222952 del 22 dicembre 2026: iscrizioni per l'a.s. 2027/2028",
+     "url": "https://istruzione.umbria.it/wp-content/uploads/2026/12/Nota-MIM-prot.-n.-222952-del-22.12.2026.pdf",
+     "data": "2026-12-22"
     }
    ]
   },
@@ -2383,7 +2395,7 @@
      "f": [
       2
      ],
-     "p": "DSA: l'iscrizione si perfeziona consegnando alla scuola la diagnosi rilasciata ai sensi della legge 170/2010."
+     "p": "DSA: le iscrizioni «sono perfezionate con la presentazione alla scuola prescelta della relativa diagnosi», rilasciata ai sensi della legge 170/2010."
     },
     {
      "t": "Con la diagnosi, la scuola scrive il PDP, il Piano didattico personalizzato, insieme alla famiglia.",
@@ -2417,10 +2429,10 @@
      "data": "2026-11-04"
     },
     {
-     "ente": "Ministero dell'Istruzione e del Merito (copia pubblicata dall'IC Lucca Centro storico)",
-     "pagina": "Nota prot. 100847 del 17 dicembre 2025: iscrizioni per l'a.s. 2026/2027",
-     "url": "https://www.icluccacentrostorico.edu.it/wp-content/uploads/2026/01/m_pi.AOODGOSV.REGISTRO-UFFICIALEU.0100847.17-12-2025.pdf",
-     "data": "2025-12-17"
+     "ente": "Ministero dell'Istruzione e del Merito (copia pubblicata dall'Ufficio scolastico regionale per l'Umbria)",
+     "pagina": "Nota prot. 222952 del 22 dicembre 2026: iscrizioni per l'a.s. 2027/2028",
+     "url": "https://istruzione.umbria.it/wp-content/uploads/2026/12/Nota-MIM-prot.-n.-222952-del-22.12.2026.pdf",
+     "data": "2026-12-22"
     }
    ]
   },

@@ -231,6 +231,22 @@
    "titolo": "Numero europeo armonizzato 116117: continuità assistenziale (ex guardia medica) in tutta la Lombardia",
    "tipo": "Guida per i cittadini",
    "url": "https://www.regione.lombardia.it/sanita/prenotazioni-e-tempi-d-attesa/numero-europeo-armonizzato-116-117"
+  },
+  {
+   "id": "NA-30",
+   "ente": "Gazzetta Ufficiale",
+   "anno": 2026,
+   "titolo": "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), articolo 1, comma 232: prestazione universale prorogata al 31 dicembre 2027 e limite ISEE di 12.000 euro per il 2027 (GU n. 302 del 30 dicembre 2026, S.O. n. 48)",
+   "tipo": "Norma",
+   "url": "https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf"
+  },
+  {
+   "id": "NA-31",
+   "ente": "Ministero del Lavoro e delle Politiche Sociali",
+   "anno": 2026,
+   "titolo": "Manovra 2027: le principali misure per lavoratori, imprese e famiglie (notizia del 31 dicembre 2026)",
+   "tipo": "Documento istituzionale",
+   "url": "https://www.lavoro.gov.it/notizie/pagine/manovra-2027-le-principali-misure-lavoratori-imprese-e-famiglie"
   }
  ],
  "guide": [
@@ -518,16 +534,23 @@
     []
    ],
    "data": "2026-11-13",
-   "titolo": "La prestazione universale INPS per gli over 80 non autosufficienti: cos'è e chi può chiederla nel 2026",
+   "aggiornata": "2027-01-02",
+   "storia": [
+    [
+     "2027-01-02",
+     "aggiornata con la legge di bilancio 2027 (legge 30 dicembre 2026, n. 242, comma 232): sperimentazione prolungata fino al 31 dicembre 2027 e limite dell'ISEE sociosanitario portato a 12.000 euro per il 2027."
+    ]
+   ],
+   "titolo": "La prestazione universale INPS per gli over 80 non autosufficienti: cos'è e chi può chiederla nel 2027",
    "titolo_seo": "Prestazione universale INPS: requisiti, 850 euro, domanda",
-   "sommario": "Una misura sperimentale dell'INPS per chi ha almeno 80 anni, riceve l'indennità di accompagnamento, ha un bisogno di assistenza gravissimo e un ISEE sociosanitario fino a 6.000 euro. Cosa dà, come si usa l'assegno di circa 850 euro al mese e fino a quando dura.",
+   "sommario": "Una misura sperimentale dell'INPS per chi ha almeno 80 anni, riceve l'indennità di accompagnamento, ha un bisogno di assistenza gravissimo e un ISEE sociosanitario basso: per il 2027 fino a 12.000 euro. Cosa dà, come si usa l'assegno di circa 850 euro al mese e fino a quando dura.",
    "tempo": "Mezz'ora per la domanda online, oppure un appuntamento al patronato",
    "serve": "SPID, CIE o CNS di chi fa la domanda, oppure un patronato; un ISEE sociosanitario valido",
    "perche_titolo": "Chi ne ha diritto",
    "perche": [
-    "La prestazione universale è una misura economica sperimentale dell'INPS per le persone anziane non autosufficienti con un bisogno di assistenza gravissimo. Serve a sostenere chi resta a casa. La sperimentazione va dal 1° gennaio 2025 al 31 dicembre 2026.",
-    "Servono tutti questi requisiti insieme: almeno 80 anni; un bisogno di assistenza gravissimo, valutato dall'INPS; un ISEE sociosanitario non superiore a 6.000 euro; ricevere l'indennità di accompagnamento; non essere ricoverati in RSA o in strutture simili.",
-    "Al 13 novembre 2026 l'INPS indica come fine della sperimentazione il 31 dicembre 2026. Se continuerà nel 2027, e con quali regole, lo deciderà la legge: ricontrolleremo a gennaio 2027."
+    "La prestazione universale è una misura economica sperimentale dell'INPS per le persone anziane non autosufficienti con un bisogno di assistenza gravissimo. Serve a sostenere chi resta a casa. La sperimentazione è partita il 1° gennaio 2025: la legge di bilancio 2027 l'ha prolungata fino al 31 dicembre 2027.",
+    "Servono tutti questi requisiti insieme: almeno 80 anni; un bisogno di assistenza gravissimo, valutato dall'INPS; un ISEE sociosanitario non superiore a 12.000 euro per il 2027 (fino al 2026 il limite era 6.000 euro); ricevere l'indennità di accompagnamento; non essere ricoverati in RSA o in strutture simili.",
+    "La proroga e il nuovo limite ISEE sono nella legge di bilancio 2027, la legge n. 242 del 30 dicembre 2026. Al 2 gennaio 2027 la scheda dell'INPS parla ancora del 2026: come si applicano le regole nuove, per le domande nuove e per chi ha già la prestazione, lo indicherà l'INPS."
    ],
    "passi": [
     [
@@ -536,7 +559,7 @@
     ],
     [
      "Fai l'ISEE sociosanitario",
-     "Serve un ISEE sociosanitario non superiore a 6.000 euro. Se supera questa soglia, la prestazione non spetta, e se la supera dopo, decade."
+     "Serve un ISEE sociosanitario sotto il limite: per il 2027 la legge lo ha portato a 12.000 euro. Se lo supera, la prestazione non spetta, e se lo supera dopo, decade."
     ],
     [
      "Presenta la domanda",
@@ -556,7 +579,7 @@
     ],
     [
      "Quando si perde",
-     "La prestazione decade se finisce l'indennità di accompagnamento, se l'ISEE supera i 6.000 euro, se l'assegno non viene usato come previsto o se il genitore viene ricoverato in RSA. Dopo l'accoglimento si può anche rinunciare."
+     "La prestazione decade se finisce l'indennità di accompagnamento, se l'ISEE supera il limite, nel 2027 di 12.000 euro, se l'assegno non viene usato come previsto o se il genitore viene ricoverato in RSA. Dopo l'accoglimento si può anche rinunciare."
     ]
    ],
    "errori": [
@@ -566,18 +589,20 @@
    ],
    "checklist": [
     "Indennità di accompagnamento già riconosciuta",
-    "ISEE sociosanitario fino a 6.000 euro",
+    "ISEE sociosanitario fino a 12.000 euro nel 2027",
     "Domanda presentata online o con il patronato",
     "Ricevuta della domanda nella cartellina",
     "Contratto regolare del lavoratore domestico, o fatture dei servizi di cura",
-    "A gennaio 2027: controllare se la misura continua"
+    "Nel 2027: controllare sul sito dell'INPS le istruzioni per il nuovo limite ISEE"
    ],
    "fonti": [
-    "NA-01"
+    "NA-01",
+    "NA-30",
+    "NA-31"
    ],
-   "avvertenza": "Informazioni generali tratte dalla scheda dell'INPS sulla prestazione universale, aggiornata l'8 giugno 2026. È una misura sperimentale fino al 31 dicembre 2026: ricontrolleremo a gennaio 2027. Non è una consulenza: per la domanda e per l'ISEE rivolgiti a un patronato o a un CAF.",
+   "avvertenza": "Informazioni generali tratte dalla scheda dell'INPS sulla prestazione universale, aggiornata l'8 giugno 2026, dalla legge di bilancio 2027 in Gazzetta Ufficiale e dalla notizia del Ministero del Lavoro del 31 dicembre 2026, ricontrollate il 2 gennaio 2027. È una misura sperimentale, prolungata fino al 31 dicembre 2027: ricontrolleremo a luglio 2027. Non è una consulenza: per la domanda e per l'ISEE rivolgiti a un patronato o a un CAF.",
    "domanda": "Prestazione universale INPS per gli over 80: chi può chiederla",
-   "ricontrolla": "2027-01",
+   "ricontrolla": "2027-07",
    "chiavi_ricerca": "prestazione universale inps 850 euro over 80 ottantenni anziani non autosufficienti bonus anziani assegno di assistenza quota integrativa decreto anziani isee sociosanitario 6000 accompagnamento",
    "frasi": [
     "prestazione universale",
@@ -1348,14 +1373,15 @@
    "slug": "prestazione-universale-spetta-a-tutti-gli-over-80",
    "gruppo": "anziani",
    "domanda": "La prestazione universale da 850 euro spetta a tutti gli over 80?",
-   "risposta": "No. Oltre agli 80 anni servono l'indennità di accompagnamento, un bisogno di assistenza gravissimo valutato dall'INPS e un ISEE sociosanitario non superiore a 6.000 euro.",
+   "risposta": "No. Oltre agli 80 anni servono l'indennità di accompagnamento, un bisogno di assistenza gravissimo valutato dall'INPS e un ISEE sociosanitario sotto il limite, che per il 2027 la legge di bilancio ha portato a 12.000 euro.",
    "righe": [
     {
-     "t": "È una misura sperimentale dell'INPS, dal 1° gennaio 2025 al 31 dicembre 2026, per chi resta a casa: non spetta a chi è ricoverato in RSA o in strutture simili.",
+     "t": "È una misura sperimentale dell'INPS, partita il 1° gennaio 2025 e prolungata fino al 31 dicembre 2027, per chi resta a casa: non spetta a chi è ricoverato in RSA o in strutture simili.",
      "f": [
-      0
+      0,
+      1
      ],
-     "p": "Misura sperimentale dal 1° gennaio 2025 al 31 dicembre 2026; requisito: non essere ricoverati in RSA o strutture simili."
+     "p": "Misura sperimentale dal 1° gennaio 2025 al 31 dicembre 2026; requisito: non essere ricoverati in RSA o strutture simili. Legge 242/2026, art. 1, comma 232: nel d.lgs. 29/2024 il termine dell'art. 34 passa al 31 dicembre 2027; all'art. 35, c. 1, lett. c), limite ISEE di 12.000 euro per l'anno 2027."
     },
     {
      "t": "Ha una quota fissa, pari all'indennità di accompagnamento, e un assegno di assistenza di circa 850 euro al mese, nei limiti delle risorse disponibili.",
@@ -1372,11 +1398,12 @@
      "p": "Uso alternativo: retribuire un lavoratore domestico qualificato con regolare contratto, o acquistare servizi di cura e assistenza non residenziale."
     },
     {
-     "t": "La domanda si fa online o tramite un patronato. Se la misura continuerà nel 2027 lo deciderà la legge: ricontrolleremo a gennaio 2027.",
+     "t": "La domanda si fa online o tramite un patronato. Come si applicano le regole del 2027 lo indicherà l'INPS: al 2 gennaio 2027 la sua scheda parla ancora del 2026.",
      "f": [
-      0
+      0,
+      1
      ],
-     "p": "Domanda online tramite il servizio dedicato o tramite patronato. La pagina indica il 31 dicembre 2026 come termine e non parla di proroghe (controllato il 13/11/2026)."
+     "p": "Domanda online tramite il servizio dedicato o tramite patronato; la scheda INPS (aggiornata l'8 giugno 2026) indica ancora il 31 dicembre 2026 (controllato il 2 gennaio 2027). Legge 242/2026, art. 1, comma 232: nel d.lgs. 29/2024 il termine dell'art. 34 passa al 31 dicembre 2027; all'art. 35, c. 1, lett. c), limite ISEE di 12.000 euro per l'anno 2027."
     }
    ],
    "guide": [
@@ -1393,6 +1420,12 @@
      "pagina": "Prestazione universale per persone anziane non autosufficienti (scheda del servizio)",
      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.decreto-anziani-prestazione-universale.html",
      "data": "2026-06-08"
+    },
+    {
+     "ente": "Gazzetta Ufficiale",
+     "pagina": "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), art. 1, comma 232",
+     "url": "https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf",
+     "data": "2026-12-30"
     }
    ],
    "c": "anziano",
@@ -1412,11 +1445,12 @@
      "p": "Requisito: non essere ricoverati in RSA o strutture simili."
     },
     {
-     "t": "Decade anche se finisce l'indennità di accompagnamento, se l'ISEE sociosanitario supera i 6.000 euro o se l'assegno di assistenza non viene usato come previsto, cioè per un lavoratore domestico regolare o per servizi di cura non residenziali.",
+     "t": "Decade anche se finisce l'indennità di accompagnamento, se l'ISEE sociosanitario supera il limite, per il 2027 di 12.000 euro, o se l'assegno di assistenza non viene usato come previsto, cioè per un lavoratore domestico regolare o per servizi di cura non residenziali.",
      "f": [
-      0
+      0,
+      1
      ],
-     "p": "Decadenza: cessazione dell'indennità di accompagnamento, ISEE oltre 6.000 euro, quota integrativa non usata come previsto, ricovero in RSA."
+     "p": "Decadenza: cessazione dell'indennità di accompagnamento, ISEE oltre 6.000 euro, quota integrativa non usata come previsto, ricovero in RSA. Legge 242/2026, art. 1, comma 232: nel d.lgs. 29/2024 il termine dell'art. 34 passa al 31 dicembre 2027; all'art. 35, c. 1, lett. c), limite ISEE di 12.000 euro per l'anno 2027."
     },
     {
      "t": "La prestazione ha una quota fissa, pari all'indennità di accompagnamento, e un assegno di assistenza di circa 850 euro al mese, nei limiti delle risorse disponibili.",
@@ -1426,11 +1460,12 @@
      "p": "Quota fissa corrispondente all'indennità di accompagnamento; quota integrativa di circa 850 euro mensili."
     },
     {
-     "t": "È una misura sperimentale fino al 31 dicembre 2026. Per la retta della RSA valgono altre regole, con una quota sanitaria e una quota sociale: le trovi nella guida sulla RSA.",
+     "t": "È una misura sperimentale, prolungata fino al 31 dicembre 2027. Per la retta della RSA valgono altre regole, con una quota sanitaria e una quota sociale: le trovi nella guida sulla RSA.",
      "f": [
-      0
+      0,
+      1
      ],
-     "p": "Sperimentazione dal 1° gennaio 2025 al 31 dicembre 2026."
+     "p": "Sperimentazione dal 1° gennaio 2025 al 31 dicembre 2026. Legge 242/2026, art. 1, comma 232: nel d.lgs. 29/2024 il termine dell'art. 34 passa al 31 dicembre 2027; all'art. 35, c. 1, lett. c), limite ISEE di 12.000 euro per l'anno 2027."
     }
    ],
    "guide": [
@@ -1445,6 +1480,12 @@
      "pagina": "Prestazione universale per persone anziane non autosufficienti (scheda del servizio)",
      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.decreto-anziani-prestazione-universale.html",
      "data": "2026-06-08"
+    },
+    {
+     "ente": "Gazzetta Ufficiale",
+     "pagina": "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), art. 1, comma 232",
+     "url": "https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf",
+     "data": "2026-12-30"
     }
    ],
    "c": "anziano",
